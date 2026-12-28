@@ -250,3 +250,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevRational](../MixedCube/LevRational.lean) proves the second column estimate for every interval in one dyad, for either additive sign and any Mellin parameter. The height can be taken as N/d at level N > d.
 
 [LevMixed](../MixedCube/LevMixed.lean) proves the mixed Kloosterman estimate with a smooth modulus weight and a prescribed energy bound on each column. [LevCusps](../MixedCube/LevCusps.lean) fixes the orientation of the inverse, the divisibility condition on the modulus and both signs.
+
+[LevCrossing](../MixedCube/LevCrossing.lean) controls the energy of equal differences in two independent rows by integral spacing. [LevSparse](../MixedCube/LevSparse.lean) applies the Weil–Estermann bound on the unramified part of each slope.

@@ -347,3 +347,5 @@ For a bound A (1+|t|)⁴ on the complete sums at each of these multiples, the ge
 Expanding the complete Kloosterman sum first and using summation by parts for the logarithmic phase gives the bound 16 Z² ((2P)²+qd)(1+|s|)²(1+|t|)⁴ for the finite square in `raw_peak`. Here s is the original modulation and t comes from the positive test. This gives the needed rational-phase weight without averaging over the levels.
 
 A single Mellin parameter separates the two coefficient sums from the smoothed modulus. The derivative budget costs a sixth power and the two column bounds together a fourth power. The twelfth moment of the Mellin transform is finite by the Schwartz property. This leaves an explicit penalty in the two exceptional heights.
+
+For a difference aiv + bju with u, v coprime, its common divisor with uvr divides |ai|·|bj|·r. This pointwise estimate keeps both row indices and allows a larger spectral height for sparse rows. The basic bound in [LevRates](../MixedCube/LevRates.lean) costs no arithmetic term when the exchange range is empty.
