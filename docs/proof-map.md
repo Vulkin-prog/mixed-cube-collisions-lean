@@ -22,7 +22,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | Open |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
-| 9.1 | Sum of active densities | Open |
+| 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
 | 10.1 | Nonzero modes on primitive lattice points | Open |
 | 14.1 | Rectangular products and removal of small conductors | Open |
 
@@ -104,3 +104,9 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [ProgressionCompletion](../MixedCube/ProgressionCompletion.lean) lifts the two translated progressions and uses the rectangle count from the [Residues library](https://github.com/Vulkin-prog/two-prime-residues-lean). [TranslatedHyperbola](../MixedCube/TranslatedHyperbola.lean) supplies both the uniform form and the parameters used in the paper.
 
 [RecoveryData](../MixedCube/RecoveryData.lean) records a superset of the admissible patterns using only the tests needed to recover them. [FixedRows](../MixedCube/FixedRows.lean) counts every finite family in that superset for arbitrary prescribed nonzero direction vectors. Application to the second square will also require checking those tests on its summation range.
+
+## Simultaneous congruences in the first column
+
+[ChargeAt](../MixedCube/ChargeAt.lean) prices the line of offsets and both free translations. [AtPoint](../MixedCube/AtPoint.lean) proves both the unrestricted count per nonzero minor and the sharper count at a fixed visible point. [HighBox](../MixedCube/HighBox.lean) and [HighLifts](../MixedCube/HighLifts.lean) supply representatives simultaneously for all periods. [JointCount](../MixedCube/JointCount.lean) gives the finite density estimate, and [JointDensity](../MixedCube/JointDensity.lean) gives its asymptotic form.
+
+The premise `Retained` is one-sided. Every retained class, on every lift, has to meet the visibility condition and the four divisibility tests used in the proof. A pair may impose more restrictions. The hypotheses on the periods and row sizes are explicit. Matching the tests to the columns in the amplified sum belongs to the proof of 6.2.

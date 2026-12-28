@@ -169,3 +169,9 @@ Divide both variables by the common step modulo the hyperbola modulus $s$, and c
 ## Lemma 8.1 · Six divisor choices without primitive normalization
 
 Fix one actual pattern as a reference. Its rows provide bounded representatives of both directions. For any parallel row $B$ and reference row $A$, use $B_2(A\cdot Z)=A_2(B\cdot Z)$. If $p$ does not divide $A\cdot Z$, it divides $B_2=r(j-k)$, hence $b$. This works without taking a primitive direction. After the two prime choices, the two ratios, the common prime and the common factor each require one divisor choice. The remaining two offsets follow by taking the determinant of two parallel rows. For a common divisor-function bound $T$ on the relevant integers the final count is at most $(2T)^6$.
+
+## Lemma 9.1 · Counting slopes and translating the sampling square
+
+For fixed content $h$ and a visible point $x$, two possible ratio vectors $A,B$ satisfy $hd\mid c\det(A,B)$ by Bézout. Within either orientation, parallel vectors of content $h$ coincide. The slopes therefore have spacing at least $h|d|/(4cR^2)$. This proves the required count directly, including the additive term. No basis of a plane lattice is needed.
+
+Take $N=\lfloor Y\rfloor$ and translate $[1,2N]^2$ upwards by $\lfloor Y^7\rfloor$. Every nonzero integral row of height at most $Y^5$ is nonvanishing throughout this box. The three divisor tests still use integers of size at most $Y^{20}$. For every period $m\le N$ the proof injects at least $(N/m)^2$ lifts per class into the box. One obtains the bound without enumerating exceptional lines. The proof permits different periods for every pair, arbitrary further restrictions on the classes and $0<c\le Y^2$, even without assuming $c\mid |ad|$.
