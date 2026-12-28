@@ -37,3 +37,13 @@ The split between the two branches is $M=T^{20}R^6$. The parameter $T$ pays for 
 Let $G=tQ|\beta|$. Choose the forward length $V=M/(1+T^5R^3G)$, using the all-length density estimate. The harmonic sum now produces a positive displacement $\ell$ with at least $WV/\ell$ common neighbours. After the linear test, [SmallPerturbation](../MixedCube/SmallPerturbation.lean) removes the integer error exactly and compares two reciprocal values by clearing their denominators. The resulting bound is $NG\le T^8R^6$. The statement uses $A=T^6R^5$, $B=T^{10}R^6$ and a common denominator bound $T^6R^4$ when $M\le R^9$. Taking $T$ to be an arbitrarily small power of $X$ gives the published exponents. The formalized argument for the small branch even gives a common product fraction for $M\le T^{64}R^9$.
 
 No grid assumption on the right labels is needed through this lemma. The integer grid in Theorem 1.1 enters the path count later.
+
+## Lemma 3.1 · A single positive kernel
+
+Use the sum
+$$
+H_p(z)=\sum_{t=1}^p t^{-2}\left|\sum_{j=0}^{t-1}e(jz)\right|^2.
+$$
+For $V\le p$ and $6V|z|\le1$ it satisfies $V\le8H_p(z)$. Each cosine coefficient lies between zero and $2(1+\log p)$. This lets all the arc widths enter a single positive sum.
+
+For each $k$ one may include every translate $y/(Dk)$, with $0\le y<Dk$. This includes the lifts of the two unit residues. After the transform only $Dk\mid u$ survives. At $u\ne0$ the multiplicity is bounded by the ordinary divisor function of $u$. This avoids the estimate for weighted Ramanujan sums and preserves both choices of the Weil majorant. The equality tests and both Parseval arguments apply also when $p$ is composite.
