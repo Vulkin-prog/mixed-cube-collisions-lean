@@ -16,7 +16,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
 | 5.1 | Character mass, fourth norm and low frequency integrals | [Checked](../MixedCube/MomentEstimates.lean) · `Mass.lemma_5_1` |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
-| 5.3 | Low model, two U³ errors and Fourier mass | [Common truncation proved](../MixedCube/ShortModel.lean) · norms open |
+| 5.3 | Low model, two U³ errors and Fourier mass | [Individual U³ costs verified](../MixedCube/TailMember.lean) · summation and additive mass open |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
 | 6.2 | Bilinear estimate with U³ hypothesis | Open |
 | 7.1 | Two congruences on a modular hyperbola | Open |
@@ -90,3 +90,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [SeparatedFourth](../MixedCube/SeparatedFourth.lean) and [SeparatedCube](../MixedCube/SeparatedCube.lean) give the two finite summation theorems for arbitrary mixtures of admissible samples. [OrientedForm](../MixedCube/OrientedForm.lean) passes from individual samples to the full average by testing one position at a time.
 
 [ProgressionExpansion](../MixedCube/ProgressionExpansion.lean) gives the arithmetic weights in the original model exactly. [RowFourth](../MixedCube/RowFourth.lean) proves the masked fourth moment with its density factor and [AuxiliaryFourth](../MixedCube/AuxiliaryFourth.lean) handles the sum by weighted convexity. The three conclusions of Lemma 5.1 are collected in `Mass.Assertions`.
+
+[SubgroupMoment](../MixedCube/SubgroupMoment.lean) gives the exact density factor for every order of a Gowers moment. [ProfileCube](../MixedCube/ProfileCube.lean) uses it at the primitive conductor, and [TailMember](../MixedCube/TailMember.lean) combines the height and conductor factors in the discarded region.

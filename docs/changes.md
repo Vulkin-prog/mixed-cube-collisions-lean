@@ -138,3 +138,7 @@ Otherwise translate just the vertices of a face with nonzero frequency by one. I
 ## Lemma 5.1 · A common progression inside the period
 
 For $l\mid r$, leave the divisibility condition in the periodic function $1_{l\mid x}\psi(x/l)$. At every nonzero Fourier coefficient of this function, multiplying the frequency by $l$ gives exact order $d$. This remains true on passing to a common multiple of the periods. The zero sum at the four positions therefore forces repeated prime powers of the conductors. The first absolute moment on the period supplies the factor $1/l$ and all four real weights remain at the scale $X$. This also accounts for shared prime factors of $l$ and $d$.
+
+## Lemma 5.3 · Normalization before summing
+
+On a common period the eighth power of the $U^3$ norm of the profile is at most $4\tau(r)^8\tau(d)^3/d$. The factors from dilation and the Gauss coefficient combine as $(l/r)^4\le1$ for each $l\mid r$. Divide each discarded profile by $r^{1/4}$, putting that factor into the integral weight. The product of its eighth power and the corresponding real eighth power now admits a single bound proportional to $1/R$ across all denominators. This permits testing the mixtures one position at a time.
