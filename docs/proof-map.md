@@ -216,3 +216,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [PairRemainder](../MixedCube/PairRemainder.lean) starts the short-factor argument. `Marked.kernel_orthogonal` gives exact zero mean for a product of high kernels as soon as the common divisor of the levels is at most the cutoff. `Marked.blocks_budget` and `Marked.pair_remainder` work for arbitrary finite mixtures of translated intervals of the same length.
 
 [CleanSquare](../MixedCube/CleanSquare.lean) reduces the full high-kernel square to the centred indicator on the active pairs. `Marked.Dyad.compare` includes the large-gcd terms, projection remainders and both discarded sets of short arguments.
+
+[BeforeFourier](../MixedCube/BeforeFourier.lean) connects this analysis to a dyadic bilinear sum by exact linearisation, Cauchy–Schwarz and an expansion with two independent moduli. `Marked.Dyad.initial` isolates the centred oscillatory sum on compatible pairs.
