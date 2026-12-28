@@ -226,3 +226,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [PacketControl](../MixedCube/PacketControl.lean) reduces the bare phases to packets with fixed gcds, the full part of the first short argument supported on the shared primes, and two residue classes. `Marked.Dyad.join` proves both directions of the test used to recombine rows and columns.
 
 `Marked.Dyad.bill_bound` in [AtomSum](../MixedCube/AtomSum.lean) rewrites a packet as an inner sum with pairwise cross-coprimality. It uses the exact finite prime-colouring average of the Goldbach Proofs contributors via `TwinSwitch.ETwo` in the pinned KloostermanComplements checkout.
+
+[DIAdapter](../MixedCube/DIAdapter.lean) connects the corrected Deshouillers–Iwaniec inequality to a single dyadic-block interface. The source is `Conjectures.Goldbach.Maynard11over21.fouvry_di_theorem12` in the pinned KloostermanComplements checkout, originally from the Goldbach Proofs contributors. The proof checks the lower bound on every auxiliary spectral height and identifies the inverse and the phase conventions.

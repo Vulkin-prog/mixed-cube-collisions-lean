@@ -329,3 +329,5 @@ The majorant is a box translated by a sum of independent, uniformly distributed 
 `Marked.mixed_phase` is an identity of complex numbers. In particular its reciprocal uses the entire modulus bt even when b and t are not coprime. The small continuous phase is removed with a total error bounded by 256 Z² n² W² N for cutoff n and coefficients bounded by Z². At most W¹¹ packets are used here, allowing the supported part to be as large as W³.
 
 Using all colourings with weights avoids selecting a random cover. The weight of a separated column is bounded by the product of the two short divisor counts. The averaging identity is exact.
+
+The range isolated for the short factor permits signed frequencies up to X^(4/5) and both smooth variables at scale R ≥ X^(49/100). In this range the lower height condition follows directly, even when the frequency exceeds the product of the other two dyadic scales.
