@@ -203,3 +203,7 @@ The argument works entirely with translations. Average along the kernel of the l
 For an input supported on the first half of the cyclic group, the second multiplicative difference of the quadratic modulation is constant wherever the input square contributes. Taking one more norm eliminates this constant. This gives a direct check of invariance without enumerating eight corners.
 
 The three squares are separated by an explicit identity in the basis of the first two rows, valid for any three distinct directions over the reals. The cut lemma treats integer polynomials and uses the interval Fourier mass in a cyclic group of order twice the bound on their absolute value plus one. No arbitrary real sign classification is asserted.
+
+## §12. Repeated last row
+
+To handle a coincident pair, translate the range of the extra form by a multiple of the common divisor near the centre of each tile. Its indicators then have representatives of absolute value at most five times the field size. This proves an explicit L² bound on each translated tile, even when the box contains many tiles. The original two coordinate divisibilities stay in the sum.

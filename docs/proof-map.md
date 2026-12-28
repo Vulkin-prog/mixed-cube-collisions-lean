@@ -128,3 +128,5 @@ In [PrimitiveMode](../MixedCube/PrimitiveMode.lean) the function $\Psi$ is alrea
 In §12, `Zero.four` keeps two U³ norms and two L² norms, all in probability measure. It applies without size restrictions on the four functions over any finite field. `Zero.three` is the analogous bound for three forms with U², U² and L².
 
 The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quadratic modulations on the short support. [TileEstimate](../MixedCube/TileEstimate.lean) includes completion with a linear phase and the clipping to the ambient square. [QuadraticCuts](../MixedCube/QuadraticCuts.lean) controls integral quadratic tests. This part of §12 does not yet include the periodic coefficient or the summation over common divisors.
+
+[FourthMask](../MixedCube/FourthMask.lean) treats the three- and four-direction cases of §12 together. The coefficient on the last row is a parameter. The bound includes all the original divisibility and size tests, and all linear phases.
