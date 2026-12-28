@@ -337,3 +337,5 @@ The stripped integer slope is coprime to the product bc. For zero numerator, fix
 Writing n ≤ H N for the common cutoff, the finite packet estimate saves D³ provided 2304 Z¹⁰ H D⁶ ≤ N and 6291456 Z²⁷ W¹⁰ H³ D¹² N³ ≤ Q, in addition to the stated box-size and divisor hypotheses. This is the unmarked case of the short-factor argument. No estimate for arbitrary marked supports is claimed.
 
 The simultaneous choice in [ChooseExponents](../MixedCube/ChooseExponents.lean) allows the whole short-factor range from 3/10000 to 165/1000, with a possible change of the long scale by any positive integer at most X^ω. Smooth the outer square by 10⁷ independent translates of width ⌊M/Z⌋. The cutoff is ⌊Q²X^(1/10⁶)/M⌋. The proof only needs eventual inequalities and makes no numerical assertion about their starting point.
+
+The two-column trace estimate uses only the spectral support starting at 3/16 in the imported library. The cost of the exceptional spectrum after inserting positive weights Z and W is max(1, Y²/(ZW))^(1/4) at transform scale Y. This estimate alone does not give the needed gain for products above the modulus.

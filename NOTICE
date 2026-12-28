@@ -14,3 +14,14 @@ https://github.com/Vulkin-prog/liouville-chowla-c0/blob/e9598d3fb625b39c2ea6d402
 Original SHA-256 · cebc472fa40f8cfd16fcc4d5fb72c0940c76524d74892d964fb30a402c115235
 The original checks were adapted to Lean 4.37.1 and the module system.
 The original attribution and scope statement are preserved.
+
+The mixed-cusp argument (TwoHeights, TwoColumns, LevelEnergy and modules
+with explicit source notes) adapts parts of the classical DI library,
+under the Apache License 2.0. Copyright the Erdos287 contributors.
+https://github.com/Galuisss/erdos-287-lean/tree/5c8d4de04cfcc78f4fe458a526186930c3f3a6ef
+Goldbach Proofs contributors, Apache License 2.0.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/9477d40ea322195b6f33fc5c2c8621e7e97704b9/lean
+Lean 4.37.1 port in KloostermanComplements, Apache License 2.0.
+https://github.com/Vulkin-prog/kloosterman-complements-lean/tree/0d63503ee187c4c8755a78a681eec8907645113d/Conjectures/TwinPrimes/RedTeamSplitSwitchUpper
+Here each of the two exceptional columns has its own independent weight.
+The estimates apply at one pair of cusps before any sum over levels.

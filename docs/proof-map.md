@@ -238,3 +238,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [FiniteShort](../MixedCube/FiniteShort.lean) puts the analytic pieces together for one common integer target. `Marked.Room.finite` gives the squared bound 800 Z¹¹ (MN)²/W, including all exceptional moduli and frequencies from the reduction. The spectral range is a field of the finite hypotheses with a separate eventual proof.
 
 `Marked.short_eventually` in [ShortFinal](../MixedCube/ShortFinal.lean) gives `ShortEstimate` unconditionally, with the original signed numerator, rational denominator, moving lengths and high-conductor threshold. [SingleInput](../MixedCube/SingleInput.lean) leaves exactly `AboveRange` as a hypothesis of `Progressions.uniform_of_above`.
+
+### The product above the modulus
+
+[TwoHeights](../MixedCube/TwoHeights.lean) and [TwoColumns](../MixedCube/TwoColumns.lean) allow different growth factors on either side of the trace formula. [LevelEnergy](../MixedCube/LevelEnergy.lean) controls one exceptional spectral measure by its ordinary geometric sum. [LevSigned](../MixedCube/LevSigned.lean) treats both signs of the first frequency, including the holomorphic contribution for equal signs. These are individual-level estimates. See [NOTICE](../NOTICE) for the adapted proofs.
