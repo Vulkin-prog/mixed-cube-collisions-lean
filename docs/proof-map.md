@@ -86,3 +86,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [LayerFaces](../MixedCube/LayerFaces.lean) and [LayerOrders](../MixedCube/LayerOrders.lean) give the incidence requirements for the complete means. [LayerSum](../MixedCube/LayerSum.lean) proves the resulting sum inequality, with an independent error term. It applies to arbitrary integral Hölder exponents and twice as many positions.
 
 [SmoothPowers](../MixedCube/SmoothPowers.lean) and [SmoothControls](../MixedCube/SmoothControls.lean) supply arbitrary-order bounds on cyclic samples. [SystemMargin](../MixedCube/SystemMargin.lean) proves a finite separation inequality. Its two geometric hypotheses are verified for the diagonal in [Configurations](../MixedCube/Configurations.lean) and the cube in [CornerBridge](../MixedCube/CornerBridge.lean).
+
+[SeparatedFourth](../MixedCube/SeparatedFourth.lean) and [SeparatedCube](../MixedCube/SeparatedCube.lean) give the two finite summation theorems for arbitrary mixtures of admissible samples. [OrientedForm](../MixedCube/OrientedForm.lean) passes from individual samples to the full average by testing one position at a time.
