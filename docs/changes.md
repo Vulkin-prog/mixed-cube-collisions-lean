@@ -193,3 +193,7 @@ For each block of three differences, it suffices that the empty subset sum be is
 The proof uses the reduced index-$P$ bases from *Complements*, taking bands according to the shortest vector. It keeps the extra real phase exactly. Inversion $x\mapsto x/\lVert x\rVert_2^2$ gives a direct bound for its variation. Average all eight shifts first. On the common square the variation can then be paid before raising the sum to its 64th power. This removes the mixed derivative requirement and the two partial summations of Section 11. The statement only uses a Lipschitz bound on the lattice and the annular support.
 
 With $L$ as in Section 6, the verified range includes $L^{120}\le P\le L^{2305}$, inner radius $T\ge L^{4798}$, period $m_0\le L^{98}$, row heights at most $L^4$, normalized Lipschitz constant $L^{55}$, and $|hD_0|\le m_0L^{34}T^2$, assuming $P\nmid m_0 hD_0$. The finite estimate keeps the average absolute value of the periodic coefficient. No vanishing assumption outside unimodular classes is needed in this estimate.
+
+## §12. Four factors over the plane
+
+The argument works entirely with translations. Average along the kernel of the last row, then apply Cauchy–Schwarz. This retains its L² norm. For three rows, the two differences left over factor through a bijection of the plane. Cauchy–Schwarz in the shift gives both U² norms. For four rows apply this result in the shifted average, then use Hölder in the shift. This replaces the Fourier sum on a line and uses no restriction on the characteristic.

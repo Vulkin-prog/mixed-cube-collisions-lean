@@ -18,7 +18,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
-| 6.2 | Bilinear estimate with U³ hypothesis | Open |
+| 6.2 | Bilinear estimate with U³ hypothesis | Open · [four-factor estimate](../MixedCube/FourWays.lean) · `Zero.four` |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
@@ -124,3 +124,5 @@ The premise `Retained` is one-sided. Every retained class, on every lift, has to
 [ExactDrift](../MixedCube/ExactDrift.lean) keeps the real displacement in the index-$P$ basis from *Complements*. [PairTransfer](../MixedCube/PairTransfer.lean) freezes it in a complete translation average. [MassCauchy](../MixedCube/MassCauchy.lean) and [BandPeriodic](../MixedCube/BandPeriodic.lean) give linear dependence on the mass. [PrimeSlices](../MixedCube/PrimeSlices.lean) retains this mass even on exceptional lines. [ModeChange](../MixedCube/ModeChange.lean) and [ModeBill](../MixedCube/ModeBill.lean) verify the exponents.
 
 In [PrimitiveMode](../MixedCube/PrimitiveMode.lean) the function $\Psi$ is already evaluated on the integral inputs, including the scale change. The inner radius is $T$ and the containing square has radius $R$. Divide by any fixed upper bound on the amplitude before applying the lemma. The angle in `summand` uses orthogonal projection. The numerators of the four original rows can be used without the factor $c$ by putting that factor, the denominator and the integrality test into each one-variable function.
+
+In §12, `Zero.four` keeps two U³ norms and two L² norms, all in probability measure. It applies without size restrictions on the four functions over any finite field. `Zero.three` is the analogous bound for three forms with U², U² and L².
