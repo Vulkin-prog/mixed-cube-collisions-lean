@@ -267,3 +267,7 @@ The proof of the cutoff uses only gcd(m,a) ≤ A. The gcd of the content with a 
 ## Repeated directions (§8)
 
 The count handles ordered pairs, including the swapped order. The proof uses the divisor budget at Y² for the auxiliary integer sizes in Lemma 8.1. This is compatible with every fixed positive subpower allowance.
+
+## Reversibility at the full moduli (§8)
+
+The two linear exclusions are oriented by the sign of each difference pm − b. This costs at most sixteen choices across the four rows and keeps a single intersection of half-spaces for each choice. The reconstruction in [RowRebuild](../MixedCube/RowRebuild.lean) explicitly uses both lifts. It recovers the full modulus conditions before reconstructing the canonical Bézout coefficients.
