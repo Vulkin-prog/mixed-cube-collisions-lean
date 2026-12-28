@@ -79,3 +79,17 @@ For each $v$, repeatedly take the largest remaining squared value and delete the
 ## Proposition 4.2 · Direct summation over all graphs
 
 Write $R$ for a reciprocal density threshold, $E$ for the number of edges and $D$ for the number of ordered collisions at distinct right vertices. Every graph satisfies $E\le M^2/R+24T^{14}RD$. Indeed, if $E>M^2/R$, apply the finite version of Theorem 1.1 at $A=\max(1,M^2/E)\le R$. Then $M^2/(T^{14}A^2)\le D$ and $E\le24M^2/A$. This linear inequality sums over all graphs directly. Each fixed pair of rows has at most $24MT$ preimages for nonzero steps, by counting signed divisors of the unique short integer product. The proof permits composite periods throughout $4000X\le p\le8000X$.
+
+## Lemma 5.3 · An elementary proof of the periodic character estimate
+
+Write $\nu=\max|\widehat f|$ for a function of modulus at most one on $\mathbb Z/q$ satisfying $f(xy)=f(x)f(y)$. The proof gives
+$$
+ \|f\|_{U^3}^8\le 4\tau(q)^3\nu^2 .
+$$
+For the primitive character this gives the needed $q^{-1/8}$ up to a divisor loss. The divisor factor is larger than in Lemma 4.2 of [the cited paper](https://doi.org/10.5281/zenodo.25699099). The new proof treats the full ring at once, including even $q$.
+
+Let $a(x)$ count the annihilator of $x$. Its average is at most $\tau(q)$. Replacing $h$ by $-h$ preserves the absolute value of the square average with steps $h,k$. It exchanges $a(k+h)$ and $a(k-h)$. At cost two in the eighth moment retain only $a(k+h)\le a(k-h)$.
+
+Fix $d=k-h$. Set $r(z)=z(z+d)$ and $K(t)=\#\{z:r(z)=t\}$. For a retained $h$, $K(r(h))\le\tau(q)a(d)$. Indeed, put $u=z-h$ and $b=2h+d$. The equation is $u(u+b)=0$. Split by $l\mid q$, $l\mid u$, $q/l\mid u+b$. Within one piece, two choices $u,v$ satisfy $u(v+b)=v(u+b)=0$, so $b(u-v)=0$. This gives the bound.
+
+For fixed $u$, the equation $u(2h+u+d)=0$ has at most $a(2u)\le2a(u)$ solutions in $h$. Thus $\mathbb E_tK(t)^2\le2\tau(q)$ uniformly in $d$. The square average is $A(r(h))$, where $A(t)=\mathbb E_z f(r(z)-t)\overline{f(r(z))}$. Parseval gives $\mathbb E_t |A(t)|^2\le\nu^2\mathbb E_t K(t)^2$. Multiply by the retained multiplicity, average over $d$, and include the factor two for the sign choice.

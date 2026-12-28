@@ -16,7 +16,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
 | 5.1 | Character mass, fourth norm and low frequency integrals | Open |
 | 5.2 | Additive Fourier and U² errors | Open |
-| 5.3 | Low model, two U³ errors and Fourier mass | Open |
+| 5.3 | Low model, two U³ errors and Fourier mass | [Periodic character estimate](../MixedCube/CharacterCube.lean) checked · summation and real phase open |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
 | 6.2 | Bilinear estimate with U³ hypothesis | Open |
 | 7.1 | Two congruences on a modular hyperbola | Open |
@@ -70,3 +70,7 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those of the pinned Complements and Sampling libraries. [Interchange](../MixedCube/Interchange.lean) proves the exact second-difference identity. [FourthBudget](../MixedCube/FourthBudget.lean) imposes a fourth-moment condition. [Survivors](../MixedCube/Survivors.lean) bounds the size of every atom of the chosen frequency.
 
 [GraphCharge](../MixedCube/GraphCharge.lean) charges edges to collisions in each graph. [MeetingCost](../MixedCube/MeetingCost.lean) controls their multiplicities. [FiniteCube](../MixedCube/FiniteCube.lean) gives the finite bound with the explicit powers $T^{2052}Y^{16}\le M$, $T^{4116}Y^{80}\le MN$ and $T^{17}Y^{10}\|F\|_{U^2}^4\le1$. The density parameter in the graph argument is $1/(TY^4)$.
+
+## Periodic part of the tail estimate
+
+[ZeroFibres](../MixedCube/ZeroFibres.lean) and [DoubleAnnihilator](../MixedCube/DoubleAnnihilator.lean) control a single fibre and its second moment. [OrientSquare](../MixedCube/OrientSquare.lean) chooses the sign of a step. [RegularFibres](../MixedCube/RegularFibres.lean) uses the Fourier energy of the resulting quadratic test. [CharacterCube](../MixedCube/CharacterCube.lean) proves `Local.primitive_eighth` for all conductors.
