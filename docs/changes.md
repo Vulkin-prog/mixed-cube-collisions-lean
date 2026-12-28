@@ -187,3 +187,9 @@ Counting its divisors absorbs the whole choice of $g$. This removes the supporte
 ## Section 11 · Fewer exceptional triples
 
 For each block of three differences, it suffices that the empty subset sum be isolated. Evaluating the cleared polynomial at that pole shows it cannot vanish identically, even when some other subset sums coincide. The exceptional probability is at most $7/P$ per block, bounded by $8/P$ in the proof. Moving both final translations into the initial complete average also allows the smooth multiplier to be frozen before the six Cauchy inequalities.
+
+## Lemma 10.1 · A lattice estimate with first differences only
+
+The proof uses the reduced index-$P$ bases from *Complements*, taking bands according to the shortest vector. It keeps the extra real phase exactly. Inversion $x\mapsto x/\lVert x\rVert_2^2$ gives a direct bound for its variation. Average all eight shifts first. On the common square the variation can then be paid before raising the sum to its 64th power. This removes the mixed derivative requirement and the two partial summations of Section 11. The statement only uses a Lipschitz bound on the lattice and the annular support.
+
+With $L$ as in Section 6, the verified range includes $L^{120}\le P\le L^{2305}$, inner radius $T\ge L^{4798}$, period $m_0\le L^{98}$, row heights at most $L^4$, normalized Lipschitz constant $L^{55}$, and $|hD_0|\le m_0L^{34}T^2$, assuming $P\nmid m_0 hD_0$. The finite estimate keeps the average absolute value of the periodic coefficient. No vanishing assumption outside unimodular classes is needed in this estimate.

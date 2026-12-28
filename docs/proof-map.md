@@ -23,10 +23,10 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
-| 10.1 | Nonzero modes on primitive lattice points | [Complete sum after six differences](../MixedCube/OrderedAverage.lean) · lattice transfer open |
+| 10.1 | Nonzero modes on primitive lattice points | [Proved](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
 | 14.1 | Rectangular products and removal of small conductors | Open |
 
-Sections 11–13 supply the two-axis estimate, the zero mode and the sum of parameter counts used in Sections 6 and 10. Their assembly is open.
+Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly of the estimates in Section 13 remain open.
 
 ## Starting material
 
@@ -118,3 +118,9 @@ The premise `Retained` is one-sided. Every retained class, on every lift, has to
 ## Two remaining functions
 
 [PartialRectangle](../MixedCube/PartialRectangle.lean) leaves a chosen number of variables unexpanded. [ReciprocalLevel](../MixedCube/ReciprocalLevel.lean) gives a fibre bound at every level. [EchoCost](../MixedCube/EchoCost.lean) applies the two-variable Fourier inequality of the seed and [SixSlides](../MixedCube/SixSlides.lean) averages the exceptional shifts. [OrderedAverage](../MixedCube/OrderedAverage.lean) proves the resulting $24P^{-1/128}$ bound for the complete translated pair with the modulus of its periodic coefficient retained.
+
+## Primitive mode
+
+[ExactDrift](../MixedCube/ExactDrift.lean) keeps the real displacement in the index-$P$ basis from *Complements*. [PairTransfer](../MixedCube/PairTransfer.lean) freezes it in a complete translation average. [MassCauchy](../MixedCube/MassCauchy.lean) and [BandPeriodic](../MixedCube/BandPeriodic.lean) give linear dependence on the mass. [PrimeSlices](../MixedCube/PrimeSlices.lean) retains this mass even on exceptional lines. [ModeChange](../MixedCube/ModeChange.lean) and [ModeBill](../MixedCube/ModeBill.lean) verify the exponents.
+
+In [PrimitiveMode](../MixedCube/PrimitiveMode.lean) the function $\Psi$ is already evaluated on the integral inputs, including the scale change. The inner radius is $T$ and the containing square has radius $R$. Divide by any fixed upper bound on the amplitude before applying the lemma. The angle in `summand` uses orthogonal projection. The numerators of the four original rows can be used without the factor $c$ by putting that factor, the denominator and the integrality test into each one-variable function.
