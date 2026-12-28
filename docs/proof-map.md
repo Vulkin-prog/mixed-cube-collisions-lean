@@ -224,3 +224,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 `Marked.Dyad.by_fourier` in [BareControl](../MixedCube/BareControl.lean) reduces the short-factor contribution to partial sums of the bare phase, with no remaining Fourier multiplier. A common subset of signed frequencies and an arbitrary weight depending on the moduli are allowed.
 
 [PacketControl](../MixedCube/PacketControl.lean) reduces the bare phases to packets with fixed gcds, the full part of the first short argument supported on the shared primes, and two residue classes. `Marked.Dyad.join` proves both directions of the test used to recombine rows and columns.
+
+`Marked.Dyad.bill_bound` in [AtomSum](../MixedCube/AtomSum.lean) rewrites a packet as an inner sum with pairwise cross-coprimality. It uses the exact finite prime-colouring average of the Goldbach Proofs contributors via `TwinSwitch.ETwo` in the pinned KloostermanComplements checkout.
