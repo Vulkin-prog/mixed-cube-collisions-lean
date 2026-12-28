@@ -204,3 +204,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 `Progressions.Classes` uses reduced representatives in [0,q), with a nonzero signed numerator, positive denominator and the full condition modulo q/e. `Family.all_lifts` and `Balanced.lift_adjust` turn estimates for common fractions into a maximum over all admissible classes. The proof uses the exact factorization of conductors in `JointConductor`. `StripProduct` controls each regrouping by the number of divisors, and `StripDyads` distributes the weight without multiplicity. `Balanced.small_q` and `Balanced.adjust` are the two sieve steps.
 
 `long_group` and `three_group` include all unit classes and the prescribed height as a consequence. The latter uses `compares_eventually` in [ThreeInput](../MixedCube/ThreeInput.lean), which imports the full proof of the rectangular comparison. `central_groups` uses the uncut form of Theorem 6.1 and transfers it back through all twists, common fractions and small conductors. The separate short-group and above-modulus estimates, as well as the final assembly, remain open.
+
+### Selection before splitting a product into dyads
+
+[ChooseGroups](../MixedCube/ChooseGroups.lean) checks the alternatives on the list of original exponents. The selected smaller factor in the three-group alternative is a single interval. The result uses the regrouping budget in [CollectSides](../MixedCube/CollectSides.lean) for an arbitrary fixed number of inputs.
