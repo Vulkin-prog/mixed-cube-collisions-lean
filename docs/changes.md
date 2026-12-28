@@ -263,3 +263,7 @@ Sum gcd(m,r) over all configurations directly. Once a divisor of m is fixed, req
 ## Retaining the content condition (§8)
 
 The proof of the cutoff uses only gcd(m,a) ≤ A. The gcd of the content with a divides m, and the content divides the product of that gcd and d. This avoids computing the full triple gcd. The remaining factors on X are removed by weighted Cauchy, with all off-diagonal exclusions kept.
+
+## Repeated directions (§8)
+
+The count handles ordered pairs, including the swapped order. The proof uses the divisor budget at Y² for the auxiliary integer sizes in Lemma 8.1. This is compatible with every fixed positive subpower allowance.
