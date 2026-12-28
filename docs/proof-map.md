@@ -148,3 +148,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [SharpDeterminant](../MixedCube/SharpDeterminant.lean) handles all the faces of the actual integral polytope. The error is at most 54 times the number of faces, the displacement allowance, the common box radius and the divisor bound. The general estimate keeps its geometric, arithmetic and scale hypotheses explicit.
 
 [SharpSaving](../MixedCube/SharpSaving.lean) gives the finite two-term bound of §10. With Y = L⁴⁸⁰⁰ the two terms are Y²/L¹⁶ and (LM/c)²δ/L⁹. The factor U¹¹³ covers the uniformity losses and the Fourier bound. `reserve_eventually` permits U = L^ε for every fixed ε > 0. `Feasible` records the size and support conditions to be supplied by the two parameter sets.
+
+[ShortAmplification](../MixedCube/ShortAmplification.lean) handles the first Cauchy step for the weight with its common-divisor restriction. The matching records two interval indices. [ShortProducts](../MixedCube/ShortProducts.lean) proves the resulting lower and upper bounds on the second entry constructed in §8.

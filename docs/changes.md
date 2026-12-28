@@ -243,3 +243,7 @@ Average an independent integral displacement of the first coordinate in addition
 ## Auxiliary prime and aspect ratio (§10)
 
 [ScaleReserve](../MixedCube/ScaleReserve.lean) uses nine iterations of Bertrand’s postulate to avoid the nonzero determinant. The prime number theorem is unnecessary for this choice. [AspectScale](../MixedCube/AspectScale.lean) keeps the content in the aspect ratio until the estimate for (R + p₀)² is inserted. This gives the required saving also at the largest allowed contents.
+
+## A common set of amplifying primes (§7)
+
+[CommonPrimes](../MixedCube/CommonPrimes.lean) uses primes from L to 64L after removing divisors of the representative. The number of primes needed follows from the estimate in *Numerators*. In the first Cauchy step group the primes and the moduli by two additional integer indices. The small variation of each ratio ensures that the recovered entries are positive. Primes dividing n need no preliminary exclusion. The coprimality is recovered on the retained configurations. The bound on (m,a) already forces mn ≠ a on the support.
