@@ -256,3 +256,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevDense](../MixedCube/LevDense.lean) treats the difference column on each full rectangle. [LevIncrement](../MixedCube/LevIncrement.lean) and [LevGridSum](../MixedCube/LevGridSum.lean) give the variation estimate for a logarithmic phase on an affine grid. [LevReduce](../MixedCube/LevReduce.lean) projects a unit onto two quotient moduli whose least common multiple is the original modulus.
 
 [LevBlockRate](../MixedCube/LevBlockRate.lean) keeps the exceptional loss explicit through the spectral estimate for one pair of dyads. The quantity ppm in [LevOverhead](../MixedCube/LevOverhead.lean) equals one millionth in the exponent. The constants are uniform once the main parameter is sufficiently large.
+
+[LevFullJ](../MixedCube/LevFullJ.lean), `Levels.Bench.price_signed`, proves the saving for a nonzero difference and either sign of the second frequency. The two rows and the second frequency run over arbitrary integer intervals up to the prescribed heights. The factor involving the common divisor g of the two slopes is at most √g.

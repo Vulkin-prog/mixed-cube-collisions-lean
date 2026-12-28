@@ -353,3 +353,5 @@ For a difference aiv + bju with u, v coprime, its common divisor with uvr divide
 For a logarithmic phase f and x + w = y + z the mixed difference multiplied by f(x) equals f(xw) − f(yz) + (f(y) − f(x))(f(z) − f(x)). The factorisation of xw − yz makes the mixed variation summable. Two one-dimensional reciprocal estimates then suffice, even when the quotient moduli have common factors.
 
 The choice of the first spectral height cancels the left frequency length from the ratio in [LevPenalty](../MixedCube/LevPenalty.lean). The second height uses the full level divided by the denominator of the rational phase. The size of that denominator enters the final estimate once.
+
+For sparse rows the first height is raised by X^0.075. For dense rows this factor is X^0.04 on rectangles away from zero. The signed contributions to the difference are sorted in cells before separating the frequency dyads. Cells meeting the zero line are summed together. Their small total cardinality is used only once, without a separate triangle inequality for each cell. The uniform saving per packet is X^0.000392, before summation over the slopes.
