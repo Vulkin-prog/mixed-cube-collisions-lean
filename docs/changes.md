@@ -271,3 +271,7 @@ The count handles ordered pairs, including the swapped order. The proof uses the
 ## Reversibility at the full moduli (§8)
 
 The two linear exclusions are oriented by the sign of each difference pm − b. This costs at most sixteen choices across the four rows and keeps a single intersection of half-spaces for each choice. The reconstruction in [RowRebuild](../MixedCube/RowRebuild.lean) explicitly uses both lifts. It recovers the full modulus conditions before reconstructing the canonical Bézout coefficients.
+
+## Large divisors (§8)
+
+At fixed s and t, the line spacing argument used in the third square bounds the number of choices of u by twice the gcd. This suffices and allows us to sum the gcd over the unrestricted coordinate even when neither coprimality is available. The argument does not require the separate least common multiple sum.
