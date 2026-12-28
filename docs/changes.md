@@ -93,3 +93,16 @@ Let $a(x)$ count the annihilator of $x$. Its average is at most $\tau(q)$. Repla
 Fix $d=k-h$. Set $r(z)=z(z+d)$ and $K(t)=\#\{z:r(z)=t\}$. For a retained $h$, $K(r(h))\le\tau(q)a(d)$. Indeed, put $u=z-h$ and $b=2h+d$. The equation is $u(u+b)=0$. Split by $l\mid q$, $l\mid u$, $q/l\mid u+b$. Within one piece, two choices $u,v$ satisfy $u(v+b)=v(u+b)=0$, so $b(u-v)=0$. This gives the bound.
 
 For fixed $u$, the equation $u(2h+u+d)=0$ has at most $a(2u)\le2a(u)$ solutions in $h$. Thus $\mathbb E_tK(t)^2\le2\tau(q)$ uniformly in $d$. The square average is $A(r(h))$, where $A(t)=\mathbb E_z f(r(z)-t)\overline{f(r(z))}$. Parseval gives $\mathbb E_t |A(t)|^2\le\nu^2\mathbb E_t K(t)^2$. Multiply by the retained multiplicity, average over $d$, and include the factor two for the sign choice.
+
+## Lemma 5.2 · Use a discrete trace estimate in place of differentiating the error
+
+For a real frequency $\xi$ take $D=B$ if there is no integer $0<k<B$ with $\|k\xi\|_{\mathbb T}\le B/X$. Otherwise reduce the corresponding fraction and take $D$ to be its denominator. Uniqueness inside $1/(4\lfloor B\rfloor^2)$ gives $\|j\xi\|_{\mathbb T}>D/X$ for $0<j<D$. A cell of width at most $1/(4N)$ contains at most $2M/D$ of the points $m\xi$. If the closest index gap $g$ is shorter than $D$, the determinant identity bounds the cell diameter in index space by $gM/D$. This proves the claimed occupancy in either case.
+
+Let $P$ be a weight on the product interval with $|P|\le A$ and $|P(y+1)-P(y)|\le K/X$. Put $u(i,j)=\sum_m a_m P(mi)e(-\xi mj)$. The cell estimate and the additive large sieve imply
+$$
+ \sum_j |u(i,j)|^2\ll M^2N A^2/D,\qquad
+ \sum_j |u(i+1,j)-u(i,j)|^2\ll M^2N (2K/N)^2/D .
+$$
+Telescope $|u(i,j)|^2$ down to $i=j$ and apply Cauchy. The resulting bound on the weighted bilinear sum is $O(X\sqrt{(A^2+KA)/D})$.
+
+On the central arc use Poisson summation at the displaced frequency for the *linearized* kernel. Its response is exactly one because of the plateau. The linearization error is $O(k/B)$ in supremum norm, and its first difference is $O(1/X)$ by the separate bound on the exact response. Taking $D=k$ gives $O(X/\sqrt B)$ directly. In the complementary case take $D=B$ and $A,K=O(1)$. For the distant fractions a single difference suffices after retaining the factor $1/k^2$ from $T_k^2$. The proofs allow $B^6\le X$ and $B\le M\le N$.
