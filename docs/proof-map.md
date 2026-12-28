@@ -152,3 +152,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [ShortAmplification](../MixedCube/ShortAmplification.lean) handles the first Cauchy step for the weight with its common-divisor restriction. The matching records two interval indices. [ShortProducts](../MixedCube/ShortProducts.lean) proves the resulting lower and upper bounds on the second entry constructed in §8.
 
 [FirstTrim](../MixedCube/FirstTrim.lean) removes equal products and both prime divisibility obstructions for the weight with its common-divisor restriction. The estimate uses the parameter A = L^((1−2ρ)/24) and saves A²⁰ on these terms.
+
+[AllRows](../MixedCube/AllRows.lean) changes variables to the reduced pair of moduli and the signed ratio. `sum_rows` proves the exact identity even after dropping the second product exclusion. [RowCoprime](../MixedCube/RowCoprime.lean) recovers coprimality with both primes.
