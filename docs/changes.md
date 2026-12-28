@@ -291,3 +291,7 @@ The four remaining dyad restrictions on the arguments of F can be read from its 
 ## Summing the Möbius terms (§13)
 
 Choose a term of maximal absolute value separately for each pair of patterns. This permits the period and the active set to depend on the pair, as allowed in [JointCount](../MixedCube/JointCount.lean). If a long divisor occurs, the elementary estimate suffices with the empty active set and period one. This reduces both cases to one bound without imposing an extra common period on different pairs.
+
+### §7. Initial gcd cutoff
+
+The cyclic function may be any extension agreeing on the positive dyad. Two prefixes implement the restriction and the condition on the gcd. This avoids applying a separate interval truncation to the convolution error, and allows one cyclic extension for both dyads. Large steps, including multiples of the cyclic prime, require a separate singleton case before inversion.
