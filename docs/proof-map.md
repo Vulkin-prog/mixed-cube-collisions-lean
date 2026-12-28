@@ -18,7 +18,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
-| 6.2 | Bilinear estimate with U³ hypothesis | Open · [per-packet determinant savings](../MixedCube/PacketEstimate.lean) |
+| 6.2 | Bilinear estimate with U³ hypothesis | Open · [three squares for bounded gcd](../MixedCube/ControlledRaw.lean) |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
@@ -184,3 +184,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [SelectFrame](../MixedCube/SelectFrame.lean) equates each selected matrix sum to the determinant sum with all gates and periodic filters. [PacketEstimate](../MixedCube/PacketEstimate.lean) proves both savings for every packet of the third square, including the cost of the Möbius expansion. Its density certificate satisfies the visibility and activity tests of Lemma 9.1.
 
 [TwoPacketPrices](../MixedCube/TwoPacketPrices.lean) cancels the squared content. [SumPacket](../MixedCube/SumPacket.lean) applies the joint density estimate to the actual residue sets. [SumContent](../MixedCube/SumContent.lean) counts contents and orientations. [SumMinors](../MixedCube/SumMinors.lean) sums the two estimates with the positive and reciprocal powers of the signed minor.
+
+`Band.third_gain` absorbs both determinant sums and the deleted repeated parameters. `BackwardSquares` and `ControlledRaw` give a single finite inequality for the original congruence sum under the gcd cutoff and a cyclic norm hypothesis. The square of this sum is at most x¹³Y⁴/A, where A = L^((1−2ρ)/24). The factor x includes the loss from the lower bound for the common prime pool.
