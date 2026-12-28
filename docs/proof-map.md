@@ -13,7 +13,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 2.3 | Opening edges and rational approximations | [Checked](../MixedCube/OpeningConclusion.lean) · `Graph.lemma_2_3` |
 | 3.1 | Two estimates for the second moment of paths | [Checked](../MixedCube/PairConclusion.lean) · `Pairs.lemma_3_1` |
 | 4.1 | Two-sided bound in the U³ norm for both models | Open |
-| 4.2 | Mixed cube | [Choice of a mode](../MixedCube/ChosenInsertion.lean) and [arc bound](../MixedCube/RowsToArcs.lean) checked · graph average open |
+| 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
 | 5.1 | Character mass, fourth norm and low frequency integrals | Open |
 | 5.2 | Additive Fourier and U² errors | Open |
 | 5.3 | Low model, two U³ errors and Fourier mass | Open |
@@ -68,3 +68,5 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 ## Mixed cube
 
 The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those of the pinned Complements and Sampling libraries. [Interchange](../MixedCube/Interchange.lean) proves the exact second-difference identity. [FourthBudget](../MixedCube/FourthBudget.lean) imposes a fourth-moment condition. [Survivors](../MixedCube/Survivors.lean) bounds the size of every atom of the chosen frequency.
+
+[GraphCharge](../MixedCube/GraphCharge.lean) charges edges to collisions in each graph. [MeetingCost](../MixedCube/MeetingCost.lean) controls their multiplicities. [FiniteCube](../MixedCube/FiniteCube.lean) gives the finite bound with the explicit powers $T^{2052}Y^{16}\le M$, $T^{4116}Y^{80}\le MN$ and $T^{17}Y^{10}\|F\|_{U^2}^4\le1$. The density parameter in the graph argument is $1/(TY^4)$.
