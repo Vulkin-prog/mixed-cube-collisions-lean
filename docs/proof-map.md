@@ -24,7 +24,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
 | 10.1 | Nonzero modes on primitive lattice points | [Proved](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
-| 14.1 | Rectangular products and removal of small conductors | Open · [Lifts](../MixedCube/BoxTransfer.lean), [small moduli](../MixedCube/ProductFee.lean), [long](../MixedCube/LongGroup.lean), [three intervals](../MixedCube/ThreeGroup.lean) and [central](../MixedCube/CentralGroups.lean) cases proved |
+| 14.1 | Rectangular products and removal of small conductors | Open · [Complete deduction](../MixedCube/UniformReduction.lean) from [two explicit inputs](../MixedCube/OpenInputs.lean) |
 
 Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly of the estimates in Section 13 remain open.
 
@@ -208,3 +208,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 ### Selection before splitting a product into dyads
 
 [ChooseGroups](../MixedCube/ChooseGroups.lean) checks the alternatives on the list of original exponents. The selected smaller factor in the three-group alternative is a single interval. The result uses the regrouping budget in [CollectSides](../MixedCube/CollectSides.lean) for an arbitrary fixed number of inputs.
+
+### Uniformity in Proposition 14.1
+
+`Rectangular` in [RectangleStatement](../MixedCube/RectangleStatement.lean) is the target at comparable scales. The fixed number j of sides may be greater than fourteen. The theorem `Uniformity.rectangular` specializes a statement with a wider range for the product Y, as low as X^(1−μ). `uniform_reduction` proves that wider statement under the two remaining dispersion estimates grouped in `Dispersions`. The two pending estimates enter explicitly as hypotheses and share a single smaller height. The parameters are chosen before the list, the dyad, its coefficients and the cutoff.

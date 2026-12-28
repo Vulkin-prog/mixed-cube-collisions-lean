@@ -2,5 +2,5 @@ module
 
 public import MixedCube.Seed
 public import MixedCube.CentralConclusion
-public import MixedCube.ThreeInput
-public import MixedCube.RectangleReduction
+public import MixedCube.RectangleStatement
+public import MixedCube.UniformReduction
