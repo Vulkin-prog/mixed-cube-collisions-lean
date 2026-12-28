@@ -242,3 +242,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 ### The product above the modulus
 
 [TwoHeights](../MixedCube/TwoHeights.lean) and [TwoColumns](../MixedCube/TwoColumns.lean) allow different growth factors on either side of the trace formula. [LevelEnergy](../MixedCube/LevelEnergy.lean) controls one exceptional spectral measure by its ordinary geometric sum. [LevSigned](../MixedCube/LevSigned.lean) treats both signs of the first frequency, including the holomorphic contribution for equal signs. These are individual-level estimates. See [NOTICE](../NOTICE) for the adapted proofs.
+
+[LevReciprocal](../MixedCube/LevReciprocal.lean) gives an explicit correlation bound over the units of any modulus q with d |aᵢ| < q for both nonzero slopes. The two additive offsets have common denominator d and can differ. The coefficient is 16 Z² |a₁| in front of H² + qd under the divisor and dyadic count assumptions of `Scope`.
