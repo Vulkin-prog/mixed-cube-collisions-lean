@@ -165,3 +165,7 @@ $\left|\mathbb E_x F(x)v(x\bmod q)\right|^8\le 2q\|F\|_{U^3}^8$ when $F$ is supp
 ## Lemma 7.1 · Larger range for the simultaneous congruences
 
 Divide both variables by the common step modulo the hyperbola modulus $s$, and choose increasing lifts. The resulting intervals can be translated independently. Four applications of the existing initial rectangle estimate suffice. For $s$ sufficiently large, $C\ge1$ and $0<\Delta\le C$, the bound $340 C\Delta s/D^2$ holds whenever $D^2\le\Delta s^{1/3}$ and $(D,s)=1$. This includes the stated range as soon as $s\ge L^{81}$. The count allows arbitrary subsets of the indicated progressions.
+
+## Lemma 8.1 · Six divisor choices without primitive normalization
+
+Fix one actual pattern as a reference. Its rows provide bounded representatives of both directions. For any parallel row $B$ and reference row $A$, use $B_2(A\cdot Z)=A_2(B\cdot Z)$. If $p$ does not divide $A\cdot Z$, it divides $B_2=r(j-k)$, hence $b$. This works without taking a primitive direction. After the two prime choices, the two ratios, the common prime and the common factor each require one divisor choice. The remaining two offsets follow by taking the determinant of two parallel rows. For a common divisor-function bound $T$ on the relevant integers the final count is at most $(2T)^6$.
