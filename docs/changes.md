@@ -19,3 +19,9 @@ This also covers $q=1$, powers of two, zero-length arcs and closed arcs crossing
 Write $D=1/\lambda$, $K=M/(100D^2)$ and let $n_h$ count the representations of a nonzero difference. For $n_h\ge K$, the first linear test gives $r_h\le 2048M/n_h$ with $\|2r_h h\alpha\|\le48 E/n_h$. Retain **all** the integers $2r_h h j$ for $1\le j\le n_h/K$. Their absolute values are at most $10^7D^2M$ and their errors are at most $48 E/K$. Given the integer, $h$ must be a signed divisor and $j$ is then unique. This counts the multiplicities in one sum and eliminates the dyadic selection.
 
 Suppose $T\ge1$ dominates $\tau$ through $X^{20}$, $M\le X$, $10^{16}TD^2\le M$ and $10^7D^2E\le1$. The second linear test yields a reduced $a/Q$ with $Q\le10^{11}TD^2$ and $M^2|Q\alpha-a|\le120000TD^2E$. These numerical constants are sufficient and have not been optimized. The finite statement allows signed inputs with $|z|\le4M$. The asymptotic statement specializes it to the domain in the article.
+
+## Lemma 2.3 · Selecting the opening edges
+
+The initial marking can be done at all real scales at once. In one column pick the leftmost bad starting point and a witnessing forward interval. Discard its starting point and every bad point it covers. Continue from the remaining points. The resulting intervals have disjoint interiors and total length at most $9M$. This gives the required density at every later choice of length, with no union over scales.
+
+For the third neighbour write $t_r$ for the gap to the next neighbour and $y$ for a later one. At fixed $y$ the intervals $(y-r-t_r,y-r]$ are disjoint. Thus the sum of $t_r/(y-r)$ over $r<y$ is at most $1+\log(8M)$. Discarding large row sums leaves enough long extensions in a single window $W=M/(T^3R^3)$. This replaces the quartile selection and the block endpoints. The output pair still consists of consecutive neighbours in the original graph.
