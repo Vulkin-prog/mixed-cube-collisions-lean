@@ -142,3 +142,7 @@ For $l\mid r$, leave the divisibility condition in the periodic function $1_{l\m
 ## Lemma 5.3 · Normalization before summing
 
 On a common period the eighth power of the $U^3$ norm of the profile is at most $4\tau(r)^8\tau(d)^3/d$. The factors from dilation and the Gauss coefficient combine as $(l/r)^4\le1$ for each $l\mid r$. Divide each discarded profile by $r^{1/4}$, putting that factor into the integral weight. The product of its eighth power and the corresponding real eighth power now admits a single bound proportional to $1/R$ across all denominators. This permits testing the mixtures one position at a time.
+
+## Lemma 5.3 · Compare the smooth models separately with the short model
+
+Each of the two high portions satisfies the target decay on its own. The comparison of the two smooth models follows by the triangle inequality. These estimates are uniform for every $R\ge1$ with $R^2\le B$ and $R^3\le M$.
