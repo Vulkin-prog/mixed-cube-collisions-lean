@@ -53,3 +53,9 @@ For each $k$ one may include every translate $y/(Dk)$, with $0\le y<Dk$. This in
 Here is a finite alternative to the Euler product. If $D\mid d^i$ and $j\ge1$, divide every prime exponent of $D$ by $j$ with remainder. This gives $D=ab^j$ with $a\mid d^j$. Thus the number of such $D\le X$ is at most $\tau(d^j)X^{1/j}$. For any fixed positive loss choose $j$ sufficiently large and apply the ordinary divisor bound to $d^j$. The argument is uniform for $d\le X$.
 
 For a fixed difference of fractions, the residue count retains $2\tau(d)\sqrt{d\gcd(v,d)}$. Comparing any two solutions cancels two units and gives a monic quadratic test modulo $d/\gcd(v,d)$, so there is no need to identify the gcd of the leading coefficient separately.
+
+## Lemma 3.1 · One spacing argument
+
+For two right vertices use $I=1+N|\beta h|/M$ and $J=1+N|\beta|$. The difference condition on both edges gives $|h|\le M$, hence $I\le J$. The reciprocal difference argument already used in Section 2 gives span at most $129M/I$ for a fixed rational difference. No differentiation is needed.
+
+Write $k$ for the reduced denominator after multiplication by $P=dD$. The two edge budgets give $P^2 k\le A^2$ and $JP^2 k\le BA$. For two distinct differences, the denominators $k,k'$ thus satisfy $JP^4kk'\le BA^3$. Their spacing is at least $1/(Pkk')\ge JP^3/(BA^3)$. This gives the required count in one interval, with no division into ranges of $k$ or $I$.
