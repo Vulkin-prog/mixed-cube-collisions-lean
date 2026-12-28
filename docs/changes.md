@@ -287,3 +287,7 @@ Normalize a denominator by its sign and absolute value. Multiplication by its fu
 ## Size tests (§8)
 
 The four remaining dyad restrictions on the arguments of F can be read from its support. The exact region therefore uses eight common inequalities and twelve per pattern. [GateLevels](../MixedCube/GateLevels.lean) distinguishes strict lower limits from closed upper limits even when the real threshold is an integer.
+
+## Summing the Möbius terms (§13)
+
+Choose a term of maximal absolute value separately for each pair of patterns. This permits the period and the active set to depend on the pair, as allowed in [JointCount](../MixedCube/JointCount.lean). If a long divisor occurs, the elementary estimate suffices with the empty active set and period one. This reduces both cases to one bound without imposing an extra common period on different pairs.
