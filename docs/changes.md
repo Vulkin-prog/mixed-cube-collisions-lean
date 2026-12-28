@@ -47,3 +47,9 @@ $$
 For $V\le p$ and $6V|z|\le1$ it satisfies $V\le8H_p(z)$. Each cosine coefficient lies between zero and $2(1+\log p)$. This lets all the arc widths enter a single positive sum.
 
 For each $k$ one may include every translate $y/(Dk)$, with $0\le y<Dk$. This includes the lifts of the two unit residues. After the transform only $Dk\mid u$ survives. At $u\ne0$ the multiplicity is bounded by the ordinary divisor function of $u$. This avoids the estimate for weighted Ramanujan sums and preserves both choices of the Weil majorant. The equality tests and both Parseval arguments apply also when $p$ is composite.
+
+## Lemma 3.1 · Counting the possible values of D
+
+Here is a finite alternative to the Euler product. If $D\mid d^i$ and $j\ge1$, divide every prime exponent of $D$ by $j$ with remainder. This gives $D=ab^j$ with $a\mid d^j$. Thus the number of such $D\le X$ is at most $\tau(d^j)X^{1/j}$. For any fixed positive loss choose $j$ sufficiently large and apply the ordinary divisor bound to $d^j$. The argument is uniform for $d\le X$.
+
+For a fixed difference of fractions, the residue count retains $2\tau(d)\sqrt{d\gcd(v,d)}$. Comparing any two solutions cancels two units and gives a monic quadratic test modulo $d/\gcd(v,d)$, so there is no need to identify the gcd of the leading coefficient separately.

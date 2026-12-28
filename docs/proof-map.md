@@ -11,7 +11,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 2.1 | A reduced approximation to the quadratic coefficient | [Checked](../MixedCube/QuadraticReturn.lean) · `Recurrence.lemma_2_1` |
 | 2.2 | Quadratic fibres, an arc and a prescribed value | [Checked](../MixedCube/FibreConclusion.lean) · `Fibre.lemma_2_2` |
 | 2.3 | Opening edges and rational approximations | [Checked](../MixedCube/OpeningConclusion.lean) · `Graph.lemma_2_3` |
-| 3.1 | Two estimates for the second moment of paths | [Transform and both spectral bounds checked](../MixedCube/CostBounds.lean) · path assembly open |
+| 3.1 | Two estimates for the second moment of paths | [Transform](../MixedCube/CostBounds.lean) and [residue count](../MixedCube/PairRootCount.lean) checked · path assembly open |
 | 4.1 | Two-sided bound in the U³ norm for both models | Open |
 | 4.2 | Mixed cube | Open |
 | 5.1 | Character mass, fourth norm and low frequency integrals | Open |
@@ -54,3 +54,5 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 
 * [PositiveBand](../MixedCube/PositiveBand.lean) and [BandSpectrum](../MixedCube/BandSpectrum.lean) give the lower bound on every required arc and the cosine expansion. [PairModes](../MixedCube/PairModes.lean) factors the complete transform.
 * [UnitBound](../MixedCube/UnitBound.lean) specializes the formalized general Kloosterman estimate `Conjectures.SieveParity.KloostermanGeneralWeilBound` from the pinned dependency. [CostBounds](../MixedCube/CostBounds.lean) proves both estimates for the extended sum.
+
+* [SmoothCount](../MixedCube/SmoothCount.lean) and [ReducedProduct](../MixedCube/ReducedProduct.lean) split the denominator. [PairClasses](../MixedCube/PairClasses.lean) recovers the centre modulo the residual denominator. [PairShift](../MixedCube/PairShift.lean) and [PairRootCount](../MixedCube/PairRootCount.lean) give the translate and the original square-root bound, including the case of modulus one.
