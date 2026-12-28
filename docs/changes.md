@@ -333,3 +333,5 @@ Using all colourings with weights avoids selecting a random cover. The weight of
 The range isolated for the short factor permits signed frequencies up to X^(4/5) and both smooth variables at scale R ≥ X^(49/100). In this range the lower height condition follows directly, even when the frequency exceeds the product of the other two dyadic scales.
 
 The stripped integer slope is coprime to the product bc. For zero numerator, fixing the second column and first frequency forces b and c to divide a fixed nonzero integer. For coincidences of refined frequencies, the difference of the two first frequencies gives the same test. This gives bounds 8 Z² N² n for zero frequencies and 96 Z⁴ N⁴ n² for the second moment of multiplicities, provided n ≤ N². Here n denotes the frequency cutoff.
+
+Writing n ≤ H N for the common cutoff, the finite packet estimate saves D³ provided 2304 Z¹⁰ H D⁶ ≤ N and 6291456 Z²⁷ W¹⁰ H³ D¹² N³ ≤ Q, in addition to the stated box-size and divisor hypotheses. This is the unmarked case of the short-factor argument. No estimate for arbitrary marked supports is claimed.

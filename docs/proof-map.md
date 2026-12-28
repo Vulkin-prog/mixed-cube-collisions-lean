@@ -232,3 +232,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [RowEnergy](../MixedCube/RowEnergy.lean) and [ModeSum](../MixedCube/ModeSum.lean) identify the second square with the smoothed reciprocal-phase sum. The two extended moduli have the precise order used by the spectral input, and the proof of the identity on the common denominator permits non-coprime numerators on each side.
 
 [ZeroCount](../MixedCube/ZeroCount.lean) and [RefinedEnergy](../MixedCube/RefinedEnergy.lean) control zero numerators and the full multiplicity second moment respectively.
+
+[PowerMargin](../MixedCube/PowerMargin.lean) gives a finite bound on every cross-coprime packet. It combines the multiplicity estimates, the zero response and the corrected dyadic estimate. The partition handles overlapping input windows by assigning each nonzero mode to one window.
