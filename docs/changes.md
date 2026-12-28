@@ -223,3 +223,7 @@ At fixed integral first entry of the second column, multiply each displaced test
 ## §10. Regularity after averaging over integer thresholds
 
 The score is the proportion of displacements for which every inequality holds. Changing the first column by one lattice step shifts the permitted set of displacements by at most the largest change of one threshold, rounded up. This gives a Lipschitz bound independent of the number of cuts. For a fixed displacement the accepted first entries on the fibre form an integer interval. Geometric summation gives the supremum bound with the full reciprocal frequency gain. The phase conversion to the orthogonal projection retains the determinant exactly. For |h| ≤ m L²⁵ the normalized envelope satisfies the L⁵⁵ Lipschitz estimate required in the check of Lemma 10.1.
+
+## §10. Unit averaging
+
+For an arbitrary residue of the first column let g be the gcd of the period and the value of the linear form. If a unit activates a mode, the frequency is a multiple of g, and at most g units can activate it. Summation over the signed multiples cancels this factor. The resulting loss is at most twice the divisor count of the period times the harmonic sum. Transitivity of a unit orbit is unnecessary.
