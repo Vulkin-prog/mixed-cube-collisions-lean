@@ -239,3 +239,7 @@ Average an independent integral displacement of the first coordinate in addition
 ## Returning to the original inequalities (§10)
 
 [LevelCard](../MixedCube/LevelCard.lean) counts singular and regular slices separately. For any nonconstant integral face the level count is at most 18 times the box radius and the divisor bound. [ShiftedFrame](../MixedCube/ShiftedFrame.lean) and [ShiftDistance](../MixedCube/ShiftDistance.lean) keep track of the extra first-coordinate displacement. Its contribution to the threshold error includes the slope of the determinant line.
+
+## Auxiliary prime and aspect ratio (§10)
+
+[ScaleReserve](../MixedCube/ScaleReserve.lean) uses nine iterations of Bertrand’s postulate to avoid the nonzero determinant. The prime number theorem is unnecessary for this choice. [AspectScale](../MixedCube/AspectScale.lean) keeps the content in the aspect ratio until the estimate for (R + p₀)² is inserted. This gives the required saving also at the largest allowed contents.

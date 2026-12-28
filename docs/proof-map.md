@@ -18,7 +18,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
-| 6.2 | Bilinear estimate with U³ hypothesis | Open · [determinant estimate with sharp cuts](../MixedCube/SharpDeterminant.lean) |
+| 6.2 | Bilinear estimate with U³ hypothesis | Open · [two savings in the determinant sum](../MixedCube/SharpSaving.lean) |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
@@ -146,3 +146,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [SmoothedEstimate](../MixedCube/SmoothedEstimate.lean) combines the constant and oscillatory terms, using a dual Fourier bound on a general periodic weight. `Fourier.dvd` evaluates the cost of a single congruence, including signed divisors of the period.
 
 [SharpDeterminant](../MixedCube/SharpDeterminant.lean) handles all the faces of the actual integral polytope. The error is at most 54 times the number of faces, the displacement allowance, the common box radius and the divisor bound. The general estimate keeps its geometric, arithmetic and scale hypotheses explicit.
+
+[SharpSaving](../MixedCube/SharpSaving.lean) gives the finite two-term bound of §10. With Y = L⁴⁸⁰⁰ the two terms are Y²/L¹⁶ and (LM/c)²δ/L⁹. The factor U¹¹³ covers the uniformity losses and the Fourier bound. `reserve_eventually` permits U = L^ε for every fixed ε > 0. `Feasible` records the size and support conditions to be supplied by the two parameter sets.
