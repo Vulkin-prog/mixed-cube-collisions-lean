@@ -25,3 +25,9 @@ Suppose $T\ge1$ dominates $\tau$ through $X^{20}$, $M\le X$, $10^{16}TD^2\le M$ 
 The initial marking can be done at all real scales at once. In one column pick the leftmost bad starting point and a witnessing forward interval. Discard its starting point and every bad point it covers. Continue from the remaining points. The resulting intervals have disjoint interiors and total length at most $9M$. This gives the required density at every later choice of length, with no union over scales.
 
 For the third neighbour write $t_r$ for the gap to the next neighbour and $y$ for a later one. At fixed $y$ the intervals $(y-r-t_r,y-r]$ are disjoint. Thus the sum of $t_r/(y-r)$ over $r<y$ is at most $1+\log(8M)$. Discarding large row sums leaves enough long extensions in a single window $W=M/(T^3R^3)$. This replaces the quartile selection and the block endpoints. The output pair still consists of consecutive neighbours in the original graph.
+
+## Lemma 2.3 · Real lifts and the intercept
+
+The finite version assumes error at most $4/N$ and allows signed vertices on both sides. A linear level common to the entire triple gives the exact affine lift. Subtracting the affine identities at two different points bounds the oscillation of the residual polynomial. Two applications of the arc estimate then control the intercept. The monotonicity step uses the factorization of a difference of quadratics, so it only needs inequalities at the sampled points.
+
+The split between the two branches is $M=T^{20}R^6$. The parameter $T$ pays for fixed constants, the harmonic sum and divisor counts. The common rational slope, the grid approximation and the exact product congruence all hold on the original selected edges. On every subset $U$ of a pair's row containing at least $2T$ points, two points have separation at least $|U|\sqrt{Q}/(4T)$.
