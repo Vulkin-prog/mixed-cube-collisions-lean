@@ -207,3 +207,7 @@ The three squares are separated by an explicit identity in the basis of the firs
 ## §12. Repeated last row
 
 To handle a coincident pair, translate the range of the extra form by a multiple of the common divisor near the centre of each tile. Its indicators then have representatives of absolute value at most five times the field size. This proves an explicit L² bound on each translated tile, even when the box contains many tiles. The original two coordinate divisibilities stay in the sum.
+
+## §12. Summing the two densities
+
+The density is kept as gcd divided by the modulus until the last sum. In the last factor it can be kept as gcd of the least common multiple with the exact denominator divided by that least common multiple. For the final estimate the arithmetic–geometric mean inequality reduces the product of square roots to two harmonic sums.
