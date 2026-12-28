@@ -283,3 +283,7 @@ With no extra gcd bin, the coprimalities in a single pattern test just three pri
 ## Signed rational rows (§10)
 
 Normalize a denominator by its sign and absolute value. Multiplication by its full value would square its size, exceeding the height allowed by the determinant estimate. The sign convention preserves the row heights and the integer arguments, including negative inputs to the cyclic read.
+
+## Size tests (§8)
+
+The four remaining dyad restrictions on the arguments of F can be read from its support. The exact region therefore uses eight common inequalities and twelve per pattern. [GateLevels](../MixedCube/GateLevels.lean) distinguishes strict lower limits from closed upper limits even when the real threshold is an integer.

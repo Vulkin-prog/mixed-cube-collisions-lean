@@ -176,3 +176,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [ActiveSet](../MixedCube/ActiveSet.lean) constructs a unit-stable support and proves the visibility condition and both row tests for every lift. [ShortRows](../MixedCube/ShortRows.lean) verifies the L⁴ bounds on the numerators and signed denominators. [ActiveDensity](../MixedCube/ActiveDensity.lean) prepares these sets for the joint density estimate of Lemma 9.1.
 
 [SignedAxis](../MixedCube/SignedAxis.lean) normalizes signs while retaining the exact height. [IsolatedRows](../MixedCube/IsolatedRows.lean) constructs a permutation for each possible cross-coincidence. [PacketQuad](../MixedCube/PacketQuad.lean) proves the four-weight identity and both U³ bounds for the permuted forms.
+
+[PatternGates](../MixedCube/PatternGates.lean) translates twelve inequalities per pattern, including the two strict exclusions. [PacketGates](../MixedCube/PacketGates.lean) shares eight walls between the patterns, for a total of at most 32 nonconstant tests with integral normals.
