@@ -254,3 +254,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevCrossing](../MixedCube/LevCrossing.lean) controls the energy of equal differences in two independent rows by integral spacing. [LevSparse](../MixedCube/LevSparse.lean) applies the Weil–Estermann bound on the unramified part of each slope.
 
 [LevDense](../MixedCube/LevDense.lean) treats the difference column on each full rectangle. [LevIncrement](../MixedCube/LevIncrement.lean) and [LevGridSum](../MixedCube/LevGridSum.lean) give the variation estimate for a logarithmic phase on an affine grid. [LevReduce](../MixedCube/LevReduce.lean) projects a unit onto two quotient moduli whose least common multiple is the original modulus.
+
+[LevBlockRate](../MixedCube/LevBlockRate.lean) keeps the exceptional loss explicit through the spectral estimate for one pair of dyads. The quantity ppm in [LevOverhead](../MixedCube/LevOverhead.lean) equals one millionth in the exponent. The constants are uniform once the main parameter is sufficiently large.

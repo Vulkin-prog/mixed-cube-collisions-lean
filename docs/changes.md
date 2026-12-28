@@ -351,3 +351,5 @@ A single Mellin parameter separates the two coefficient sums from the smoothed m
 For a difference aiv + bju with u, v coprime, its common divisor with uvr divides |ai|·|bj|·r. This pointwise estimate keeps both row indices and allows a larger spectral height for sparse rows. The basic bound in [LevRates](../MixedCube/LevRates.lean) costs no arithmetic term when the exchange range is empty.
 
 For a logarithmic phase f and x + w = y + z the mixed difference multiplied by f(x) equals f(xw) − f(yz) + (f(y) − f(x))(f(z) − f(x)). The factorisation of xw − yz makes the mixed variation summable. Two one-dimensional reciprocal estimates then suffice, even when the quotient moduli have common factors.
+
+The choice of the first spectral height cancels the left frequency length from the ratio in [LevPenalty](../MixedCube/LevPenalty.lean). The second height uses the full level divided by the denominator of the rational phase. The size of that denominator enters the final estimate once.
