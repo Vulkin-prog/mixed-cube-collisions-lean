@@ -8,7 +8,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 1.2 | Covering both label sets by short arcs outside an exceptional edge set | Open |
 | 1.3 | Maximal interval estimates for ψ and π, η < 1/19200 | Open |
 | 1.4 | Divisor functions, sum over divisors and admissible residues | Open |
-| 2.1 | A reduced approximation to the quadratic coefficient | Open |
+| 2.1 | A reduced approximation to the quadratic coefficient | [Checked](../MixedCube/QuadraticReturn.lean) · `Recurrence.lemma_2_1` |
 | 2.2 | Quadratic fibres, an arc and a prescribed value | [Checked](../MixedCube/FibreConclusion.lean) · `Fibre.lemma_2_2` |
 | 2.3 | Opening edges and rational approximations | Open |
 | 3.1 | Two estimates for the second moment of paths | Open |
@@ -37,3 +37,7 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 * [SquareStep](../MixedCube/SquareStep.lean) gives the prime exponents of the modulus in the paper and its universal divisibility property.
 * [RootClasses](../MixedCube/RootClasses.lean) counts classes for an arbitrary finite set of integers in a single fibre.
 * [QuadraticFibres](../MixedCube/QuadraticFibres.lean) handles unwrapped representatives of a circular arc. [DivisorLoss](../MixedCube/DivisorLoss.lean) supplies the simultaneous subpower bound needed for the conclusion.
+
+## Quadratic recurrence
+
+[LinearTest](../MixedCube/LinearTest.lean) uses the single-level argument of [Complements](https://github.com/Vulkin-prog/kloosterman-complements-lean/blob/0d63503ee187c4c8755a78a681eec8907645113d/KloostermanComplements/LinearReturn.lean). [DifferenceMass](../MixedCube/DifferenceMass.lean) double counts the nonzero differences. [ShortMultiples](../MixedCube/ShortMultiples.lean) converts them to at least $M/T$ distinct hits for a linear phase. The finite theorem is `Recurrence.Test.reduced`. In `Recurrence.lemma_2_1`, η specifies the two input power savings, while ε is any positive output exponent. The convention $M\le X$ holds throughout the paper.

@@ -13,3 +13,9 @@ For a fixed $d$ the solutions lie in one class modulo $\operatorname{lcm}(d,q/d)
 $$\tau(q)\bigl(2\sqrt q+8qU\bigr).$$
 
 This also covers $q=1$, powers of two, zero-length arcs and closed arcs crossing zero. It makes both losses explicit, with no change to the hypotheses or the asymptotic conclusion.
+
+## Lemma 2.1 · Counting short multiples directly
+
+Write $D=1/\lambda$, $K=M/(100D^2)$ and let $n_h$ count the representations of a nonzero difference. For $n_h\ge K$, the first linear test gives $r_h\le 2048M/n_h$ with $\|2r_h h\alpha\|\le48 E/n_h$. Retain **all** the integers $2r_h h j$ for $1\le j\le n_h/K$. Their absolute values are at most $10^7D^2M$ and their errors are at most $48 E/K$. Given the integer, $h$ must be a signed divisor and $j$ is then unique. This counts the multiplicities in one sum and eliminates the dyadic selection.
+
+Suppose $T\ge1$ dominates $\tau$ through $X^{20}$, $M\le X$, $10^{16}TD^2\le M$ and $10^7D^2E\le1$. The second linear test yields a reduced $a/Q$ with $Q\le10^{11}TD^2$ and $M^2|Q\alpha-a|\le120000TD^2E$. These numerical constants are sufficient and have not been optimized. The finite statement allows signed inputs with $|z|\le4M$. The asymptotic statement specializes it to the domain in the article.
