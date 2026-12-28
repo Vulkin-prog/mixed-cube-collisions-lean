@@ -136,3 +136,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [OneCoordinate](../MixedCube/OneCoordinate.lean) constructs the table by Fourier transformation of a sparse fibre. [SignalTests](../MixedCube/SignalTests.lean) applies the estimate to the actual determinant phase, for every integral character, with arbitrary choice of the complement. [WeightedZero](../MixedCube/WeightedZero.lean) treats the Jacobian 1/x₁ uniformly in the cuts and the remaining additive character. These estimates are inputs to the determinant expansion.
 
 [ZeroSlot](../MixedCube/ZeroSlot.lean) treats the actual discrete zero mode over a family of integral half-spaces, including a common average over shifted thresholds. It is uniform in the linear phase. The bounds on the period, heights, small divisors and the support of the region are explicit inputs.
+
+[NormalizedKernel](../MixedCube/NormalizedKernel.lean) supplies the regularity and support needed for the nonzero modes. This holds pointwise in the extra integer displacement. The scalar in the additive character is the real number h/m.

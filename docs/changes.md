@@ -219,3 +219,7 @@ Factor the integral character row as its content times a primitive row. Divide t
 ## §§10–12. A finite alternative for the real conditions
 
 At fixed integral first entry of the second column, multiply each displaced test by the positive first coordinate of the primitive column. The sign is then the sign of an explicit integer polynomial of degree at most two. The zero-mode estimate applies directly. The use of a common integer displacement in every test allows averaging these estimates without changing the Fourier bound. The reduction of general real thresholds by a vertex argument is not needed for this family.
+
+## §10. Regularity after averaging over integer thresholds
+
+The score is the proportion of displacements for which every inequality holds. Changing the first column by one lattice step shifts the permitted set of displacements by at most the largest change of one threshold, rounded up. This gives a Lipschitz bound independent of the number of cuts. For a fixed displacement the accepted first entries on the fibre form an integer interval. Geometric summation gives the supremum bound with the full reciprocal frequency gain. The phase conversion to the orthogonal projection retains the determinant exactly. For |h| ≤ m L²⁵ the normalized envelope satisfies the L⁵⁵ Lipschitz estimate required in the check of Lemma 10.1.
