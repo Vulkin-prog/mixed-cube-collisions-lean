@@ -23,7 +23,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
-| 10.1 | Nonzero modes on primitive lattice points | Open |
+| 10.1 | Nonzero modes on primitive lattice points | [Complete sum after six differences](../MixedCube/OrderedAverage.lean) · lattice transfer open |
 | 14.1 | Rectangular products and removal of small conductors | Open |
 
 Sections 11–13 supply the two-axis estimate, the zero mode and the sum of parameter counts used in Sections 6 and 10. Their assembly is open.
@@ -114,3 +114,7 @@ The premise `Retained` is one-sided. Every retained class, on every lift, has to
 ## Counting the second square
 
 [SecondTerms](../MixedCube/SecondTerms.lean) specifies a superset of the possible tuples in the second square after the two exclusions. [MixedModuli](../MixedCube/MixedModuli.lean) and [WindowCount](../MixedCube/WindowCount.lean) count the two Bézout coordinates with complementary residue restrictions. [LastDivisor](../MixedCube/LastDivisor.lean) recovers the common factor at the end. [MinorCount](../MixedCube/MinorCount.lean) prices a nonzero minor and its offset line. [OuterCodes](../MixedCube/OuterCodes.lean) proves the explicit bound before asymptotic normalization. Injecting the summands of the second square into these tuples is part of 6.2.
+
+## Two remaining functions
+
+[PartialRectangle](../MixedCube/PartialRectangle.lean) leaves a chosen number of variables unexpanded. [ReciprocalLevel](../MixedCube/ReciprocalLevel.lean) gives a fibre bound at every level. [EchoCost](../MixedCube/EchoCost.lean) applies the two-variable Fourier inequality of the seed and [SixSlides](../MixedCube/SixSlides.lean) averages the exceptional shifts. [OrderedAverage](../MixedCube/OrderedAverage.lean) proves the resulting $24P^{-1/128}$ bound for the complete translated pair with the modulus of its periodic coefficient retained.

@@ -183,3 +183,7 @@ Keep the exclusion $mn\ne a$ from the first copy. Fix $s,\ell,p,p',r,r',j,j',k,k
 Now $g$ divides the nonzero integer
 $$(js+rv)(sp-t\ell)-ar\ell = r\ell(mn-a).$$
 Counting its divisors absorbs the whole choice of $g$. This removes the supported part of $g$, the inverse-square sum over the coprime part and the partition of the $v/s$ interval. In the formal statement the nonvanishing and polynomial bound for this integer are explicit. The other lift conditions modulo $g$ may be discarded here.
+
+## Section 11 · Fewer exceptional triples
+
+For each block of three differences, it suffices that the empty subset sum be isolated. Evaluating the cleared polynomial at that pole shows it cannot vanish identically, even when some other subset sums coincide. The exceptional probability is at most $7/P$ per block, bounded by $8/P$ in the proof. Moving both final translations into the initial complete average also allows the smooth multiplier to be frozen before the six Cauchy inequalities.

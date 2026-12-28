@@ -1,4 +1,4 @@
 module
 
 public import MixedCube.Seed
-public import MixedCube.SecondCount
+public import MixedCube.OrderedAverage
