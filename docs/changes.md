@@ -343,3 +343,5 @@ The two-column trace estimate uses only the spectral support starting at 3/16 in
 For an inverse pair x,y modulo q set z₁ = da₁x + qk₁ reduced to the nearest residue modulo dq and use z₂ analogously. The product z₁z₂ has a single residue modulo dq. Counting these products by size first uses just one dyadic sum. Counting factorizations afterwards avoids any coprimality assumption on d or either slope. This works also when a prime divides both the additive denominator and the level.
 
 For a bound A (1+|t|)⁴ on the complete sums at each of these multiples, the geometric term costs at most 100000 A times a fixed fourth moment divided by N. This estimate does not require the frequencies to fill their interval.
+
+Expanding the complete Kloosterman sum first and using summation by parts for the logarithmic phase gives the bound 16 Z² ((2P)²+qd)(1+|s|)²(1+|t|)⁴ for the finite square in `raw_peak`. Here s is the original modulation and t comes from the positive test. This gives the needed rational-phase weight without averaging over the levels.

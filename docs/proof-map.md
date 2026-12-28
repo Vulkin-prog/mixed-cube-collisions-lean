@@ -246,3 +246,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevReciprocal](../MixedCube/LevReciprocal.lean) gives an explicit correlation bound over the units of any modulus q with d |aᵢ| < q for both nonzero slopes. The two additive offsets have common denominator d and can differ. The coefficient is 16 Z² |a₁| in front of H² + qd under the divisor and dyadic count assumptions of `Scope`.
 
 [LevAtLevel](../MixedCube/LevAtLevel.lean) reduces a column supported in [P,2P] to finite Kloosterman sums on multiples of its level N. Only the multipliers c with PY/N < c ≤ 100000 PY/N enter. The bound includes the exact fourth Fourier moment of the positive test.
+
+[LevRational](../MixedCube/LevRational.lean) proves the second column estimate for every interval in one dyad, for either additive sign and any Mellin parameter. The height can be taken as N/d at level N > d.
