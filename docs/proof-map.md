@@ -258,3 +258,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevBlockRate](../MixedCube/LevBlockRate.lean) keeps the exceptional loss explicit through the spectral estimate for one pair of dyads. The quantity ppm in [LevOverhead](../MixedCube/LevOverhead.lean) equals one millionth in the exponent. The constants are uniform once the main parameter is sufficiently large.
 
 [LevFullJ](../MixedCube/LevFullJ.lean), `Levels.Bench.price_signed`, proves the saving for a nonzero difference and either sign of the second frequency. The two rows and the second frequency run over arbitrary integer intervals up to the prescribed heights. The factor involving the common divisor g of the two slopes is at most √g.
+
+[SwFold](../MixedCube/SwFold.lean) projects a finite Fejér weight to a smaller period. [SwFourier](../MixedCube/SwFourier.lean) gives exact completion on the lifted progression. [SwBeamPrice](../MixedCube/SwBeamPrice.lean) estimates the noncoincident part after summing all frequencies, including the Ramanujan term at zero.
