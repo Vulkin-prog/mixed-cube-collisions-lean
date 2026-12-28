@@ -158,3 +158,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [WeightedGcd](../MixedCube/WeightedGcd.lean) treats the first count with a nonconstant weight. [RatioBins](../MixedCube/RatioBins.lean) uses two indices for g and the absolute value of r.
 
 [SecondSquare](../MixedCube/SecondSquare.lean) treats the weighted and unweighted sums. [PartnerAbsorption](../MixedCube/PartnerAbsorption.lean) proves the resulting bound on the number of exceptions given the count of surviving terms.
+
+[SecondConclusion](../MixedCube/SecondConclusion.lean) supplies the required double-row count, verifies the injection into Lemma 7.2 and finishes the cost of discarding both vanishing minors and the prime obstructions. [ColumnData](../MixedCube/ColumnData.lean) records the inverse formulas for admissible pairs.
