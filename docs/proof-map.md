@@ -212,3 +212,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 ### Uniformity in Proposition 14.1
 
 `Rectangular` in [RectangleStatement](../MixedCube/RectangleStatement.lean) is the target at comparable scales. The fixed number j of sides may be greater than fourteen. The theorem `Uniformity.rectangular` specializes a statement with a wider range for the product Y, as low as X^(1−μ). `uniform_reduction` proves that wider statement under the two remaining dispersion estimates grouped in `Dispersions`. The two pending estimates enter explicitly as hypotheses and share a single smaller height. The parameters are chosen before the list, the dyad, its coefficients and the cutoff.
+
+[PairRemainder](../MixedCube/PairRemainder.lean) starts the short-factor argument. `Marked.kernel_orthogonal` gives exact zero mean for a product of high kernels as soon as the common divisor of the levels is at most the cutoff. `Marked.blocks_budget` and `Marked.pair_remainder` work for arbitrary finite mixtures of translated intervals of the same length.
