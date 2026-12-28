@@ -230,3 +230,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [DIAdapter](../MixedCube/DIAdapter.lean) connects the corrected Deshouillers–Iwaniec inequality to a single dyadic-block interface. The source is `Conjectures.Goldbach.Maynard11over21.fouvry_di_theorem12` in the pinned KloostermanComplements checkout, originally from the Goldbach Proofs contributors. The proof checks the lower bound on every auxiliary spectral height and identifies the inverse and the phase conventions.
 
 [RowEnergy](../MixedCube/RowEnergy.lean) and [ModeSum](../MixedCube/ModeSum.lean) identify the second square with the smoothed reciprocal-phase sum. The two extended moduli have the precise order used by the spectral input, and the proof of the identity on the common denominator permits non-coprime numerators on each side.
+
+[ZeroCount](../MixedCube/ZeroCount.lean) and [RefinedEnergy](../MixedCube/RefinedEnergy.lean) control zero numerators and the full multiplicity second moment respectively.
