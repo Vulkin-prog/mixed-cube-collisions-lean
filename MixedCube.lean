@@ -2,4 +2,4 @@ module
 
 public import MixedCube.Seed
 public import MixedCube.CharacterCube
-public import MixedCube.AdditiveEstimate
+public import MixedCube.BandMass

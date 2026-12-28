@@ -114,3 +114,7 @@ $$
  \frac{1}{1+B^2\|\xi-a/k\|_{\mathbb T}}.
 $$
 This envelope has second counting norm at most $4\sqrt{p/B^2}$. The factor multiplying it in the unnormalized transform is $O(B^4/k^2)$. After division by $p$ the product is $O(1/k^2)$ since $B^6\le p$. The loss after summing over the fractions is logarithmic. This proves a second moment bound for the full discrepancy. Combining it with the pointwise Fourier estimate gives the $U^2$ estimate.
+
+## Lemma 5.1 · The long polynomial needs only one application of the hybrid sieve
+
+Use the common interval $|t|\le100B/r$ for all primitive characters of conductor $d\le B/r$ on the long side. Since $B^6\le X$ and $N\ge\sqrt X$, the hybrid cost satisfies $(B/r)^2(100B/r)\le100N/l_2$ for every $l_2\mid r$. This removes the dyadic split in the conductor. On the short side use one conductor at a time and test the mass against a vector of second norm at most one. For the small box the common bound $R^3\le M$ suffices for both sides, with any independent choice of the window scale at each conductor.

@@ -14,7 +14,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 3.1 | Two estimates for the second moment of paths | [Checked](../MixedCube/PairConclusion.lean) · `Pairs.lemma_3_1` |
 | 4.1 | Two-sided bound in the U³ norm for both models | Open |
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
-| 5.1 | Character mass, fourth norm and low frequency integrals | Open |
+| 5.1 | Character mass, fourth norm and low frequency integrals | [Conductor mass and small box checked](../MixedCube/BandMass.lean) · fourth moment open |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Periodic character estimate](../MixedCube/CharacterCube.lean) checked · summation and real phase open |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
@@ -78,3 +78,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [VariableModel](../MixedCube/VariableModel.lean) defines the auxiliary model with $T_k=100B/k$ and identifies the original model when the lengths are constant. [VariableTransform](../MixedCube/VariableTransform.lean) calculates the circle transform. [AuxiliaryFourier](../MixedCube/AuxiliaryFourier.lean) gives an explicit bound with no logarithmic loss.
 
 [RemoteEnergy](../MixedCube/RemoteEnergy.lean) handles the distant terms in the second counting norm. [NearEnergy](../MixedCube/NearEnergy.lean) uses Parseval on product prefixes. [UniformInputs](../MixedCube/UniformInputs.lean) defines the smooth windows and the ranges, including the specialization `aux_range` to the paper's cutoff. [AdditiveEstimate](../MixedCube/AdditiveEstimate.lean) proves both estimates independently of Lemma 5.1.
+
+[Profiles](../MixedCube/Profiles.lean) defines the band using the inverse of the inducing character, so that the character acting on the integer variable is the label. [BandWeight](../MixedCube/BandWeight.lean) identifies the original Fourier coefficient, and [BandMass](../MixedCube/BandMass.lean) proves both conductor bounds for every admissible scale with explicit constants.
