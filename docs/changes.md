@@ -279,3 +279,7 @@ At fixed s and t, the line spacing argument used in the third square bounds the 
 ## Uniform Fourier mass (§8)
 
 With no extra gcd bin, the coprimalities in a single pattern test just three primes against s and t. Once the four divisors of a have been fixed, all the other periodic tests are single homogeneous linear congruences. The Fourier mass per pattern is at most 2⁶. Both patterns together cost at most 4096. Clearing denominators in the lifted equations uses d r, since ℓu contributes the determinant of the offsets with Z divided by d.
+
+## Signed rational rows (§10)
+
+Normalize a denominator by its sign and absolute value. Multiplication by its full value would square its size, exceeding the height allowed by the determinant estimate. The sign convention preserves the row heights and the integer arguments, including negative inputs to the cyclic read.

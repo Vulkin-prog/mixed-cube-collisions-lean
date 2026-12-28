@@ -174,3 +174,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [PeriodBound](../MixedCube/PeriodBound.lean) proves m ≤ L⁹⁸. [LinearArithmetic](../MixedCube/LinearArithmetic.lean) clears every denominator. [PeriodFactors](../MixedCube/PeriodFactors.lean) proves that each congruence modulus divides the resulting common period. [CongruenceFee](../MixedCube/CongruenceFee.lean) gives a Fourier mass of at most 4096 for the periodic indicator.
 
 [ActiveSet](../MixedCube/ActiveSet.lean) constructs a unit-stable support and proves the visibility condition and both row tests for every lift. [ShortRows](../MixedCube/ShortRows.lean) verifies the L⁴ bounds on the numerators and signed denominators. [ActiveDensity](../MixedCube/ActiveDensity.lean) prepares these sets for the joint density estimate of Lemma 9.1.
+
+[SignedAxis](../MixedCube/SignedAxis.lean) normalizes signs while retaining the exact height. [IsolatedRows](../MixedCube/IsolatedRows.lean) constructs a permutation for each possible cross-coincidence. [PacketQuad](../MixedCube/PacketQuad.lean) proves the four-weight identity and both U³ bounds for the permuted forms.
