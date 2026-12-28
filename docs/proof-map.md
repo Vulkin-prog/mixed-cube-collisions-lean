@@ -18,7 +18,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
-| 6.2 | Bilinear estimate with U³ hypothesis | Open · [finite estimate without gcd restriction](../MixedCube/RawFinite.lean) |
+| 6.2 | Bilinear estimate with U³ hypothesis | [Checked](../MixedCube/RawEstimate.lean) · `Bilinear.proposition_6_2` |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
@@ -188,3 +188,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 `Band.third_gain` absorbs both determinant sums and the deleted repeated parameters. `BackwardSquares` and `ControlledRaw` give a single finite inequality for the original congruence sum under the gcd cutoff and a cyclic norm hypothesis. The square of this sum is at most x¹³Y⁴/A, where A = L^((1−2ρ)/24). The factor x includes the loss from the lower bound for the common prime pool.
 
 `ProgressionCut` handles all steps, including steps larger than the prefix. `GcdExpansion` and `GcdCyclic` transport the cutoff into U³. `RejectedTriples` distinguishes exact products, for which the modulus is free. `RestoreRaw` puts the discarded terms back under the sum of absolute values. `finite_raw` now bounds the square by x¹⁴Y⁴/A.
+
+`Bilinear.Sizes` uses a single comparison constant B. With the notation of (6.1), `radius ρ` is ρ/4800 and `below ρ` is ζ/4800. The comparison at the lower end of Q is exact. `Target` has no factorization restriction on a. `Season.raw_bound` allows the comparison constant to grow with Y up to Y^((1−2ρ)/10¹¹). `proposition_6_2` specializes this estimate to the norm and a uniform threshold for any fixed comparison constants.

@@ -295,3 +295,7 @@ Choose a term of maximal absolute value separately for each pair of patterns. Th
 ### §7. Initial gcd cutoff
 
 The cyclic function may be any extension agreeing on the positive dyad. Two prefixes implement the restriction and the condition on the gcd. This avoids applying a separate interval truncation to the convolution error, and allows one cyclic extension for both dyads. Large steps, including multiples of the cyclic prime, require a separate singleton case before inversion.
+
+### §6. Proposition 6.2
+
+The stated saving β = (1−2ρ)/300000 can be raised to (1−2ρ)/240000. In fact the finite square bound x¹⁴Y⁴/A allows any fixed exponent below (1−2ρ)/230400 if x is chosen with a sufficiently small exponent. `RawScale` and `RawEstimate` check the explicit choice 240000. They even allow a factor x⁶ in the U³ hypothesis. Here x = Y^((1−2ρ)/10¹¹). The prime need only be greater than 10M and at most x¹⁰M for the finite inequality.
