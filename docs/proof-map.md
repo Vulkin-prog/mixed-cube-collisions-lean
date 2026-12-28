@@ -24,7 +24,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
 | 10.1 | Nonzero modes on primitive lattice points | [Proved](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
-| 14.1 | Rectangular products and removal of small conductors | Open |
+| 14.1 | Rectangular products and removal of small conductors | Open · [Lifts](../MixedCube/BoxTransfer.lean), [small moduli](../MixedCube/ProductFee.lean), [long](../MixedCube/LongGroup.lean), [three intervals](../MixedCube/ThreeGroup.lean) and [central](../MixedCube/CentralGroups.lean) cases proved |
 
 Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly of the estimates in Section 13 remain open.
 
@@ -198,3 +198,9 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 `CentralMargins` and `CentralCharges` take the intermediate conductor level D = Y^(1/32). They verify all power comparisons for M and 2M, uniformly down to the lower limit for Q. `CentralDyad` applies the multiplicative large sieve only to the short model to lower the threshold to M^(1/2400). `Frame.trilinear` prices all three coefficients at the same subpower majorant.
 
 `TriplePrefix` uses the logarithm code from `PrimeVariance.LogCode`. `Projection.separate` in `TripleInterval` separates every product cutoff on three factors. `Frame.each` allows each modulus its own interval and `Frame.sum_over` still retains the actual cardinality of the signed list. `theorem_6_1` includes arbitrary fixed divisor bounds on all three dyads, the stated comparison constants and the endpoint saving.
+
+### Rectangular products and rational classes
+
+`Progressions.Classes` uses reduced representatives in [0,q), with a nonzero signed numerator, positive denominator and the full condition modulo q/e. `Family.all_lifts` and `Balanced.lift_adjust` turn estimates for common fractions into a maximum over all admissible classes. The proof uses the exact factorization of conductors in `JointConductor`. `StripProduct` controls each regrouping by the number of divisors, and `StripDyads` distributes the weight without multiplicity. `Balanced.small_q` and `Balanced.adjust` are the two sieve steps.
+
+`long_group` and `three_group` include all unit classes and the prescribed height as a consequence. The latter uses `compares_eventually` in [ThreeInput](../MixedCube/ThreeInput.lean), which imports the full proof of the rectangular comparison. `central_groups` uses the uncut form of Theorem 6.1 and transfers it back through all twists, common fractions and small conductors. The separate short-group and above-modulus estimates, as well as the final assembly, remain open.

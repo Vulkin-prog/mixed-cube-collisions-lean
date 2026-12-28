@@ -307,3 +307,9 @@ A general projection argument replaces the separate analysis of the rational and
 ### A discrete cutoff in Theorem 6.1
 
 On the three dyads every product lies below Y⁴. Clipping both endpoints there and expanding the coded logarithm puts the unrestricted estimate under one common positive majorant. This handles an empty interval or an endpoint on an integer exactly. The total price is at most Z² in `cut_cost`, with Z = Y^((1−2ρ)/10¹³). The stronger estimate for one representative gives |A| Z⁷ Y^(2−(1−2ρ)/240000) for a list A, before the final choice of cardinality.
+
+### §14. Losses from changing a cutoff and lifting a fraction
+
+A bound at conductor cutoff one uniform over all units transfers to every cutoff W ≥ 1 at cost τ(q)², by applying the kernel average of §6 to the already centered sum. This removes the separate estimates on the added characters in the long and three-interval cases. The rectangular class comparison of *Complements* applies to all three side lengths. In particular it avoids the 0.41 split and the exceptional set of moduli in this case. With a long side at exponent at least 0.495, the test in *Numerators* can be used at 0.494 after regrouping.
+
+For lifts we discard q divisible by j² for some j > V. Their number on the dyad is at most 4Q/V. The largest factor D of a retained q supported on the primes of e divides a product of an integer ≤ e and a square ≤ V². We can take V equal to the height U, so D ≤ U³. This weaker exponent on D leaves a power saving with the smaller explicit height in `BoxZone`. For the central case, we keep Y = √X even after dilating by the denominator. The subpower factor in `Projection.Frame` absorbs this single dilation in all size conditions.
