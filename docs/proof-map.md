@@ -19,7 +19,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
 | 6.2 | Bilinear estimate with U³ hypothesis | Open |
-| 7.1 | Two congruences on a modular hyperbola | Open |
+| 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | Open |
 | 8.1 | Multiplicities for two fixed row directions | Open |
 | 9.1 | Sum of active densities | Open |
@@ -100,3 +100,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [ModelUpper](../MixedCube/ModelUpper.lean) proves both upper bounds with a single threshold for all allowed cutoffs and all pairs of coefficients. [ModelMargin](../MixedCube/ModelMargin.lean) takes the inner exponent strictly below the endpoint and absorbs the difference into the allowed loss.
 
 [ModelLower](../MixedCube/ModelLower.lean) uses one and the same choice of both coefficient sequences for the two lower bounds. The existential statement supplies a common witness and the universal statement applies to every admissible pair. [PeriodDetection](../MixedCube/PeriodDetection.lean) proves the inverse inequality for every bounded periodic test.
+
+[ProgressionCompletion](../MixedCube/ProgressionCompletion.lean) lifts the two translated progressions and uses the rectangle count from the [Residues library](https://github.com/Vulkin-prog/two-prime-residues-lean). [TranslatedHyperbola](../MixedCube/TranslatedHyperbola.lean) supplies both the uniform form and the parameters used in the paper.

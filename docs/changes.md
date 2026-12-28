@@ -161,3 +161,7 @@ Choose any nonprincipal character on a prime $2R<q\le4R$ and take both sequences
 
 For each period $k$ of the model, translate by $kj$ over $j\bmod q$. The periodic part is fixed, the character average vanishes, and one finite difference controls the smooth weight. This avoids separate geometric sums for the two models. Finally an arbitrary unit-bounded periodic test of period $q$ on the first half of a cyclic group satisfies
 $\left|\mathbb E_x F(x)v(x\bmod q)\right|^8\le 2q\|F\|_{U^3}^8$ when $F$ is supported there. The lower bound for each residual is $R^{-1/8}/512000$. The constant is explicit and deliberately coarse.
+
+## Lemma 7.1 · Larger range for the simultaneous congruences
+
+Divide both variables by the common step modulo the hyperbola modulus $s$, and choose increasing lifts. The resulting intervals can be translated independently. Four applications of the existing initial rectangle estimate suffice. For $s$ sufficiently large, $C\ge1$ and $0<\Delta\le C$, the bound $340 C\Delta s/D^2$ holds whenever $D^2\le\Delta s^{1/3}$ and $(D,s)=1$. This includes the stated range as soon as $s\ge L^{81}$. The count allows arbitrary subsets of the indicated progressions.
