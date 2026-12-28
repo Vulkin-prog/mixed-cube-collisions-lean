@@ -122,3 +122,9 @@ Use the common interval $|t|\le100B/r$ for all primitive characters of conductor
 ## Lemma 5.3 · Exact agreement of the retained coefficients
 
 Take the characteristic function of $r^2d(1+|t|)\le R$ and set the cutoff factor to one there in the definition of $H_R$. This gives a definition without $B$ or $\Phi$. The identity in Lean assumes only that the full window covers this set with a factor four to spare. Both $T_k=100B/k$ with $R^2\le B$ and the constant length $100R$ meet that condition.
+
+## Lemmas 5.1 and 5.3 · Shared denominators
+
+The statements used from §4 of *Cubic* about repeated prime powers and their summation are proved here. Given a zero sum of frequencies, the additive order of any one divides the least common multiple of the other orders. Every prime power in a given face therefore appears at least twice there. Two distinct vertices carrying the power differ in some coordinate. Each of the two opposite faces at that coordinate contains at least two such vertices. This proves the fourfold occurrence without a field-rank calculation.
+
+Removing one factor of a prime from every position containing it preserves the occurrence condition. This yields a direct induction on the sum of the denominators. In the reverse direction inserting the prime changes just one variable indexed by a subset. When Hölder is applied in that variable, summing over the product of two integers costs at most the ordinary divisor bound in each counting moment. The proof gives an explicit common bound for both exponents, with no squarefreeness restriction.

@@ -82,3 +82,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [Profiles](../MixedCube/Profiles.lean) defines the band using the inverse of the inducing character, so that the character acting on the integer variable is the label. [BandWeight](../MixedCube/BandWeight.lean) identifies the original Fourier coefficient, and [BandMass](../MixedCube/BandMass.lean) proves both conductor bounds for every admissible scale with explicit constants.
 
 [BandExpression](../MixedCube/BandExpression.lean) derives (5.1) from the Ramanujan model, for any Mellin length depending on the exact denominator. [ShortModel](../MixedCube/ShortModel.lean) defines the short model without a free outer cutoff. The two tails are integrals on the corresponding set differences, including when a boundary carries equality.
+
+[LayerFaces](../MixedCube/LayerFaces.lean) and [LayerOrders](../MixedCube/LayerOrders.lean) give the incidence requirements for the complete means. [LayerSum](../MixedCube/LayerSum.lean) proves the resulting sum inequality, with an independent error term. It applies to arbitrary integral Hölder exponents and twice as many positions.
