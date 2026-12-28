@@ -234,3 +234,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [ZeroCount](../MixedCube/ZeroCount.lean) and [RefinedEnergy](../MixedCube/RefinedEnergy.lean) control zero numerators and the full multiplicity second moment respectively.
 
 [PowerMargin](../MixedCube/PowerMargin.lean) gives a finite bound on every cross-coprime packet. It combines the multiplicity estimates, the zero response and the corrected dyadic estimate. The partition handles overlapping input windows by assigning each nonzero mode to one window.
+
+[FiniteShort](../MixedCube/FiniteShort.lean) puts the analytic pieces together for one common integer target. `Marked.Room.finite` gives the squared bound 800 Z¹¹ (MN)²/W, including all exceptional moduli and frequencies from the reduction. The spectral range is a field of the finite hypotheses with a separate eventual proof.
