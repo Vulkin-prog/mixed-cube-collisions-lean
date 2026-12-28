@@ -4,7 +4,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 
 | Result | Target | Status |
 | --- | --- | --- |
-| 1.1 | Distinct vertices with equal labels on the right | Open |
+| 1.1 | Distinct vertices with equal labels on the right | [Checked](../MixedCube/GridLabels.lean) · `Labels.theorem_1_1` |
 | 1.2 | Covering both label sets by short arcs outside an exceptional edge set | Open |
 | 1.3 | Maximal interval estimates for ψ and π, η < 1/19200 | Open |
 | 1.4 | Divisor functions, sum over divisors and admissible residues | Open |
@@ -58,3 +58,7 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 * [SmoothCount](../MixedCube/SmoothCount.lean) and [ReducedProduct](../MixedCube/ReducedProduct.lean) split the denominator. [PairClasses](../MixedCube/PairClasses.lean) recovers the centre modulo the residual denominator. [PairShift](../MixedCube/PairShift.lean) and [PairRootCount](../MixedCube/PairRootCount.lean) give the translate and the original square-root bound, including the case of modulus one.
 
 * [AngleRanges](../MixedCube/AngleRanges.lean) and [AngleCount](../MixedCube/AngleCount.lean) control the span of a fibre and the number of fractions. [GroupExtension](../MixedCube/GroupExtension.lean) injects each group into the positive sum. [PairMoment](../MixedCube/PairMoment.lean) gives an explicit $T^{13}$ loss for each fixed product fraction. [PairConclusion](../MixedCube/PairConclusion.lean) normalizes both inequalities with any prescribed loss $X^\delta$.
+
+## Equal labels
+
+[DiscardBound](../MixedCube/DiscardBound.lean) bounds the sum of reciprocal denominators. [SingleProduct](../MixedCube/SingleProduct.lean) keeps at least $M^2/(4R)$ edges. [GridLabels](../MixedCube/GridLabels.lean) gives a finite lower bound of $M^2/(T^{14}R^2)$ for the ordered pairs of distinct right vertices.

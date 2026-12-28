@@ -59,3 +59,7 @@ For a fixed difference of fractions, the residue count retains $2\tau(d)\sqrt{d\
 For two right vertices use $I=1+N|\beta h|/M$ and $J=1+N|\beta|$. The difference condition on both edges gives $|h|\le M$, hence $I\le J$. The reciprocal difference argument already used in Section 2 gives span at most $129M/I$ for a fixed rational difference. No differentiation is needed.
 
 Write $k$ for the reduced denominator after multiplication by $P=dD$. The two edge budgets give $P^2 k\le A^2$ and $JP^2 k\le BA$. For two distinct differences, the denominators $k,k'$ thus satisfy $JP^4kk'\le BA^3$. Their spacing is at least $1/(Pkk')\ge JP^3/(BA^3)$. This gives the required count in one interval, with no division into ranges of $k$ or $I$.
+
+## Theorem 1.1 · A larger signed box
+
+All vertices may lie in $[-4M,4M]$ as long as $M<s-r\le2M$. The permitted circle error is $4/N$. With $X=MN$ and $R=1/\rho$ the proof gives the stated $\rho^2M^2/X^\delta$ bound for every $\delta>0$. This allows the two sides to be exchanged by the single reflection $(r,s)\mapsto(-s,-r)$.
