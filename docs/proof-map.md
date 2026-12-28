@@ -18,7 +18,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
-| 6.2 | Bilinear estimate with U³ hypothesis | Open · [four-factor estimate](../MixedCube/FourWays.lean) · `Zero.four` |
+| 6.2 | Bilinear estimate with U³ hypothesis | Open · [nonzero modes](../MixedCube/PrimitiveMode.lean) · [zero-mode estimate](../MixedCube/WeightedZero.lean) |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
@@ -132,3 +132,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [FourthMask](../MixedCube/FourthMask.lean) treats the three- and four-direction cases of §12 together. The coefficient on the last row is a parameter. The bound includes all the original divisibility and size tests, and all linear phases.
 
 [PrimitiveSurvey](../MixedCube/PrimitiveSurvey.lean) gives the bound on visible points after a table of one-coordinate Fourier coefficients has been supplied. [ModeEnergy](../MixedCube/ModeEnergy.lean) proves the sum of quadratic norms, [PairPrice](../MixedCube/PairPrice.lean) sums the pair of densities, and [VisibilityCost](../MixedCube/VisibilityCost.lean) bounds the tail by 18 times the squared box radius divided by the cutoff.
+
+[OneCoordinate](../MixedCube/OneCoordinate.lean) constructs the table by Fourier transformation of a sparse fibre. [SignalTests](../MixedCube/SignalTests.lean) applies the estimate to the actual determinant phase, for every integral character, with arbitrary choice of the complement. [WeightedZero](../MixedCube/WeightedZero.lean) treats the Jacobian 1/x₁ uniformly in the cuts and the remaining additive character. These estimates are inputs to the determinant expansion.

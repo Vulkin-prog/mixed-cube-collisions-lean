@@ -211,3 +211,7 @@ To handle a coincident pair, translate the range of the extra form by a multiple
 ## §12. Summing the two densities
 
 The density is kept as gcd divided by the modulus until the last sum. In the last factor it can be kept as gcd of the least common multiple with the exact denominator divided by that least common multiple. For the final estimate the arithmetic–geometric mean inequality reduces the product of square roots to two harmonic sums.
+
+## §12. Reducing the period
+
+Factor the integral character row as its content times a primitive row. Divide the content and the modulus by their gcd. This also covers a trivial character and modulus one. In unimodular coordinates the fibre size is at most the gcd of the reduced modulus and a single determinant. That same gcd divides the fourth numerator. A residue completion on all classes can be arbitrary off the unimodular locus, since only its support and unit bound are used before Möbius inversion. The completed weight agrees with every actual choice on primitive points.
