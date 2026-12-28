@@ -18,7 +18,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
-| 6.2 | Bilinear estimate with U³ hypothesis | Open · [smoothed determinant estimate](../MixedCube/SmoothedEstimate.lean) |
+| 6.2 | Bilinear estimate with U³ hypothesis | Open · [determinant estimate with sharp cuts](../MixedCube/SharpDeterminant.lean) |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
@@ -144,3 +144,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [TruncatedFormula](../MixedCube/TruncatedFormula.lean) proves the finite Fourier formula for the determinant progression, with a uniform error at most L⁻¹¹⁰⁰ per primitive point and character. The spectrum is first taken modulo m x₁. The surviving indices have absolute value at most m L²⁵.
 
 [SmoothedEstimate](../MixedCube/SmoothedEstimate.lean) combines the constant and oscillatory terms, using a dual Fourier bound on a general periodic weight. `Fourier.dvd` evaluates the cost of a single congruence, including signed divisors of the period.
+
+[SharpDeterminant](../MixedCube/SharpDeterminant.lean) handles all the faces of the actual integral polytope. The error is at most 54 times the number of faces, the displacement allowance, the common box radius and the divisor bound. The general estimate keeps its geometric, arithmetic and scale hypotheses explicit.

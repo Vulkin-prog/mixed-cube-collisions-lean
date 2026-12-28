@@ -235,3 +235,7 @@ Average an independent integral displacement of the first coordinate in addition
 ## Removing the active restriction in the constant term (§10)
 
 [MeanReading](../MixedCube/MeanReading.lean) projects the inactive classes onto their exact average along the determinant progression. On the original weight both the average and the progression vanish there. After expansion this projection keeps the constant term on every class. It removes the other terms on the excluded classes before any absolute values are taken.
+
+## Returning to the original inequalities (§10)
+
+[LevelCard](../MixedCube/LevelCard.lean) counts singular and regular slices separately. For any nonconstant integral face the level count is at most 18 times the box radius and the divisor bound. [ShiftedFrame](../MixedCube/ShiftedFrame.lean) and [ShiftDistance](../MixedCube/ShiftDistance.lean) keep track of the extra first-coordinate displacement. Its contribution to the threshold error includes the slope of the determinant line.
