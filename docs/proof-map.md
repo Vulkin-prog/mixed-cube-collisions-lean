@@ -160,3 +160,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [SecondSquare](../MixedCube/SecondSquare.lean) treats the weighted and unweighted sums. [PartnerAbsorption](../MixedCube/PartnerAbsorption.lean) proves the resulting bound on the number of exceptions given the count of surviving terms.
 
 [SecondConclusion](../MixedCube/SecondConclusion.lean) supplies the required double-row count, verifies the injection into Lemma 7.2 and finishes the cost of discarding both vanishing minors and the prime obstructions. [ColumnData](../MixedCube/ColumnData.lean) records the inverse formulas for admissible pairs.
+
+[ColumnRestriction](../MixedCube/ColumnRestriction.lean) deduces the content cutoff from just the first coefficient on X. [LineSpacing](../MixedCube/LineSpacing.lean) counts solutions on each integral line. [ColumnCodes](../MixedCube/ColumnCodes.lean) sums their reciprocal minor weights. [ThirdSquare](../MixedCube/ThirdSquare.lean) gives the third Cauchy inequality with an explicit cost of x¹³ M² L.

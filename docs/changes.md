@@ -259,3 +259,7 @@ Sum gcd(m,r) over all configurations directly. Once a divisor of m is fixed, req
 ## The simpler route through §7 is verified
 
 `Band.trimmed` now proves the second-square reduction without a remaining assumption on the number of partners. Only the two dyadic indices for g and the absolute value of r are used. The identities of [LiftEquations](../MixedCube/LiftEquations.lean) retain both full-modulus tests. No weakening of the exponent in Proposition 6.2 is needed in this reduction.
+
+## Retaining the content condition (§8)
+
+The proof of the cutoff uses only gcd(m,a) ≤ A. The gcd of the content with a divides m, and the content divides the product of that gcd and d. This avoids computing the full triple gcd. The remaining factors on X are removed by weighted Cauchy, with all off-diagonal exclusions kept.
