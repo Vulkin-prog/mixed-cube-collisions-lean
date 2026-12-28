@@ -175,3 +175,11 @@ Fix one actual pattern as a reference. Its rows provide bounded representatives 
 For fixed content $h$ and a visible point $x$, two possible ratio vectors $A,B$ satisfy $hd\mid c\det(A,B)$ by Bézout. Within either orientation, parallel vectors of content $h$ coincide. The slopes therefore have spacing at least $h|d|/(4cR^2)$. This proves the required count directly, including the additive term. No basis of a plane lattice is needed.
 
 Take $N=\lfloor Y\rfloor$ and translate $[1,2N]^2$ upwards by $\lfloor Y^7\rfloor$. Every nonzero integral row of height at most $Y^5$ is nonvanishing throughout this box. The three divisor tests still use integers of size at most $Y^{20}$. For every period $m\le N$ the proof injects at least $(N/m)^2$ lifts per class into the box. One obtains the bound without enumerating exceptional lines. The proof permits different periods for every pair, arbitrary further restrictions on the classes and $0<c\le Y^2$, even without assuming $c\mid |ad|$.
+
+## Lemma 7.2 · Delay the choice of the common factor
+
+Keep the exclusion $mn\ne a$ from the first copy. Fix $s,\ell,p,p',r,r',j,j',k,k'$ and count $t,v$ first. The first interval has length $O(s)$ and the second length $O(Js/R)$ by the first offset alone. Swap the two coordinates if the second interval is longer. The step needed in Lemma 7.1 is just $\ell pp'\operatorname{lcm}(|r|,|r'|)$. The residue of $t$ is fixed modulo the lcm. Once $t$ is fixed modulo the three primes, the residue of $v$ is fixed modulo their product.
+
+Now $g$ divides the nonzero integer
+$$(js+rv)(sp-t\ell)-ar\ell = r\ell(mn-a).$$
+Counting its divisors absorbs the whole choice of $g$. This removes the supported part of $g$, the inverse-square sum over the coprime part and the partition of the $v/s$ interval. In the formal statement the nonvanishing and polynomial bound for this integer are explicit. The other lift conditions modulo $g$ may be discarded here.

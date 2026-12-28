@@ -20,7 +20,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 6.1 | Trilinear estimate for a list of representatives | Open |
 | 6.2 | Bilinear estimate with U³ hypothesis | Open |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
-| 7.2 | Count of admissible parameters | Open |
+| 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
 | 10.1 | Nonzero modes on primitive lattice points | Open |
@@ -110,3 +110,7 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [ChargeAt](../MixedCube/ChargeAt.lean) prices the line of offsets and both free translations. [AtPoint](../MixedCube/AtPoint.lean) proves both the unrestricted count per nonzero minor and the sharper count at a fixed visible point. [HighBox](../MixedCube/HighBox.lean) and [HighLifts](../MixedCube/HighLifts.lean) supply representatives simultaneously for all periods. [JointCount](../MixedCube/JointCount.lean) gives the finite density estimate, and [JointDensity](../MixedCube/JointDensity.lean) gives its asymptotic form.
 
 The premise `Retained` is one-sided. Every retained class, on every lift, has to meet the visibility condition and the four divisibility tests used in the proof. A pair may impose more restrictions. The hypotheses on the periods and row sizes are explicit. Matching the tests to the columns in the amplified sum belongs to the proof of 6.2.
+
+## Counting the second square
+
+[SecondTerms](../MixedCube/SecondTerms.lean) specifies a superset of the possible tuples in the second square after the two exclusions. [MixedModuli](../MixedCube/MixedModuli.lean) and [WindowCount](../MixedCube/WindowCount.lean) count the two Bézout coordinates with complementary residue restrictions. [LastDivisor](../MixedCube/LastDivisor.lean) recovers the common factor at the end. [MinorCount](../MixedCube/MinorCount.lean) prices a nonzero minor and its offset line. [OuterCodes](../MixedCube/OuterCodes.lean) proves the explicit bound before asymptotic normalization. Injecting the summands of the second square into these tuples is part of 6.2.

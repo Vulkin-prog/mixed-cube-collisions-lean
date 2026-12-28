@@ -1,4 +1,4 @@
 module
 
 public import MixedCube.Seed
-public import MixedCube.JointDensity
+public import MixedCube.SecondCount
