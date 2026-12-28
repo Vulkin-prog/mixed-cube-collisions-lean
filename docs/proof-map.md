@@ -16,7 +16,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
 | 5.1 | Character mass, fourth norm and low frequency integrals | [Conductor mass and small box checked](../MixedCube/BandMass.lean) · fourth moment open |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
-| 5.3 | Low model, two U³ errors and Fourier mass | [Periodic character estimate](../MixedCube/CharacterCube.lean) checked · summation and real phase open |
+| 5.3 | Low model, two U³ errors and Fourier mass | [Common truncation proved](../MixedCube/ShortModel.lean) · norms open |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
 | 6.2 | Bilinear estimate with U³ hypothesis | Open |
 | 7.1 | Two congruences on a modular hyperbola | Open |
@@ -80,3 +80,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [RemoteEnergy](../MixedCube/RemoteEnergy.lean) handles the distant terms in the second counting norm. [NearEnergy](../MixedCube/NearEnergy.lean) uses Parseval on product prefixes. [UniformInputs](../MixedCube/UniformInputs.lean) defines the smooth windows and the ranges, including the specialization `aux_range` to the paper's cutoff. [AdditiveEstimate](../MixedCube/AdditiveEstimate.lean) proves both estimates independently of Lemma 5.1.
 
 [Profiles](../MixedCube/Profiles.lean) defines the band using the inverse of the inducing character, so that the character acting on the integer variable is the label. [BandWeight](../MixedCube/BandWeight.lean) identifies the original Fourier coefficient, and [BandMass](../MixedCube/BandMass.lean) proves both conductor bounds for every admissible scale with explicit constants.
+
+[BandExpression](../MixedCube/BandExpression.lean) derives (5.1) from the Ramanujan model, for any Mellin length depending on the exact denominator. [ShortModel](../MixedCube/ShortModel.lean) defines the short model without a free outer cutoff. The two tails are integrals on the corresponding set differences, including when a boundary carries equality.

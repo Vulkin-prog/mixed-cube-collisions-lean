@@ -118,3 +118,7 @@ This envelope has second counting norm at most $4\sqrt{p/B^2}$. The factor multi
 ## Lemma 5.1 · The long polynomial needs only one application of the hybrid sieve
 
 Use the common interval $|t|\le100B/r$ for all primitive characters of conductor $d\le B/r$ on the long side. Since $B^6\le X$ and $N\ge\sqrt X$, the hybrid cost satisfies $(B/r)^2(100B/r)\le100N/l_2$ for every $l_2\mid r$. This removes the dyadic split in the conductor. On the short side use one conductor at a time and test the mass against a vector of second norm at most one. For the small box the common bound $R^3\le M$ suffices for both sides, with any independent choice of the window scale at each conductor.
+
+## Lemma 5.3 · Exact agreement of the retained coefficients
+
+Take the characteristic function of $r^2d(1+|t|)\le R$ and set the cutoff factor to one there in the definition of $H_R$. This gives a definition without $B$ or $\Phi$. The identity in Lean assumes only that the full window covers this set with a factor four to spare. Both $T_k=100B/k$ with $R^2\le B$ and the constant length $100R$ meet that condition.
