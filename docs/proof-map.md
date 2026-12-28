@@ -220,3 +220,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [BeforeFourier](../MixedCube/BeforeFourier.lean) connects this analysis to a dyadic bilinear sum by exact linearisation, Cauchy–Schwarz and an expansion with two independent moduli. `Marked.Dyad.initial` isolates the centred oscillatory sum on compatible pairs.
 
 [Truncation](../MixedCube/Truncation.lean) and [StepVariation](../MixedCube/StepVariation.lean) give exact discrete Fourier inversion with an explicit tail and multiplier variation.
+
+`Marked.Dyad.by_fourier` in [BareControl](../MixedCube/BareControl.lean) reduces the short-factor contribution to partial sums of the bare phase, with no remaining Fourier multiplier. A common subset of signed frequencies and an arbitrary weight depending on the moduli are allowed.
