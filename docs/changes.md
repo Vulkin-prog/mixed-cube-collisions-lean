@@ -275,3 +275,7 @@ The two linear exclusions are oriented by the sign of each difference pm − b. 
 ## Large divisors (§8)
 
 At fixed s and t, the line spacing argument used in the third square bounds the number of choices of u by twice the gcd. This suffices and allows us to sum the gcd over the unrestricted coordinate even when neither coprimality is available. The argument does not require the separate least common multiple sum.
+
+## Uniform Fourier mass (§8)
+
+With no extra gcd bin, the coprimalities in a single pattern test just three primes against s and t. Once the four divisors of a have been fixed, all the other periodic tests are single homogeneous linear congruences. The Fourier mass per pattern is at most 2⁶. Both patterns together cost at most 4096. Clearing denominators in the lifted equations uses d r, since ℓu contributes the determinant of the offsets with Z divided by d.

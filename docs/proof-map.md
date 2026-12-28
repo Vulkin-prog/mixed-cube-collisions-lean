@@ -170,3 +170,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [Packets](../MixedCube/Packets.lean) fixes the minor, content, orientations and both parameter patterns. [PacketSum](../MixedCube/PacketSum.lean) proves the resulting sum identity on primitive frames. The unscaled frame has determinant −ad and the primitive frame has determinant −ad/c.
 
 [FourMobius](../MixedCube/FourMobius.lean) and [DominantDivisors](../MixedCube/DominantDivisors.lean) expand the four tests against a and reduce to a single choice of divisors at a cost of x⁴. [LongDivisor](../MixedCube/LongDivisor.lean) bounds every term with a divisor above L²⁰ by x²Y²/L¹⁹.
+
+[PeriodBound](../MixedCube/PeriodBound.lean) proves m ≤ L⁹⁸. [LinearArithmetic](../MixedCube/LinearArithmetic.lean) clears every denominator. [PeriodFactors](../MixedCube/PeriodFactors.lean) proves that each congruence modulus divides the resulting common period. [CongruenceFee](../MixedCube/CongruenceFee.lean) gives a Fourier mass of at most 4096 for the periodic indicator.
