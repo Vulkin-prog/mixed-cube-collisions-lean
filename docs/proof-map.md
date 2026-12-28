@@ -13,7 +13,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 2.3 | Opening edges and rational approximations | [Checked](../MixedCube/OpeningConclusion.lean) · `Graph.lemma_2_3` |
 | 3.1 | Two estimates for the second moment of paths | [Checked](../MixedCube/PairConclusion.lean) · `Pairs.lemma_3_1` |
 | 4.1 | Two-sided bound in the U³ norm for both models | Open |
-| 4.2 | Mixed cube | Open |
+| 4.2 | Mixed cube | [Choice of a mode](../MixedCube/ChosenInsertion.lean) and [arc bound](../MixedCube/RowsToArcs.lean) checked · graph average open |
 | 5.1 | Character mass, fourth norm and low frequency integrals | Open |
 | 5.2 | Additive Fourier and U² errors | Open |
 | 5.3 | Low model, two U³ errors and Fourier mass | Open |
@@ -64,3 +64,7 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 [DiscardBound](../MixedCube/DiscardBound.lean) bounds the sum of reciprocal denominators. [SingleProduct](../MixedCube/SingleProduct.lean) keeps at least $M^2/(4R)$ edges. [GridLabels](../MixedCube/GridLabels.lean) gives a finite lower bound of $M^2/(T^{14}R^2)$ for the ordered pairs of distinct right vertices.
 
 [Covers](../MixedCube/Covers.lean) gives the published statement and its strengthened form `Labels.covers`. The bound on exceptional edges is explicit.
+
+## Mixed cube
+
+The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those of the pinned Complements and Sampling libraries. [Interchange](../MixedCube/Interchange.lean) proves the exact second-difference identity. [FourthBudget](../MixedCube/FourthBudget.lean) imposes a fourth-moment condition. [Survivors](../MixedCube/Survivors.lean) bounds the size of every atom of the chosen frequency.
