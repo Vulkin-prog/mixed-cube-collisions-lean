@@ -166,3 +166,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [ColumnRecovery](../MixedCube/ColumnRecovery.lean) proves uniqueness at fixed columns and pattern. [RepeatSavings](../MixedCube/RepeatSavings.lean) applies Lemma 8.1 in both orders and bounds the repeated contribution by A₀/A¹⁶.
 
 [Readout](../MixedCube/Readout.lean) gives eight integer divisions per pattern. [RecoveredTests](../MixedCube/RecoveredTests.lean) collects the inequalities, six prime tests, four lifts, two large coprimalities per pattern and two support conditions. [InverseRows](../MixedCube/InverseRows.lean) proves that a solution gives admissible rows with the prescribed data, and reconstruction recovers every input.
+
+[Packets](../MixedCube/Packets.lean) fixes the minor, content, orientations and both parameter patterns. [PacketSum](../MixedCube/PacketSum.lean) proves the resulting sum identity on primitive frames. The unscaled frame has determinant −ad and the primitive frame has determinant −ad/c.
