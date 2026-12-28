@@ -106,3 +106,11 @@ $$
 Telescope $|u(i,j)|^2$ down to $i=j$ and apply Cauchy. The resulting bound on the weighted bilinear sum is $O(X\sqrt{(A^2+KA)/D})$.
 
 On the central arc use Poisson summation at the displaced frequency for the *linearized* kernel. Its response is exactly one because of the plateau. The linearization error is $O(k/B)$ in supremum norm, and its first difference is $O(1/X)$ by the separate bound on the exact response. Taking $D=k$ gives $O(X/\sqrt B)$ directly. In the complementary case take $D=B$ and $A,K=O(1)$. For the distant fractions a single difference suffices after retaining the factor $1/k^2$ from $T_k^2$. The proofs allow $B^6\le X$ and $B\le M\le N$.
+
+## Lemma 5.2 · Obtain the second uniformity estimate independently of Lemma 5.1
+
+Sample the transform at the $p$ grid points. The weight used for the central discrepancy can depend on the sampled frequency. Partial summation costs one terminal prefix and $O(1/X)$ times the sum over all prefixes. Each has normalized second counting norm bounded by the maximum divisor count. On the distant arcs of a fraction $a/k$, the discrete response is bounded using
+$$
+ \frac{1}{1+B^2\|\xi-a/k\|_{\mathbb T}}.
+$$
+This envelope has second counting norm at most $4\sqrt{p/B^2}$. The factor multiplying it in the unnormalized transform is $O(B^4/k^2)$. After division by $p$ the product is $O(1/k^2)$ since $B^6\le p$. The loss after summing over the fractions is logarithmic. This proves a second moment bound for the full discrepancy. Combining it with the pointwise Fourier estimate gives the $U^2$ estimate.

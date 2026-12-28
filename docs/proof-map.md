@@ -15,7 +15,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 4.1 | Two-sided bound in the U³ norm for both models | Open |
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
 | 5.1 | Character mass, fourth norm and low frequency integrals | Open |
-| 5.2 | Additive Fourier and U² errors | [Uniform additive estimate](../MixedCube/AuxiliaryFourier.lean) checked · U² estimate open |
+| 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Periodic character estimate](../MixedCube/CharacterCube.lean) checked · summation and real phase open |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
 | 6.2 | Bilinear estimate with U³ hypothesis | Open |
@@ -76,3 +76,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [ZeroFibres](../MixedCube/ZeroFibres.lean) and [DoubleAnnihilator](../MixedCube/DoubleAnnihilator.lean) control a single fibre and its second moment. [OrientSquare](../MixedCube/OrientSquare.lean) chooses the sign of a step. [RegularFibres](../MixedCube/RegularFibres.lean) uses the Fourier energy of the resulting quadratic test. [CharacterCube](../MixedCube/CharacterCube.lean) proves `Local.primitive_eighth` for all conductors.
 
 [VariableModel](../MixedCube/VariableModel.lean) defines the auxiliary model with $T_k=100B/k$ and identifies the original model when the lengths are constant. [VariableTransform](../MixedCube/VariableTransform.lean) calculates the circle transform. [AuxiliaryFourier](../MixedCube/AuxiliaryFourier.lean) gives an explicit bound with no logarithmic loss.
+
+[RemoteEnergy](../MixedCube/RemoteEnergy.lean) handles the distant terms in the second counting norm. [NearEnergy](../MixedCube/NearEnergy.lean) uses Parseval on product prefixes. [UniformInputs](../MixedCube/UniformInputs.lean) defines the smooth windows and the ranges, including the specialization `aux_range` to the paper's cutoff. [AdditiveEstimate](../MixedCube/AdditiveEstimate.lean) proves both estimates independently of Lemma 5.1.
