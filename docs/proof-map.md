@@ -150,3 +150,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [SharpSaving](../MixedCube/SharpSaving.lean) gives the finite two-term bound of §10. With Y = L⁴⁸⁰⁰ the two terms are Y²/L¹⁶ and (LM/c)²δ/L⁹. The factor U¹¹³ covers the uniformity losses and the Fourier bound. `reserve_eventually` permits U = L^ε for every fixed ε > 0. `Feasible` records the size and support conditions to be supplied by the two parameter sets.
 
 [ShortAmplification](../MixedCube/ShortAmplification.lean) handles the first Cauchy step for the weight with its common-divisor restriction. The matching records two interval indices. [ShortProducts](../MixedCube/ShortProducts.lean) proves the resulting lower and upper bounds on the second entry constructed in §8.
+
+[FirstTrim](../MixedCube/FirstTrim.lean) removes equal products and both prime divisibility obstructions for the weight with its common-divisor restriction. The estimate uses the parameter A = L^((1−2ρ)/24) and saves A²⁰ on these terms.
