@@ -63,3 +63,9 @@ Write $k$ for the reduced denominator after multiplication by $P=dD$. The two ed
 ## Theorem 1.1 · A larger signed box
 
 All vertices may lie in $[-4M,4M]$ as long as $M<s-r\le2M$. The permitted circle error is $4/N$. With $X=MN$ and $R=1/\rho$ the proof gives the stated $\rho^2M^2/X^\delta$ bound for every $\delta>0$. This allows the two sides to be exchanged by the single reflection $(r,s)\mapsto(-s,-r)$.
+
+## Corollary 1.2 · More flexibility in the exceptional exponent
+
+For every $0<\gamma<\min(\varepsilon,\delta/2)$ the same $4X^\delta/\rho^2$ arcs per side, each of length $1/X$, suffice with at most $2X^{-\gamma}\rho M^2$ exceptional edges. Thus one may take $\delta/3$ in place of $\delta/4$ under the published assumptions. The result also applies to a graph with fewer than $\rho M^2$ edges. The density parameter still has to satisfy the two lower bounds of Theorem 1.1.
+
+Round just the side being covered. The new edge error grows by at most $1/N$, so the original error can be as large as $3/N$. Retain cells with at least $3X^{-\delta}\rho^2M$ vertices. If the light cells had more than $X^{-\gamma}\rho M^2$ incident edges, Theorem 1.1 with density parameter $X^{-\gamma}\rho$ and loss exponent $(\delta-2\gamma)/2$ would contradict the upper bound $36X^{-\delta}\rho^2M^2$ for the equal pairs. The reflected graph gives the other cover, without splitting the vertices into blocks.

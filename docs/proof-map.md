@@ -5,7 +5,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | Result | Target | Status |
 | --- | --- | --- |
 | 1.1 | Distinct vertices with equal labels on the right | [Checked](../MixedCube/GridLabels.lean) · `Labels.theorem_1_1` |
-| 1.2 | Covering both label sets by short arcs outside an exceptional edge set | Open |
+| 1.2 | Covering both label sets by short arcs outside an exceptional edge set | [Checked](../MixedCube/Covers.lean) · `Labels.corollary_1_2` |
 | 1.3 | Maximal interval estimates for ψ and π, η < 1/19200 | Open |
 | 1.4 | Divisor functions, sum over divisors and admissible residues | Open |
 | 2.1 | A reduced approximation to the quadratic coefficient | [Checked](../MixedCube/QuadraticReturn.lean) · `Recurrence.lemma_2_1` |
@@ -62,3 +62,5 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 ## Equal labels
 
 [DiscardBound](../MixedCube/DiscardBound.lean) bounds the sum of reciprocal denominators. [SingleProduct](../MixedCube/SingleProduct.lean) keeps at least $M^2/(4R)$ edges. [GridLabels](../MixedCube/GridLabels.lean) gives a finite lower bound of $M^2/(T^{14}R^2)$ for the ordered pairs of distinct right vertices.
+
+[Covers](../MixedCube/Covers.lean) gives the published statement and its strengthened form `Labels.covers`. The bound on exceptional edges is explicit.
