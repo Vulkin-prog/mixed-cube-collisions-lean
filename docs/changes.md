@@ -154,3 +154,10 @@ For $G(x)=e(\nu x/q)F(x)$ take $G(x+1)-e(\nu/q)G(x)$. The value $F(0)=0$ handles
 ## Theorem 4.1 · Upper bounds on a cyclic group
 
 The argument extends to any cyclic group of order $p$ with $4000X\le p\le8000X$. For the short model $G$, the autocorrelation of $|\widehat G|$ controls all Fourier transforms of its first multiplicative differences simultaneously. The sum of this majorant is $\|\widehat G\|_1^2$. The envelope inequality in the Complements library gives the required insertion estimate directly. This proves it for any $G$ in one step and includes each individual wave as a special case.
+
+## Theorem 4.1 · A single witness and an explicit lower constant
+
+Choose any nonprincipal character on a prime $2R<q\le4R$ and take both sequences equal to the inverse character. The proof only needs multiplicativity, vanishing mean and the unit condition. Counting adjacent pairs gives main correlation at least $1/128000$ in probability measure. The error for either model is at most $1/256000$ once $X$ is large enough.
+
+For each period $k$ of the model, translate by $kj$ over $j\bmod q$. The periodic part is fixed, the character average vanishes, and one finite difference controls the smooth weight. This avoids separate geometric sums for the two models. Finally an arbitrary unit-bounded periodic test of period $q$ on the first half of a cyclic group satisfies
+$\left|\mathbb E_x F(x)v(x\bmod q)\right|^8\le 2q\|F\|_{U^3}^8$ when $F$ is supported there. The lower bound for each residual is $R^{-1/8}/512000$. The constant is explicit and deliberately coarse.
