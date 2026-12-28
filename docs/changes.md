@@ -349,3 +349,5 @@ Expanding the complete Kloosterman sum first and using summation by parts for th
 A single Mellin parameter separates the two coefficient sums from the smoothed modulus. The derivative budget costs a sixth power and the two column bounds together a fourth power. The twelfth moment of the Mellin transform is finite by the Schwartz property. This leaves an explicit penalty in the two exceptional heights.
 
 For a difference aiv + bju with u, v coprime, its common divisor with uvr divides |ai|·|bj|·r. This pointwise estimate keeps both row indices and allows a larger spectral height for sparse rows. The basic bound in [LevRates](../MixedCube/LevRates.lean) costs no arithmetic term when the exchange range is empty.
+
+For a logarithmic phase f and x + w = y + z the mixed difference multiplied by f(x) equals f(xw) − f(yz) + (f(y) − f(x))(f(z) − f(x)). The factorisation of xw − yz makes the mixed variation summable. Two one-dimensional reciprocal estimates then suffice, even when the quotient moduli have common factors.

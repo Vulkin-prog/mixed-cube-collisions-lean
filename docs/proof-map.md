@@ -252,3 +252,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevMixed](../MixedCube/LevMixed.lean) proves the mixed Kloosterman estimate with a smooth modulus weight and a prescribed energy bound on each column. [LevCusps](../MixedCube/LevCusps.lean) fixes the orientation of the inverse, the divisibility condition on the modulus and both signs.
 
 [LevCrossing](../MixedCube/LevCrossing.lean) controls the energy of equal differences in two independent rows by integral spacing. [LevSparse](../MixedCube/LevSparse.lean) applies the Weil–Estermann bound on the unramified part of each slope.
+
+[LevDense](../MixedCube/LevDense.lean) treats the difference column on each full rectangle. [LevIncrement](../MixedCube/LevIncrement.lean) and [LevGridSum](../MixedCube/LevGridSum.lean) give the variation estimate for a logarithmic phase on an affine grid. [LevReduce](../MixedCube/LevReduce.lean) projects a unit onto two quotient moduli whose least common multiple is the original modulus.
