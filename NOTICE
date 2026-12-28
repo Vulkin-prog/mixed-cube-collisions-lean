@@ -1,0 +1,16 @@
+Equal frequencies in a mixed cube and primes in arithmetic progressions
+Brice Pouly. Original paper, version 1 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.25714375
+https://hexagonmath.org/2612.10261v1
+
+New Lean code is licensed under Apache-2.0.
+The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
+Dependencies retain their licenses and authorship.
+
+MixedCube/Seed.lean
+Brice Pouly, Collisions.lean (2026), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/Vulkin-prog/liouville-chowla-c0/blob/e9598d3fb625b39c2ea6d4024258ad59bbf65a82/recherche/collisions/Collisions.lean
+Original SHA-256 · cebc472fa40f8cfd16fcc4d5fb72c0940c76524d74892d964fb30a402c115235
+The original checks were adapted to Lean 4.37.1 and the module system.
+The original attribution and scope statement are preserved.

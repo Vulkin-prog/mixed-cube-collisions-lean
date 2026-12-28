@@ -1,0 +1,39 @@
+# Proof map
+
+Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row marked open can have checked intermediate steps. The library uses the namespace `Collisions`.
+
+| Result | Target | Status |
+| --- | --- | --- |
+| 1.1 | Distinct vertices with equal labels on the right | Open |
+| 1.2 | Covering both label sets by short arcs outside an exceptional edge set | Open |
+| 1.3 | Maximal interval estimates for ψ and π, η < 1/19200 | Open |
+| 1.4 | Divisor functions, sum over divisors and admissible residues | Open |
+| 2.1 | A reduced approximation to the quadratic coefficient | Open |
+| 2.2 | Quadratic fibres, an arc and a prescribed value | [Checked](../MixedCube/FibreConclusion.lean) · `Fibre.lemma_2_2` |
+| 2.3 | Opening edges and rational approximations | Open |
+| 3.1 | Two estimates for the second moment of paths | Open |
+| 4.1 | Two-sided bound in the U³ norm for both models | Open |
+| 4.2 | Mixed cube | Open |
+| 5.1 | Character mass, fourth norm and low frequency integrals | Open |
+| 5.2 | Additive Fourier and U² errors | Open |
+| 5.3 | Low model, two U³ errors and Fourier mass | Open |
+| 6.1 | Trilinear estimate for a list of representatives | Open |
+| 6.2 | Bilinear estimate with U³ hypothesis | Open |
+| 7.1 | Two congruences on a modular hyperbola | Open |
+| 7.2 | Count of admissible parameters | Open |
+| 8.1 | Multiplicities for two fixed row directions | Open |
+| 9.1 | Sum of active densities | Open |
+| 10.1 | Nonzero modes on primitive lattice points | Open |
+| 14.1 | Rectangular products and removal of small conductors | Open |
+
+Sections 11–13 supply the two-axis estimate, the zero mode and the sum of parameter counts used in Sections 6 and 10. Their assembly is open.
+
+## Starting material
+
+[Seed](../MixedCube/Seed.lean) contains the 18 lemmas and theorems from the accompanying Lean file. These include the general finite Fourier inequality and its prime field specialization, the square of a two-edge transform, coordinate identities, exponent arithmetic and parameter choices. These checks are counted separately from the 21 numbered results.
+
+## Quadratic fibres
+
+* [SquareStep](../MixedCube/SquareStep.lean) gives the prime exponents of the modulus in the paper and its universal divisibility property.
+* [RootClasses](../MixedCube/RootClasses.lean) counts classes for an arbitrary finite set of integers in a single fibre.
+* [QuadraticFibres](../MixedCube/QuadraticFibres.lean) handles unwrapped representatives of a circular arc. [DivisorLoss](../MixedCube/DivisorLoss.lean) supplies the simultaneous subpower bound needed for the conclusion.
