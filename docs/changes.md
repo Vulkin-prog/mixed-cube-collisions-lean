@@ -303,3 +303,7 @@ The stated saving β = (1−2ρ)/300000 can be raised to (1−2ρ)/240000. In fa
 ### §6. The model in varying classes
 
 A general projection argument replaces the separate analysis of the rational and archimedean factors. For any unit group, the projection onto an arbitrary set of conductors has sup norm at most τ(q)² by averaging over the kernels of reduction and applying Möbius inversion. In the additive expansion the discrepancy with projection at D kills every denominator at most D. The remaining modes cost at most (1+τ(q)²) times the maximum in Theorem 2.1 of *Numerators*. Restricting a cyclic Fourier mode to an interval J costs at most |J|/q plus a logarithmic term. Thus a bound on total additive Fourier mass suffices, without reference to a particular representation of the model. The auxiliary conductor cutoff can be higher than the level of the model.
+
+### A discrete cutoff in Theorem 6.1
+
+On the three dyads every product lies below Y⁴. Clipping both endpoints there and expanding the coded logarithm puts the unrestricted estimate under one common positive majorant. This handles an empty interval or an endpoint on an integer exactly. The total price is at most Z² in `cut_cost`, with Z = Y^((1−2ρ)/10¹³). The stronger estimate for one representative gives |A| Z⁷ Y^(2−(1−2ρ)/240000) for a list A, before the final choice of cardinality.

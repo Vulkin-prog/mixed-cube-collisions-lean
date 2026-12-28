@@ -17,7 +17,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.1 | Character mass, fourth norm and low frequency integrals | [Checked](../MixedCube/MomentEstimates.lean) · `Mass.lemma_5_1` |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
-| 6.1 | Trilinear estimate for a list of representatives | Open · [trilinear estimate without the product cutoff](../MixedCube/CentralUntwisted.lean) |
+| 6.1 | Trilinear estimate for a list of representatives | [Checked · Projection.theorem_6_1](../MixedCube/CentralConclusion.lean) |
 | 6.2 | Bilinear estimate with U³ hypothesis | [Checked](../MixedCube/RawEstimate.lean) · `Bilinear.proposition_6_2` |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
@@ -196,3 +196,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 `CyclicSplit` supplies one prime, one extension and one pair of functions on the entire product support. `ShortPoint` proves the missing pointwise bound by summing the divisors common to the level and the sampled integer. The value at zero is treated by support. `CyclicCoefficient` bounds each Fourier coefficient by U³ directly by summing translates of the modulated input. `ShiftProjection` uses this bound and the same interval kernel as the model.
 
 `CentralMargins` and `CentralCharges` take the intermediate conductor level D = Y^(1/32). They verify all power comparisons for M and 2M, uniformly down to the lower limit for Q. `CentralDyad` applies the multiplicative large sieve only to the short model to lower the threshold to M^(1/2400). `Frame.trilinear` prices all three coefficients at the same subpower majorant.
+
+`TriplePrefix` uses the logarithm code from `PrimeVariance.LogCode`. `Projection.separate` in `TripleInterval` separates every product cutoff on three factors. `Frame.each` allows each modulus its own interval and `Frame.sum_over` still retains the actual cardinality of the signed list. `theorem_6_1` includes arbitrary fixed divisor bounds on all three dyads, the stated comparison constants and the endpoint saving.
