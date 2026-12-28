@@ -345,3 +345,5 @@ For an inverse pair x,y modulo q set z₁ = da₁x + qk₁ reduced to the neares
 For a bound A (1+|t|)⁴ on the complete sums at each of these multiples, the geometric term costs at most 100000 A times a fixed fourth moment divided by N. This estimate does not require the frequencies to fill their interval.
 
 Expanding the complete Kloosterman sum first and using summation by parts for the logarithmic phase gives the bound 16 Z² ((2P)²+qd)(1+|s|)²(1+|t|)⁴ for the finite square in `raw_peak`. Here s is the original modulation and t comes from the positive test. This gives the needed rational-phase weight without averaging over the levels.
+
+A single Mellin parameter separates the two coefficient sums from the smoothed modulus. The derivative budget costs a sixth power and the two column bounds together a fourth power. The twelfth moment of the Mellin transform is finite by the Schwartz property. This leaves an explicit penalty in the two exceptional heights.

@@ -248,3 +248,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevAtLevel](../MixedCube/LevAtLevel.lean) reduces a column supported in [P,2P] to finite Kloosterman sums on multiples of its level N. Only the multipliers c with PY/N < c ≤ 100000 PY/N enter. The bound includes the exact fourth Fourier moment of the positive test.
 
 [LevRational](../MixedCube/LevRational.lean) proves the second column estimate for every interval in one dyad, for either additive sign and any Mellin parameter. The height can be taken as N/d at level N > d.
+
+[LevMixed](../MixedCube/LevMixed.lean) proves the mixed Kloosterman estimate with a smooth modulus weight and a prescribed energy bound on each column. [LevCusps](../MixedCube/LevCusps.lean) fixes the orientation of the inverse, the divisibility condition on the modulus and both signs.
