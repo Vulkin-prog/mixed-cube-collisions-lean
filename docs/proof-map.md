@@ -218,3 +218,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [CleanSquare](../MixedCube/CleanSquare.lean) reduces the full high-kernel square to the centred indicator on the active pairs. `Marked.Dyad.compare` includes the large-gcd terms, projection remainders and both discarded sets of short arguments.
 
 [BeforeFourier](../MixedCube/BeforeFourier.lean) connects this analysis to a dyadic bilinear sum by exact linearisation, Cauchy–Schwarz and an expansion with two independent moduli. `Marked.Dyad.initial` isolates the centred oscillatory sum on compatible pairs.
+
+[Truncation](../MixedCube/Truncation.lean) and [StepVariation](../MixedCube/StepVariation.lean) give exact discrete Fourier inversion with an explicit tail and multiplier variation.
