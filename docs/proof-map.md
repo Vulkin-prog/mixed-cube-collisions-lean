@@ -14,7 +14,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 3.1 | Two estimates for the second moment of paths | [Checked](../MixedCube/PairConclusion.lean) · `Pairs.lemma_3_1` |
 | 4.1 | Two-sided bound in the U³ norm for both models | Open |
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
-| 5.1 | Character mass, fourth norm and low frequency integrals | [Conductor mass and small box checked](../MixedCube/BandMass.lean) · fourth moment open |
+| 5.1 | Character mass, fourth norm and low frequency integrals | [Checked](../MixedCube/MomentEstimates.lean) · `Mass.lemma_5_1` |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Common truncation proved](../MixedCube/ShortModel.lean) · norms open |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
@@ -88,3 +88,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [SmoothPowers](../MixedCube/SmoothPowers.lean) and [SmoothControls](../MixedCube/SmoothControls.lean) supply arbitrary-order bounds on cyclic samples. [SystemMargin](../MixedCube/SystemMargin.lean) proves a finite separation inequality. Its two geometric hypotheses are verified for the diagonal in [Configurations](../MixedCube/Configurations.lean) and the cube in [CornerBridge](../MixedCube/CornerBridge.lean).
 
 [SeparatedFourth](../MixedCube/SeparatedFourth.lean) and [SeparatedCube](../MixedCube/SeparatedCube.lean) give the two finite summation theorems for arbitrary mixtures of admissible samples. [OrientedForm](../MixedCube/OrientedForm.lean) passes from individual samples to the full average by testing one position at a time.
+
+[ProgressionExpansion](../MixedCube/ProgressionExpansion.lean) gives the arithmetic weights in the original model exactly. [RowFourth](../MixedCube/RowFourth.lean) proves the masked fourth moment with its density factor and [AuxiliaryFourth](../MixedCube/AuxiliaryFourth.lean) handles the sum by weighted convexity. The three conclusions of Lemma 5.1 are collected in `Mass.Assertions`.
