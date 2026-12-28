@@ -31,3 +31,9 @@ For the third neighbour write $t_r$ for the gap to the next neighbour and $y$ fo
 The finite version assumes error at most $4/N$ and allows signed vertices on both sides. A linear level common to the entire triple gives the exact affine lift. Subtracting the affine identities at two different points bounds the oscillation of the residual polynomial. Two applications of the arc estimate then control the intercept. The monotonicity step uses the factorization of a difference of quadratics, so it only needs inequalities at the sampled points.
 
 The split between the two branches is $M=T^{20}R^6$. The parameter $T$ pays for fixed constants, the harmonic sum and divisor counts. The common rational slope, the grid approximation and the exact product congruence all hold on the original selected edges. On every subset $U$ of a pair's row containing at least $2T$ points, two points have separation at least $|U|\sqrt{Q}/(4T)$.
+
+## Lemma 2.3 · Displacement and reduction
+
+Let $G=tQ|\beta|$. Choose the forward length $V=M/(1+T^5R^3G)$, using the all-length density estimate. The harmonic sum now produces a positive displacement $\ell$ with at least $WV/\ell$ common neighbours. After the linear test, [SmallPerturbation](../MixedCube/SmallPerturbation.lean) removes the integer error exactly and compares two reciprocal values by clearing their denominators. The resulting bound is $NG\le T^8R^6$. The statement uses $A=T^6R^5$, $B=T^{10}R^6$ and a common denominator bound $T^6R^4$ when $M\le R^9$. Taking $T$ to be an arbitrarily small power of $X$ gives the published exponents. The formalized argument for the small branch even gives a common product fraction for $M\le T^{64}R^9$.
+
+No grid assumption on the right labels is needed through this lemma. The integer grid in Theorem 1.1 enters the path count later.

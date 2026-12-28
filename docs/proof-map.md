@@ -10,7 +10,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 1.4 | Divisor functions, sum over divisors and admissible residues | Open |
 | 2.1 | A reduced approximation to the quadratic coefficient | [Checked](../MixedCube/QuadraticReturn.lean) · `Recurrence.lemma_2_1` |
 | 2.2 | Quadratic fibres, an arc and a prescribed value | [Checked](../MixedCube/FibreConclusion.lean) · `Fibre.lemma_2_2` |
-| 2.3 | Opening edges and rational approximations | [Selection](../MixedCube/OpeningDensity.lean), [common slope](../MixedCube/Bundle.lean) and [denominator bound](../MixedCube/RowSpread.lean) checked · Displacement estimate open |
+| 2.3 | Opening edges and rational approximations | [Checked](../MixedCube/OpeningConclusion.lean) · `Graph.lemma_2_3` |
 | 3.1 | Two estimates for the second moment of paths | Open |
 | 4.1 | Two-sided bound in the U³ norm for both models | Open |
 | 4.2 | Mixed cube | Open |
@@ -47,3 +47,5 @@ Sections 11–13 supply the two-axis estimate, the zero mode and the sum of para
 [RightDensity](../MixedCube/RightDensity.lean) controls every real length at once. [Consecutive](../MixedCube/Consecutive.lean) and [FarNeighbours](../MixedCube/FarNeighbours.lean) supply the third neighbour for a positive proportion of the edges. [OpeningDensity](../MixedCube/OpeningDensity.lean) retains at least $M^2/(2R)$ edges when $R=1/\rho$ and $T$ satisfies [the scale inequalities](../MixedCube/GraphScale.lean). The finite graph may lie in two copies of $[-4M,4M]$.
 
 [RealLift](../MixedCube/RealLift.lean) and [AffineError](../MixedCube/AffineError.lean) select a single affine correction on a triple. [InterceptBound](../MixedCube/InterceptBound.lean) proves the bound for the constant term from two estimates on the oscillation of the quadratic remainder. [CommonLine](../MixedCube/CommonLine.lean) makes the reduced approximation independent of the chosen third neighbour. In [Bundle](../MixedCube/Bundle.lean), [CommonTick](../MixedCube/CommonTick.lean) and [RowSpread](../MixedCube/RowSpread.lean), one row corresponds to one opening pair. Its labels lie close to fractions on the grid with denominator $tQ\le T^6 R^5$.
+
+[NearbyRows](../MixedCube/NearbyRows.lean) selects an integer distance using a continuous window. [ShiftComparison](../MixedCube/ShiftComparison.lean) compares two points and [ShiftBound](../MixedCube/ShiftBound.lean) absorbs the part depending on the displacement. [CommonDen](../MixedCube/CommonDen.lean) controls the common value when $M\le R^9$. [OpeningStatement](../MixedCube/OpeningStatement.lean) exposes the finite conclusion, including the strengthened shift estimates used in Section 3.
