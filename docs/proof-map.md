@@ -182,3 +182,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [WallControl](../MixedCube/WallControl.lean) handles all threshold translates. [FitTube](../MixedCube/FitTube.lean) checks the complete set of hypotheses for the sharp determinant bound, including the boundary thickness and the ratio of the two radii.
 
 [SelectFrame](../MixedCube/SelectFrame.lean) equates each selected matrix sum to the determinant sum with all gates and periodic filters. [PacketEstimate](../MixedCube/PacketEstimate.lean) proves both savings for every packet of the third square, including the cost of the Möbius expansion. Its density certificate satisfies the visibility and activity tests of Lemma 9.1.
+
+[TwoPacketPrices](../MixedCube/TwoPacketPrices.lean) cancels the squared content. [SumPacket](../MixedCube/SumPacket.lean) applies the joint density estimate to the actual residue sets. [SumContent](../MixedCube/SumContent.lean) counts contents and orientations. [SumMinors](../MixedCube/SumMinors.lean) sums the two estimates with the positive and reciprocal powers of the signed minor.
