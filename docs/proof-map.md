@@ -16,7 +16,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
 | 5.1 | Character mass, fourth norm and low frequency integrals | [Checked](../MixedCube/MomentEstimates.lean) · `Mass.lemma_5_1` |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
-| 5.3 | Low model, two U³ errors and Fourier mass | [Both U³ bounds checked](../MixedCube/TwoTails.lean) · additive mass open |
+| 5.3 | Low model, two U³ errors and Fourier mass | [Proved](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
 | 6.2 | Bilinear estimate with U³ hypothesis | Open |
 | 7.1 | Two congruences on a modular hyperbola | Open |
@@ -94,3 +94,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [SubgroupMoment](../MixedCube/SubgroupMoment.lean) gives the exact density factor for every order of a Gowers moment. [ProfileCube](../MixedCube/ProfileCube.lean) uses it at the primitive conductor, and [TailMember](../MixedCube/TailMember.lean) combines the height and conductor factors in the discarded region.
 
 [LevelFourth](../MixedCube/LevelFourth.lean) pays the fourth root of the quotient in the mass of each slice and sums the fourth powers over exact levels. [TwoTails](../MixedCube/TwoTails.lean) gives the finite bounds separately for each smooth model minus the short one.
+
+[ShiftedCost](../MixedCube/ShiftedCost.lean) uses discrete differentiation after modulation, [LowAtom](../MixedCube/LowAtom.lean) sums the exact periodic coefficients, and [ShortCost](../MixedCube/ShortCost.lean) integrates and sums the resulting square-root bound. [ShortBounds](../MixedCube/ShortBounds.lean) states all three inequalities together.

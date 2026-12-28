@@ -146,3 +146,7 @@ On a common period the eighth power of the $U^3$ norm of the profile is at most 
 ## Lemma 5.3 · Compare the smooth models separately with the short model
 
 Each of the two high portions satisfies the target decay on its own. The comparison of the two smooth models follows by the triangle inequality. These estimates are uniform for every $R\ge1$ with $R^2\le B$ and $R^3\le M$.
+
+## Lemma 5.3 · A difference estimate for the actual smooth summands
+
+For $G(x)=e(\nu x/q)F(x)$ take $G(x+1)-e(\nu/q)G(x)$. The value $F(0)=0$ handles the cyclic boundary even when $q$ does not divide $p$. With $T=1+|t|$, Parseval bounds the two square sums for $G$ and this difference by $C^2$ and $(CT/X)^2$, respectively. Cauchy–Schwarz against $T/(T+p\|\xi/p-\nu/q\|)$ gives Fourier mass at most $40000 C\sqrt T$. This avoids the derivative test and the logarithmic loss for the smooth factors actually used here. The argument requires the stated difference bound. It makes no claim about cutting an individual term at arbitrary endpoints.
