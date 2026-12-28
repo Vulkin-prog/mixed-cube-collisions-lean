@@ -154,3 +154,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [FirstTrim](../MixedCube/FirstTrim.lean) removes equal products and both prime divisibility obstructions for the weight with its common-divisor restriction. The estimate uses the parameter A = L^((1−2ρ)/24) and saves A²⁰ on these terms.
 
 [AllRows](../MixedCube/AllRows.lean) changes variables to the reduced pair of moduli and the signed ratio. `sum_rows` proves the exact identity even after dropping the second product exclusion. [RowCoprime](../MixedCube/RowCoprime.lean) recovers coprimality with both primes.
+
+[WeightedGcd](../MixedCube/WeightedGcd.lean) treats the first count with a nonconstant weight. [RatioBins](../MixedCube/RatioBins.lean) uses two indices for g and the absolute value of r.

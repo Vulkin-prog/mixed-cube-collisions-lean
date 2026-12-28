@@ -247,3 +247,7 @@ Average an independent integral displacement of the first coordinate in addition
 ## A common set of amplifying primes (§7)
 
 [CommonPrimes](../MixedCube/CommonPrimes.lean) uses primes from L to 64L after removing divisors of the representative. The number of primes needed follows from the estimate in *Numerators*. In the first Cauchy step group the primes and the moduli by two additional integer indices. The small variation of each ratio ensures that the recovered entries are positive. Primes dividing n need no preliminary exclusion. The coprimality is recovered on the retained configurations. The bound on (m,a) already forces mn ≠ a on the support.
+
+## A weighted first count (§7)
+
+Sum gcd(m,r) over all configurations directly. Once a divisor of m is fixed, requiring r to be a nonzero multiple of that divisor pays for its full weight. [RatioCut](../MixedCube/RatioCut.lean) discards a single interval of small ratios. The proposed use of this saving at the vanishing minors requires a separate count.
