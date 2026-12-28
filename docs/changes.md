@@ -227,3 +227,7 @@ The score is the proportion of displacements for which every inequality holds. C
 ## §10. Unit averaging
 
 For an arbitrary residue of the first column let g be the gcd of the period and the value of the linear form. If a unit activates a mode, the frequency is a multiple of g, and at most g units can activate it. Summation over the signed multiples cancels this factor. The resulting loss is at most twice the divisor count of the period times the harmonic sum. Transitivity of a unit orbit is unnecessary.
+
+## A discrete treatment of the determinant progression (§10)
+
+Average an independent integral displacement of the first coordinate in addition to the common threshold displacement. Finite orthogonality gives a complete expansion even when x₁ and the period m have a common factor. Each of the 6,000 independent summands of the displacement gives a geometric progression. On the discarded part of the spectrum their product absorbs the full cost of counting the input points, without a differentiability assumption or an infinite summation formula. The depth is chosen for convenience. This estimate concerns the smoothed sum. The cost of returning to the original cuts has to be counted separately.

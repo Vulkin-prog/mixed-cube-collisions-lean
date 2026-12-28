@@ -18,7 +18,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
 | 6.1 | Trilinear estimate for a list of representatives | Open |
-| 6.2 | Bilinear estimate with U³ hypothesis | Open · [nonzero modes](../MixedCube/PrimitiveMode.lean) · [zero-mode estimate](../MixedCube/WeightedZero.lean) |
+| 6.2 | Bilinear estimate with U³ hypothesis | Open · [nonzero modes](../MixedCube/OscillatingSum.lean) · [zero mode](../MixedCube/ZeroSlot.lean) · [expansion](../MixedCube/TruncatedFormula.lean) |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
 | 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
@@ -140,3 +140,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [NormalizedKernel](../MixedCube/NormalizedKernel.lean) supplies the regularity and support needed for the nonzero modes. This holds pointwise in the extra integer displacement. The scalar in the additive character is the real number h/m.
 
 [OscillatingSum](../MixedCube/OscillatingSum.lean) applies the proved nonzero-mode estimate to every retained frequency and adds the answers. Its `ModeRule` is proved eventually by `eventually_rule`. [ActiveMass](../MixedCube/ActiveMass.lean) handles the unit average for any stable set, even if it contains non-unimodular classes.
+
+[TruncatedFormula](../MixedCube/TruncatedFormula.lean) proves the finite Fourier formula for the determinant progression, with a uniform error at most L⁻¹¹⁰⁰ per primitive point and character. The spectrum is first taken modulo m x₁. The surviving indices have absolute value at most m L²⁵.
