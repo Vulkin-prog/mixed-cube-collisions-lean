@@ -215,3 +215,7 @@ The density is kept as gcd divided by the modulus until the last sum. In the las
 ## §12. Reducing the period
 
 Factor the integral character row as its content times a primitive row. Divide the content and the modulus by their gcd. This also covers a trivial character and modulus one. In unimodular coordinates the fibre size is at most the gcd of the reduced modulus and a single determinant. That same gcd divides the fourth numerator. A residue completion on all classes can be arbitrary off the unimodular locus, since only its support and unit bound are used before Möbius inversion. The completed weight agrees with every actual choice on primitive points.
+
+## §§10–12. A finite alternative for the real conditions
+
+At fixed integral first entry of the second column, multiply each displaced test by the positive first coordinate of the primitive column. The sign is then the sign of an explicit integer polynomial of degree at most two. The zero-mode estimate applies directly. The use of a common integer displacement in every test allows averaging these estimates without changing the Fourier bound. The reduction of general real thresholds by a vertex argument is not needed for this family.
