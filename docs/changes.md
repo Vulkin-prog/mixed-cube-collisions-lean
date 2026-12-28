@@ -251,3 +251,7 @@ Average an independent integral displacement of the first coordinate in addition
 ## A weighted first count (§7)
 
 Sum gcd(m,r) over all configurations directly. Once a divisor of m is fixed, requiring r to be a nonzero multiple of that divisor pays for its full weight. [RatioCut](../MixedCube/RatioCut.lean) discards a single interval of small ratios. The proposed use of this saving at the vanishing minors requires a separate count.
+
+## A second use of the second square (§7)
+
+[PartnerMinors](../MixedCube/PartnerMinors.lean) shows that the vanishing first minor forces the reduced ratio r/gcd(m,r) to divide the prime difference. For distinct primes the quotient is nonzero. The count of multiples therefore has no additive constant. The weighted first count pays for gcd(m,r). For the other exceptions apply the same Cauchy inequality with coefficients one, then absorb the term linear in the number of rows. This route dispenses with the separate single-row count by congruences. The double-row count of Lemma 7.2 is still needed.

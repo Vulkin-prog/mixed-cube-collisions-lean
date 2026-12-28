@@ -156,3 +156,5 @@ The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quad
 [AllRows](../MixedCube/AllRows.lean) changes variables to the reduced pair of moduli and the signed ratio. `sum_rows` proves the exact identity even after dropping the second product exclusion. [RowCoprime](../MixedCube/RowCoprime.lean) recovers coprimality with both primes.
 
 [WeightedGcd](../MixedCube/WeightedGcd.lean) treats the first count with a nonconstant weight. [RatioBins](../MixedCube/RatioBins.lean) uses two indices for g and the absolute value of r.
+
+[SecondSquare](../MixedCube/SecondSquare.lean) treats the weighted and unweighted sums. [PartnerAbsorption](../MixedCube/PartnerAbsorption.lean) proves the resulting bound on the number of exceptions given the count of surviving terms.
