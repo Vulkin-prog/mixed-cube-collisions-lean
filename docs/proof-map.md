@@ -12,7 +12,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 2.2 | Quadratic fibres, an arc and a prescribed value | [Checked](../MixedCube/FibreConclusion.lean) · `Fibre.lemma_2_2` |
 | 2.3 | Opening edges and rational approximations | [Checked](../MixedCube/OpeningConclusion.lean) · `Graph.lemma_2_3` |
 | 3.1 | Two estimates for the second moment of paths | [Checked](../MixedCube/PairConclusion.lean) · `Pairs.lemma_3_1` |
-| 4.1 | Two-sided bound in the U³ norm for both models | Open |
+| 4.1 | Two-sided bound in the U³ norm for both models | [Upper bounds checked](../MixedCube/ModelUpper.lean) · lower bounds open |
 | 4.2 | Mixed cube | [Checked](../MixedCube/MixedEstimate.lean) · `Cube.proposition_4_2` |
 | 5.1 | Character mass, fourth norm and low frequency integrals | [Checked](../MixedCube/MomentEstimates.lean) · `Mass.lemma_5_1` |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
@@ -96,3 +96,5 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 [LevelFourth](../MixedCube/LevelFourth.lean) pays the fourth root of the quotient in the mass of each slice and sums the fourth powers over exact levels. [TwoTails](../MixedCube/TwoTails.lean) gives the finite bounds separately for each smooth model minus the short one.
 
 [ShiftedCost](../MixedCube/ShiftedCost.lean) uses discrete differentiation after modulation, [LowAtom](../MixedCube/LowAtom.lean) sums the exact periodic coefficients, and [ShortCost](../MixedCube/ShortCost.lean) integrates and sums the resulting square-root bound. [ShortBounds](../MixedCube/ShortBounds.lean) states all three inequalities together.
+
+[ModelUpper](../MixedCube/ModelUpper.lean) proves both upper bounds with a single threshold for all allowed cutoffs and all pairs of coefficients. [ModelMargin](../MixedCube/ModelMargin.lean) takes the inner exponent strictly below the endpoint and absorbs the difference into the allowed loss.

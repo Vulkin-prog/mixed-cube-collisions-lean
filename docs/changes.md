@@ -150,3 +150,7 @@ Each of the two high portions satisfies the target decay on its own. The compari
 ## Lemma 5.3 · A difference estimate for the actual smooth summands
 
 For $G(x)=e(\nu x/q)F(x)$ take $G(x+1)-e(\nu/q)G(x)$. The value $F(0)=0$ handles the cyclic boundary even when $q$ does not divide $p$. With $T=1+|t|$, Parseval bounds the two square sums for $G$ and this difference by $C^2$ and $(CT/X)^2$, respectively. Cauchy–Schwarz against $T/(T+p\|\xi/p-\nu/q\|)$ gives Fourier mass at most $40000 C\sqrt T$. This avoids the derivative test and the logarithmic loss for the smooth factors actually used here. The argument requires the stated difference bound. It makes no claim about cutting an individual term at arbitrary endpoints.
+
+## Theorem 4.1 · Upper bounds on a cyclic group
+
+The argument extends to any cyclic group of order $p$ with $4000X\le p\le8000X$. For the short model $G$, the autocorrelation of $|\widehat G|$ controls all Fourier transforms of its first multiplicative differences simultaneously. The sum of this majorant is $\|\widehat G\|_1^2$. The envelope inequality in the Complements library gives the required insertion estimate directly. This proves it for any $G$ in one step and includes each individual wave as a special case.
