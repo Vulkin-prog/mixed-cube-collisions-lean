@@ -24,7 +24,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
 | 10.1 | Nonzero modes on primitive lattice points | [Proved](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
-| 14.1 | Rectangular products and removal of small conductors | Open · [Complete deduction](../MixedCube/UniformReduction.lean) from [two explicit inputs](../MixedCube/OpenInputs.lean) |
+| 14.1 | Rectangular products and removal of small conductors | Open · [One remaining estimate](../MixedCube/SingleInput.lean) above the square root. [Short factor proved](../MixedCube/ShortFinal.lean). |
 
 Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly of the estimates in Section 13 remain open.
 
@@ -203,7 +203,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 
 `Progressions.Classes` uses reduced representatives in [0,q), with a nonzero signed numerator, positive denominator and the full condition modulo q/e. `Family.all_lifts` and `Balanced.lift_adjust` turn estimates for common fractions into a maximum over all admissible classes. The proof uses the exact factorization of conductors in `JointConductor`. `StripProduct` controls each regrouping by the number of divisors, and `StripDyads` distributes the weight without multiplicity. `Balanced.small_q` and `Balanced.adjust` are the two sieve steps.
 
-`long_group` and `three_group` include all unit classes and the prescribed height as a consequence. The latter uses `compares_eventually` in [ThreeInput](../MixedCube/ThreeInput.lean), which imports the full proof of the rectangular comparison. `central_groups` uses the uncut form of Theorem 6.1 and transfers it back through all twists, common fractions and small conductors. [RectangleReduction](../MixedCube/RectangleReduction.lean) connects the cases. The two remaining dispersion estimates are the explicit hypotheses `ShortEstimate` and `AboveEstimate` in [OpenInputs](../MixedCube/OpenInputs.lean). Neither is treated as an established result.
+`long_group` and `three_group` include all unit classes and the prescribed height as a consequence. The latter uses `compares_eventually` in [ThreeInput](../MixedCube/ThreeInput.lean), which imports the full proof of the rectangular comparison. `central_groups` uses the uncut form of Theorem 6.1 and transfers it back through all twists, common fractions and small conductors. [RectangleReduction](../MixedCube/RectangleReduction.lean) connects the cases. The two dispersion estimates enter this step as explicit hypotheses `ShortEstimate` and `AboveEstimate` in [OpenInputs](../MixedCube/OpenInputs.lean). The first is proved below.
 
 ### Selection before splitting a product into dyads
 
@@ -211,7 +211,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 
 ### Uniformity in Proposition 14.1
 
-`Rectangular` in [RectangleStatement](../MixedCube/RectangleStatement.lean) is the target at comparable scales. The fixed number j of sides may be greater than fourteen. The theorem `Uniformity.rectangular` specializes a statement with a wider range for the product Y, as low as X^(1−μ). `uniform_reduction` proves that wider statement under the two remaining dispersion estimates grouped in `Dispersions`. The two pending estimates enter explicitly as hypotheses and share a single smaller height. The parameters are chosen before the list, the dyad, its coefficients and the cutoff.
+`Rectangular` in [RectangleStatement](../MixedCube/RectangleStatement.lean) is the target at comparable scales. The fixed number j of sides may be greater than fourteen. The theorem `Uniformity.rectangular` specializes a statement with a wider range for the product Y, as low as X^(1−μ). `uniform_reduction` proves that wider statement under the two dispersion estimates grouped in `Dispersions`. The two estimates enter explicitly as hypotheses and share a single smaller height. The parameters are chosen before the list, the dyad, its coefficients and the cutoff.
 
 [PairRemainder](../MixedCube/PairRemainder.lean) starts the short-factor argument. `Marked.kernel_orthogonal` gives exact zero mean for a product of high kernels as soon as the common divisor of the levels is at most the cutoff. `Marked.blocks_budget` and `Marked.pair_remainder` work for arbitrary finite mixtures of translated intervals of the same length.
 
@@ -236,3 +236,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [PowerMargin](../MixedCube/PowerMargin.lean) gives a finite bound on every cross-coprime packet. It combines the multiplicity estimates, the zero response and the corrected dyadic estimate. The partition handles overlapping input windows by assigning each nonzero mode to one window.
 
 [FiniteShort](../MixedCube/FiniteShort.lean) puts the analytic pieces together for one common integer target. `Marked.Room.finite` gives the squared bound 800 Z¹¹ (MN)²/W, including all exceptional moduli and frequencies from the reduction. The spectral range is a field of the finite hypotheses with a separate eventual proof.
+
+`Marked.short_eventually` in [ShortFinal](../MixedCube/ShortFinal.lean) gives `ShortEstimate` unconditionally, with the original signed numerator, rational denominator, moving lengths and high-conductor threshold. [SingleInput](../MixedCube/SingleInput.lean) leaves exactly `AboveRange` as a hypothesis of `Progressions.uniform_of_above`.
