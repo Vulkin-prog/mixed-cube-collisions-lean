@@ -401,3 +401,17 @@ The shifted divisor identity in the proof of Corollary 1.4 has a direct elementa
 ## Proposition 14.1 · Choice of exponents for given lengths
 
 For a fixed level and a given small conductor exponent, the same height exponent $\omega$ and saving $\sigma_0=\omega/5$ work for every fixed number of factors. Only the threshold depends on the number, comparison constant and divisor bounds. If the exponent in the uniform rectangle bound is $w$, use $\omega=w/2$. Its right hand side is $Y X^{-w/5}$ for $Y=\prod X_i$. The factor in $Y\le BX$ costs at most $X^{w/10}$ eventually. The conversion from actual lengths, without rounding the exponents, is checked in `Lengths.natural_lengths`.
+
+## The density exponent in §1
+
+Take any integer $t\ge2$ and let $M=N=t^{12}$, $p=X=t^{24}$ and $\rho=1/t$. The labels $s/t^2$ lie on this grid without rounding. For each $1\le r\le M$ use precisely the neighbours $r+M+tk$ with $1\le k\le t^{11}$. Their differences are divisible by $t$, and the edge errors are zero. There are exactly $\rho M^2$ edges. Each of the $t^2$ labels occurs $4t^{10}$ times on the right, giving exactly $16\rho^2 M^2-4M$ ordered pairs of distinct vertices. The example meets the density condition with $\varepsilon=1/120$. This proves sharpness within the range of Theorem 1.1 along an explicit infinite sequence.
+
+## The numerator and the exceptional moduli in §1
+
+For a fixed level in Theorem 1.3, the prefix estimate for $\pi$ gives the assertion in the abstract. In fact there are $\gamma,\sigma>0$ such that the sum of maximal errors is at most $X^{1-\sigma}$ for all sufficiently large $X$ and every signed integer $a$ with $1\le|a|\le X^\gamma$. The maximum over the endpoint is inside the sum. Here the moduli are coprime to $a$.
+
+There is also a choice of $\kappa>0$ for which a **single** exceptional set suffices for every permitted class and every interval of length at least $X^{1-\kappa}$ in $[0,X]$. Its cardinality is at most $X^{1/2+\eta-\kappa}$ and the sum of $1/\varphi(q)$ over it is at most $X^{-\kappa}$. Elsewhere the interval $(s,t]$ contains at least $(t-s)/(2\varphi(q)\log X)$ primes in each of the permitted classes.
+
+To see this, let $E(q)$ bound the errors in all the prefixes of the prime logarithm sum against $y/\varphi(q)$, uniformly in the classes. Its sum is at most $X^{1-\sigma}$ with a suitable positive $\sigma$. Decrease the height exponent if necessary so that $3\kappa\le\sigma$. Discard the moduli for which $4E(q)>X^{1-\kappa}/\varphi(q)$. The estimate for the reciprocal totients follows by summation, and $\varphi(q)\le X^{1/2+\eta}$ gives the cardinality estimate. Both endpoints together cost at most half the main term on the remaining moduli. Each prime contributes at most $\log X$. The use of prime logarithms here keeps the argument free of higher prime powers.
+
+These consequences use the same checked nonvanishing input as the power saving for Theorem 1.3. See [the audit](verification.md) for the exact dependencies.

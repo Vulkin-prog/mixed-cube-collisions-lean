@@ -306,3 +306,13 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 ### Real side lengths in Proposition 14.1
 
 [TupleLengths](../MixedCube/TupleLengths.lean) converts each length to an exponent in base $Y=\prod X_i$. An interval indicator on its entire dyad gives the required restricted test, even when the interval is empty. [TupleTheorem](../MixedCube/TupleTheorem.lean) evaluates the product recursively, with the original sequences on their own dyads. It gives the exponent $\sigma_0=\omega/5$ directly.
+
+### The extremal example and consequences for primes
+
+[ExamplePairs](../MixedCube/ExamplePairs.lean) counts ordered pairs on the grid, including and then removing the diagonal. [ExampleEdges](../MixedCube/ExampleEdges.lean) parametrizes all the chosen edges. [ExampleSharp](../MixedCube/ExampleSharp.lean) checks both scales, the density threshold and the exact pair count.
+
+[TrFixed](../MixedCube/TrFixed.lean) includes the signed numerator at every coprime modulus and deduces the fixed-numerator estimate of the abstract. [TrLong](../MixedCube/TrLong.lean) bounds the prime logarithm sum on any long interval using two prefixes. [TrExceptional](../MixedCube/TrExceptional.lean) constructs the common exceptional set and gives the lower bound for all classes and intervals at once.
+
+### Comparison
+
+The [statement table](statements.md) links each of the 32 self-contained statements to its proof. The [verification guide](verification.md) distinguishes the inputs reached by those proofs from the additional statements checked separately.

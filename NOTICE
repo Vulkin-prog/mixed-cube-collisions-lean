@@ -25,3 +25,25 @@ Lean 4.37.1 port in KloostermanComplements, Apache License 2.0.
 https://github.com/Vulkin-prog/kloosterman-complements-lean/tree/0d63503ee187c4c8755a78a681eec8907645113d/Conjectures/TwinPrimes/RedTeamSplitSwitchUpper
 Here each of the two exceptional columns has its own independent weight.
 The estimates apply at one pair of cusps before any sum over levels.
+
+CollisionsChallenge.lean and CollisionsSolution.lean include the definitions
+needed to state the 32 targets. The character, interval and product
+definitions adapt those of Brice Pouly in the following Apache-2.0 projects.
+The original licenses and the credits for imported results are retained in
+the dependencies. The cube definitions use the work of OpenAI via
+BilinearSampling and KloostermanComplements, adapted to the present models.
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Progressions
+https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af
+https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
+https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+
+The congruence bounds use the library of two-prime residues by Brice Pouly.
+The character estimate uses the result from EHWindows with the proof of
+nonvanishing in the pinned PrimeVariance library. See those repositories
+for attribution of the underlying results.
+https://github.com/Vulkin-prog/two-prime-residues-lean/tree/d10c6c135cae8eb9598592ce1e4bd730a51b7ca0
+https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155
+
+The audit scripts adapt the Apache-2.0 scripts in Brice Pouly's
+KloostermanComplements to the statements, proofs and dependencies here.
+https://github.com/Vulkin-prog/kloosterman-complements-lean/tree/0d63503ee187c4c8755a78a681eec8907645113d/scripts
