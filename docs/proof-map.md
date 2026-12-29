@@ -264,3 +264,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [SwGramPrice](../MixedCube/SwGramPrice.lean) estimates one entry of the positive quadratic form, including compatible classes and both kinds of frequencies. [SwCoincidence](../MixedCube/SwCoincidence.lean) identifies the zero difference exactly with equality of two integer products.
 
 [SwWeighted](../MixedCube/SwWeighted.lean), `Switch.Deck.weighted`, bounds the sum of the second moments with weight r. [SwMatchLevel](../MixedCube/SwMatchLevel.lean) verifies both ends of the level range after the short variable is divided by a factor of w. [SwCountDiag](../MixedCube/SwCountDiag.lean) and [SwCountLive](../MixedCube/SwCountLive.lean) count equal products and sum the remaining entries, respectively.
+
+[SwControl](../MixedCube/SwControl.lean) removes the two nonnegative weights. [SwFirstPower](../MixedCube/SwFirstPower.lean) applies weighted Cauchy. [SwMoving](../MixedCube/SwMoving.lean), `Switch.Deck.moving`, allows the remaining short interval to depend on all three outer variables.
