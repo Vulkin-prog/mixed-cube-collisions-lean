@@ -365,3 +365,5 @@ Keep the divisor r in the lower bound for the length nd of the completed sum. Bo
 The same interval operator as in §6 applies after switching, with two inputs set equal to 1. Its Fourier majorant is uniform in both endpoints. In particular no regularization of the last interval, nor any additional boundary term, is needed.
 
 For n and t = gcd(n,kl), choose the least divisor w of n containing t and coprime to n/w. Such a divisor exists even when some primes of t occur in n with higher multiplicity. On integers without a square divisor of index greater than V and with t ≤ U, [SwGoContent](../MixedCube/SwGoContent.lean) gives w ≤ UV². This choice makes w a function of the outer variables alone once t is fixed.
+
+The same auxiliary scale works throughout this range. The inequalities s ≥ 1/2 + 100000ξ and Q ≤ X^(s − 100000ξ) follow from the separation of the two level parameters. They leave room for the lifted moduli at the upper end and for the integral part of Q/(20M) at the lower end.

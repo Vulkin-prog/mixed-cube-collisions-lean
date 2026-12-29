@@ -268,3 +268,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [SwControl](../MixedCube/SwControl.lean) removes the two nonnegative weights. [SwFirstPower](../MixedCube/SwFirstPower.lean) applies weighted Cauchy. [SwMoving](../MixedCube/SwMoving.lean), `Switch.Deck.moving`, allows the remaining short interval to depend on all three outer variables.
 
 [SwGoTransfer](../MixedCube/SwGoTransfer.lean) gives an explicit bijection including both endpoints of the gap condition. [SwGoTerms](../MixedCube/SwGoTerms.lean) transports the phases as well. [SwGoFinish](../MixedCube/SwGoFinish.lean), `Switch.Scales.switched`, sums the resulting estimate over all common parts and residue data.
+
+[RiMainPair](../MixedCube/RiMainPair.lean), `Rise.Field.retained`, applies the switched estimate to the actual product dyads. The auxiliary scale is X^(4000ξ), the cutoff on w is X^(30ξ) and the original frequency interval has length at most ⌊Q/(20M)⌋.
