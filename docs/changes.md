@@ -373,3 +373,5 @@ For fixed n let r be the absolute least remainder of a/n modulo q. The geometric
 The contribution of a single mixed product admits a power saving without averaging the common divisor of h and the large variable n. In this range the trivial bound by |ah| in the Weil–Estermann estimate suffices. The exact reciprocal totient formula in PrimeVariance and the progression estimate in FreeNumerator apply to the varying modulus, also when the added prime divides it.
 
 Complete additive Fourier control is stable under restriction to any progression whose modulus divides the full modulus. Two applications of this contraction to a Kloosterman sum suffice for the product of low parts. This handles imprimitive characters and composite moduli without a separate estimate for their Gauss sums.
+
+The first dispersion square uses a positive finite Fejér kernel centered at the reciprocal residue. Its constant coefficient is exact. The high conductor tail is estimated by a dyadic large sieve on two adjacent product lengths and two adjacent modulus ranges. This step avoids smooth majorants and the error from a continuous Fourier truncation.
