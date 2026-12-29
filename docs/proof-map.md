@@ -6,7 +6,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | --- | --- | --- |
 | 1.1 | Distinct vertices with equal labels on the right | [Checked](../MixedCube/GridLabels.lean) · `Labels.theorem_1_1` |
 | 1.2 | Covering both label sets by short arcs outside an exceptional edge set | [Checked](../MixedCube/Covers.lean) · `Labels.corollary_1_2` |
-| 1.3 | Maximal interval estimates for ψ and π, η < 1/19200 | Open |
+| 1.3 | Maximal interval estimates for ψ and π, η < 1/19200 | [Checked](../MixedCube/TrPrimes.lean) · `Transfer.theorem_1_3` |
 | 1.4 | Divisor functions, sum over divisors and admissible residues | Open |
 | 2.1 | A reduced approximation to the quadratic coefficient | [Checked](../MixedCube/QuadraticReturn.lean) · `Recurrence.lemma_2_1` |
 | 2.2 | Quadratic fibres, an arc and a prescribed value | [Checked](../MixedCube/FibreConclusion.lean) · `Fibre.lemma_2_2` |
@@ -294,3 +294,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [TrPsiSaving](../MixedCube/TrPsiSaving.lean) proves `Transfer.psi_saving`. Both the residue class and the endpoint can depend on the modulus. The twist estimate is [the checked sharp bound from Windows](https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/blob/main/Windows/SharpBridge.lean), which itself uses the PrimeVariance proof with the external nonvanishing theorem. The principal character is restored separately, including the floor error.
 
 [TrThin](../MixedCube/TrThin.lean) and [TrEnergy](../MixedCube/TrEnergy.lean) give a second moment for an arbitrary nonnegative sparse weight, uniform over the chosen class. [TrPowers](../MixedCube/TrPowers.lean) applies it to higher prime powers. [TrTheta](../MixedCube/TrTheta.lean) uses the modulus one term and [TrPi](../MixedCube/TrPi.lean) finishes the prime count for every prefix by summation by parts.
+
+[TrIntervals](../MixedCube/TrIntervals.lean) identifies interval discrepancies with differences of prefix errors. [TrSup](../MixedCube/TrSup.lean) takes the supremum over $0\leq s\leq t\leq X$ and the maximum over the canonical representatives in `Classes q` inside the sum. [TrSmallRange](../MixedCube/TrSmallRange.lean) restricts control at a fixed large scale to cover the full range $X\geq 3$. [TrPrimes](../MixedCube/TrPrimes.lean) gives both the power bound and Theorem 1.3.
