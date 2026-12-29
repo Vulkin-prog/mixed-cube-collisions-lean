@@ -383,3 +383,5 @@ The rectangular estimate now holds with any fixed number of factors. For the unb
 The mesh is safe at the singleton factor 1. Its dyad has base 1/2, but the normalizing scale is 1. Its logarithmic exponent therefore vanishes while the point remains in the support. All other dyads retain their original base. The criterion for a free interval is checked even when an entire Möbius factor is zero.
 
 A common price for every full cell works for every prefix simultaneously. The remaining contributions are supported at the two ends of the product interval. Bounding the sum of absolute coefficients before summing over these incomplete cells avoids a factor equal to the number of cells. In the formal argument the exponent 0.15 suffices for arbitrary short coefficients.
+
+For a prefix bounded by X one may use the prime identity with truncation X^(1/7) itself. The logarithm is expanded before applying the mesh. Its total coefficient mass telescopes to log ⌊X⌋.
