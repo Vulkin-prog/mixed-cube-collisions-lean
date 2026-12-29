@@ -260,3 +260,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [LevFullJ](../MixedCube/LevFullJ.lean), `Levels.Bench.price_signed`, proves the saving for a nonzero difference and either sign of the second frequency. The two rows and the second frequency run over arbitrary integer intervals up to the prescribed heights. The factor involving the common divisor g of the two slopes is at most √g.
 
 [SwFold](../MixedCube/SwFold.lean) projects a finite Fejér weight to a smaller period. [SwFourier](../MixedCube/SwFourier.lean) gives exact completion on the lifted progression. [SwBeamPrice](../MixedCube/SwBeamPrice.lean) estimates the noncoincident part after summing all frequencies, including the Ramanujan term at zero.
+
+[SwGramPrice](../MixedCube/SwGramPrice.lean) estimates one entry of the positive quadratic form, including compatible classes and both kinds of frequencies. [SwCoincidence](../MixedCube/SwCoincidence.lean) identifies the zero difference exactly with equality of two integer products.
