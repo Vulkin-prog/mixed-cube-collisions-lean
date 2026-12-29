@@ -282,3 +282,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [RiTrace](../MixedCube/RiTrace.lean) and [RiFibre](../MixedCube/RiFibre.lean) give `Rise.fibre_trace`. [RiFibreSize](../MixedCube/RiFibreSize.lean) counts the lifts and [RiGain](../MixedCube/RiGain.lean) returns the saving on the sum of absolute values over the original set of moduli.
 
 [RiTotalDelete](../MixedCube/RiTotalDelete.lean) counts the omissions by reusing the dyadic pointwise estimates from the short-factor proof. [RiRecover](../MixedCube/RiRecover.lean) controls arbitrary independent coefficients in the two short factors. [RiAbove](../MixedCube/RiAbove.lean) proves `Rise.above` and discharges the last input of the uniform estimate. [RectangleTheorem](../MixedCube/RectangleTheorem.lean) gives both the uniform moving-length result and the assertion for product lengths comparable with the reference parameter.
+
+### Transfer from boxes to maximal prefixes
+
+[TrTiling](../MixedCube/TrTiling.lean) gives an exact decomposition of a finite Dirichlet convolution. [TrMajor](../MixedCube/TrMajor.lean) bounds the sum of absolute contributions by the ordered divisor function before cutting the product. [TrBox](../MixedCube/TrBox.lean) applies the moving-scale theorem to every whole cell.
