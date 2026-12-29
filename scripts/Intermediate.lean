@@ -34,6 +34,8 @@ import AffineGRH.New.Main
 #print axioms Collisions.Transfer.local_identity
 #print axioms Collisions.Transfer.power_second
 #print axioms Collisions.Sharp.sharpness
+#print axioms Collisions.Packing.exponent_sharp
+#print axioms Collisions.Packing.signed_endpoint
 #print axioms Collisions.Transfer.fixed_prime
 #print axioms Collisions.Transfer.signed_power
 #print axioms Collisions.Transfer.almost_all

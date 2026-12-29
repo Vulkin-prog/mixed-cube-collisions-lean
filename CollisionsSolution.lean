@@ -111,6 +111,43 @@ theorem sharpness {t : ℕ} (ht : 2 ≤ t) :
         (e.2:ℝ)-e.1 ≤ 2*M ∧ Same (((e.2:ℝ)-e.1)*(g e.2-g e.1)) 0) ∧
       (E.card:ℝ) = ρ*M^2 ∧ ((offDiag S g).card:ℝ) + 4*M = 16*ρ^2*M^2 :=
   Collisions.Sharp.sharpness ht
+/-- No γ above δ/2 works for 1.2 in the original box, even with arbitrary fixed constants. -/
+theorem exponent_sharp {C : ℝ} (hd : 0 ≤ δ) (hu : δ < 1/10) (he : ε < 1/20)
+    (hg : δ < 2*γ) (hc : 0 < C) :
+    ∀ᶠ X : ℝ in atTop, ∃ (M N : ℝ) (f g : ℤ → ℝ) (E : Finset Edge),
+      X = M*N ∧ 1 ≤ M ∧ M ≤ N ∧ Dense X M ε (1/16) ∧ (1/16)*M^2 ≤ E.card ∧
+      (∀ e ∈ E, 1 ≤ e.1 ∧ (e.1:ℝ) ≤ M ∧ 1 ≤ e.2 ∧ (e.2:ℝ) ≤ 4*M ∧
+        M < (e.2:ℝ)-e.1 ∧ (e.2:ℝ)-e.1 ≤ 2*M ∧ Same (((e.2:ℝ)-e.1)*(g e.2-f e.1)) 0) ∧
+      (∃ p : ℕ, X ≤ p ∧ (p:ℝ) ≤ 2*X ∧ ∀ z : ℤ,
+        (∃ i : ℤ, (p:ℝ)*f z = i) ∧ (∃ j : ℤ, (p:ℝ)*g z = j)) ∧
+      ∀ R : Finset ℝ, (R.card:ℝ) ≤ C*X^δ/(1/16)^2 →
+        C*((1/16)/X^γ*M^2) < ((E.filter fun e => ¬ Covered X R (g e.2)).card:ℝ) := by
+  filter_upwards [Collisions.Packing.exponent_sharp hd hu he hg hc] with X h
+  obtain ⟨M,N,f,g,E,hx,hm,hn,hd,hE,hf,hp,hR⟩ := h
+  refine ⟨M,N,f,g,E,hx,hm,hn,hd,hE,hf,hp,?_⟩
+  intro R hmax
+  refine lt_of_lt_of_eq (hR R hmax) (congrArg Nat.cast (congrArg Finset.card ?_))
+  ext e
+  rw [Finset.mem_filter,Finset.mem_filter]
+  exact Iff.rfl
+/-- At δ = 2γ the constants four and two fail on the larger signed box. -/
+theorem signed_endpoint {C : ℝ} (he : ε < 1/20) (hg : 0 < γ) (hu : γ < 1/20)
+    (hc : 0 < C) (hC : C < 33/16) :
+    ∀ᶠ X : ℝ in atTop, ∃ (M N : ℝ) (f g : ℤ → ℝ) (E : Finset Edge),
+      X = M*N ∧ 1 ≤ M ∧ M ≤ N ∧ Dense X M ε (1/16) ∧ Geometry M E ∧
+      (1/16)*M^2 ≤ E.card ∧ (∀ e ∈ E, Same (((e.2:ℝ)-e.1)*(g e.2-f e.1)) 0) ∧
+      (∃ p : ℕ, X ≤ p ∧ (p:ℝ) ≤ 2*X ∧ ∀ z : ℤ,
+        (∃ i : ℤ, (p:ℝ)*f z = i) ∧ (∃ j : ℤ, (p:ℝ)*g z = j)) ∧
+      ∀ R : Finset ℝ, (R.card:ℝ) ≤ 4*X^(2*γ)/(1/16)^2 →
+        C*((1/16)/X^γ*M^2) < ((E.filter fun e => ¬ Covered X R (g e.2)).card:ℝ) := by
+  filter_upwards [Collisions.Packing.signed_endpoint he hg hu hc hC] with X h
+  obtain ⟨M,N,f,g,E,hx,hm,hn,hd,hG,hE,hf,hp,hR⟩ := h
+  refine ⟨M,N,f,g,E,hx,hm,hn,hd,⟨hG.left,hG.right,hG.size⟩,hE,hf,hp,?_⟩
+  intro R hmax
+  refine lt_of_lt_of_eq (hR R hmax) (congrArg Nat.cast (congrArg Finset.card ?_))
+  ext e
+  rw [Finset.mem_filter,Finset.mem_filter]
+  exact Iff.rfl
 end Labels
 
 /-! ## 1.3–1.4. Primes and divisor functions at a level above one half -/

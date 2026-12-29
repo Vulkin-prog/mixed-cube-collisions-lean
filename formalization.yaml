@@ -92,11 +92,12 @@ review:
     conventions and changes of proof against the first edition.
     No independent human review is claimed.
 scope: >-
-  The 34 statements include all 21 numbered results, the example
+  The 36 statements include all 21 numbered results, the example
   showing the sharp power in the collision bound, the prime estimate
-  in the abstract, the variant after Theorem 6.1 with a variable product
-  interval and additional quantitative results. The supporting
-  arguments of Sections 11 to 13 are used in proving the bilinear
+  in the abstract, sharpness of the arc exponent and the failure of the
+  signed endpoint with the constants in the comparison, the variant
+  after Theorem 6.1 with a variable product interval and additional
+  quantitative results. Sections 11 to 13 support the bilinear
   estimate. Only propext, Classical.choice and Quot.sound are permitted.
 known_gaps:
   - >-
@@ -108,3 +109,7 @@ known_gaps:
     residues in the prime theorem are restricted to the specified
     unit lifts. The assertion for unrestricted gcds concerns the
     divisor functions.
+  - >-
+    For Corollary 1.2 the examples leave open the endpoint in the
+    original positive intervals. The endpoint obstruction with the
+    constants four and two uses the larger signed box.

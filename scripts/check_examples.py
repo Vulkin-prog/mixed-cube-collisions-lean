@@ -180,10 +180,61 @@ def check_product_cuts():
     print(tests, "product intervals and signed classes checked, including induced zeros")
 
 
+def packing(t, b, signed):
+    n = 12 if signed else 1
+    H = 2*t*t*b
+    M = 2*H
+    low = -8*H if signed else 1
+    period = 13*t*t
+    active = n*H+H//2
+    sparse = set()
+    for block in range(n+1):
+        for a in range(t*t):
+            d = b if block==n else 2*b
+            for i in range(t*d):
+                for j in range(d):
+                    x = block*H+a%t+t*i
+                    y = block*H+a+t*t*j
+                    sparse.add((x,y))
+    brute = {(x,y) for x in range(active)
+             for y in range(x//H*H,min(active,(x//H+1)*H)) if (x-y)%t==0}
+    assert sparse==brute
+    dense = {(x,y) for x in range(active,(n+1)*H) for y in range(active,(n+1)*H)}
+    assert len(dense)*16 == M*M and sparse.isdisjoint(dense)
+    cnt = Counter()
+    for x,y in dense|sparse:
+        r,s = low+x,low+3*H+y
+        assert M < s-r <= 2*M
+        assert abs(r)<=4*M and abs(s)<=4*M
+        if not signed:
+            assert 1<=r<=M and 1<=s<=4*M
+        u = 13*(x%H)+x//H if x<active else 0
+        v = 13*(y%(t*t))+y//H if y<active else 0
+        assert ((s-r)*(v-u))%period==0
+        if x<active:cnt[v%period]+=1
+    assert len(cnt)==(n+1)*t*t
+    assert len(sparse)==(4*n+1)*t**3*b**2
+    assert Counter(cnt.values())==Counter({4*t*b*b:n*t*t,t*b*b:t*t})
+    if signed:
+        budget = 4*t*t
+        lost = len(sparse)-sum(v for k,v in cnt.most_common(budget))
+        assert Fraction(lost*t,M*M) == Fraction(33,16)>2
+        # The constant block also has label zero, already among the most frequent.
+        cnt[0]+=len(dense)
+        assert len(dense)+len(sparse)-sum(v for k,v in cnt.most_common(budget))==lost
+    return len(sparse),len(dense)
+
+def check_arc_packing():
+    runs = [packing(t,b,s) for t in range(1,9) for b in [1,2] for s in [False,True]]
+    print('Exact enumeration of both boxes:',len(runs),'graphs,',sum(x for x,y in runs),'sparse edges,',sum(y for x,y in runs),'constant edges')
+    print('Signed box: exact missed fraction in units of M²/t = 33/16 > 2')
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     check_pairs()
+    check_arc_packing()
     check_classes()
     check_discrepancies()
     check_product_cuts()

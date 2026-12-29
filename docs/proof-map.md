@@ -101,7 +101,7 @@ The conventions for `ft`, `convolution`, `insertAt` and `gowersNorm` are those o
 
 [ModelLower](../MixedCube/ModelLower.lean) uses one and the same choice of both coefficient sequences for the two lower bounds. The existential statement supplies a common witness and the universal statement applies to every admissible pair. [PeriodDetection](../MixedCube/PeriodDetection.lean) proves the inverse inequality for every bounded periodic test.
 
-[ProgressionCompletion](../MixedCube/ProgressionCompletion.lean) lifts the two translated progressions and uses the rectangle count from the [Residues library](https://github.com/Vulkin-prog/two-prime-residues-lean). [TranslatedHyperbola](../MixedCube/TranslatedHyperbola.lean) supplies both the uniform form and the parameters used in the paper.
+[ProgressionCompletion](../MixedCube/ProgressionCompletion.lean) lifts the two translated progressions and uses [the translated rectangle bound](../MixedCube/ShiftedBox.lean#L41). Inclusion and exclusion reduce it to four instances of [the anchored count from Residues](https://github.com/Vulkin-prog/two-prime-residues-lean/blob/d10c6c135cae8eb9598592ce1e4bd730a51b7ca0/PrimeResidues/RealCompletion.lean#L54). [TranslatedHyperbola](../MixedCube/TranslatedHyperbola.lean) supplies both the uniform form and the parameters used in the paper.
 
 [RecoveryData](../MixedCube/RecoveryData.lean) records a superset of the admissible patterns using only the tests needed to recover them. [FixedRows](../MixedCube/FixedRows.lean) counts every finite family in that superset for arbitrary prescribed nonzero direction vectors. Application to the second square will also require checking those tests on its summation range.
 
@@ -297,7 +297,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 
 [TrLog](../MixedCube/TrLog.lean) writes the logarithm exactly as a nonnegative sum of interval indicators. [TrMangoldt](../MixedCube/TrMangoldt.lean), `Transfer.mangoldt_high`, applies the seven-convolution identity from `FreeNumerator.HB` at half the reference length.
 
-[TrPsiSaving](../MixedCube/TrPsiSaving.lean) proves `Transfer.psi_saving`. Both the residue class and the endpoint can depend on the modulus. The twist estimate is [the checked sharp bound from Windows](https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/blob/main/Windows/SharpBridge.lean), which itself uses the PrimeVariance proof with the external nonvanishing theorem. The principal character is restored separately, including the floor error.
+[TrPsiSaving](../MixedCube/TrPsiSaving.lean) proves `Transfer.psi_saving`. Both the residue class and the endpoint can depend on the modulus. The twist estimate is [the checked sharp bound from Windows](https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/blob/4efb3b705af54850a096b06076dcd656c5898155/Windows/SharpBridge.lean#L29), which itself uses the PrimeVariance proof with the external nonvanishing theorem. The principal character is restored separately, including the floor error.
 
 [TrThin](../MixedCube/TrThin.lean) and [TrEnergy](../MixedCube/TrEnergy.lean) give a second moment for an arbitrary nonnegative sparse weight, uniform over the chosen class. [TrPowers](../MixedCube/TrPowers.lean) applies it to higher prime powers. [TrTheta](../MixedCube/TrTheta.lean) uses the modulus one term and [TrPi](../MixedCube/TrPi.lean) finishes the prime count for every prefix by summation by parts.
 
@@ -319,6 +319,12 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 
 [TrFixed](../MixedCube/TrFixed.lean) includes the signed numerator at every coprime modulus and deduces the fixed-numerator estimate of the abstract. [TrLong](../MixedCube/TrLong.lean) bounds the prime logarithm sum on any long interval using two prefixes. [TrExceptional](../MixedCube/TrExceptional.lean) constructs the common exceptional set and gives the lower bound for all classes and intervals at once.
 
+### Sharpness of the arc estimate
+
+* [ArcBlocks](../MixedCube/ArcBlocks.lean), [ArcCodes](../MixedCube/ArcCodes.lean) and [ArcFrame](../MixedCube/ArcFrame.lean) index the sparse edges and add a complete square at the end. [ArcSeparated](../MixedCube/ArcSeparated.lean) separates blocks on the circle. [ArcMissed](../MixedCube/ArcMissed.lean) counts uncovered edges.
+* [ArcPeriods](../MixedCube/ArcPeriods.lean) and [ArcPrices](../MixedCube/ArcPrices.lean) compare the two budgets with this count. [ArcWindows](../MixedCube/ArcWindows.lean) checks the vertex ranges. [ArcLifts](../MixedCube/ArcLifts.lean) gives one denominator on both sides.
+* [ArcSharpness](../MixedCube/ArcSharpness.lean) proves that no exponent above δ/2 works in the positive box, and that the constants 4 and 2 fail at equality in the signed box. The positive endpoint remains undecided by these examples.
+
 ### Comparison
 
-The [statement table](statements.md) links each of the 34 self-contained statements to its proof. The [verification guide](verification.md) distinguishes the inputs reached by those proofs from the additional statements checked separately.
+The [statement table](statements.md) links each of the 36 self-contained statements to its proof. The [verification guide](verification.md) distinguishes the inputs reached by those proofs from the additional statements checked separately.

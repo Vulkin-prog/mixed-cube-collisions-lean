@@ -5,6 +5,8 @@ import CollisionsSolution
 #print axioms CollisionRecord.Labels.covers
 #print axioms CollisionRecord.Labels.corollary_1_2
 #print axioms CollisionRecord.Labels.sharpness
+#print axioms CollisionRecord.Labels.exponent_sharp
+#print axioms CollisionRecord.Labels.signed_endpoint
 #print axioms CollisionRecord.Distribution.theorem_1_3
 #print axioms CollisionRecord.Distribution.primes_power
 #print axioms CollisionRecord.Distribution.divisor_eq_card

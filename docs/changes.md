@@ -4,6 +4,17 @@
 
 The [v1 PDF](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/e9598d3fb625b39c2ea6d4024258ad59bbf65a82/publications/collisions.pdf) has SHA-256 `28cf6b2209eedacd52b6458bd3e82ae56ff2620d95e1b2f27c6fa10db76a0ccb`. The accompanying Lean 4.35.0 checks have been moved to the Lean 4.37.1 module system. Attribution and licensing are recorded in [NOTICE](../NOTICE).
 
+## Reading the comparison
+
+The [statement table](statements.md) distinguishes the original results from stronger conclusions. For a compact review of scope, start with the following points. Detailed arguments appear below.
+
+- **Theorem 1.1 and Corollary 1.2.** The power of the density in the count of equal labels is sharp. The supremum of the possible exceptional exponents in the arc bound is δ/2 when 0 < δ < ε < 1/20. Whether it is attained in the original positive intervals remains open. See [the density example](../MixedCube/ExampleSharp.lean) and [the arc examples](../MixedCube/ArcSharpness.lean).
+- **Theorem 1.3.** For small conductors, the paper uses the short interval theorem of Perelli, Pintz and Salerno via [the result for classes of small height](https://doi.org/10.5281/zenodo.25700054). The Lean proof uses a proved nonvanishing theorem and gives a power saving. The [dependency audit](verification.md) identifies precisely which targets use it. Corollary 1.4 is independent of this input.
+- **Lemma 8.1.** There is an attribution issue in §§1 and 8 of the first edition. [Runbo Li, Lemma 4.3](https://hexagonmath.org/2612.09014v1) prescribes one direction and bounds the remaining multiplicity. Fixing both directions uses the divisor argument once for each, as in [Cubic, Lemma 8.1](https://doi.org/10.5281/zenodo.25699099). This distinction matters for the history of the argument. The multiplicity bound here has a [direct Lean proof](../MixedCube/FixedRows.lean).
+- **Comparison with other work.** [Dai and Li, Theorem 1.1](https://hexagonmath.org/2612.10483v1) allow a common short list of fractions with numerators that may exceed X. Writing $d=10^{-26}$, the stated theorem allows at most $X^d$ fractions with $1\le |a|\le X^{1+d}$, $1\le b\le X^d$, and lifts with $e\le (\log X)^B$ for fixed $B$. Theorem 1.3 here allows all fractions of sufficiently small power height and lifts of small power size. In the common range, the fractions of height at most $X^h$ fit on a list of length $X^d$ whenever $0<2h<d$, since their number is $O(X^{2h})$. This overlap gives no comparison for all numerators or at all levels.
+
+The last two points include a reading of the cited papers. The kernel checks the stated Lean propositions. It cannot certify attributions or comparisons of bibliographic scope.
+
 ## Lemma 2.2 · Counting by divisors
 
 The proof in the paper estimates square roots separately at each prime power. The [finite proof](../MixedCube/QuadraticFibres.lean) instead fixes a root $z$ in each nonempty fibre of $a x(x-t)=c$ modulo $q$. Factor the difference as $(x-z)(x+z-t)$. Assign to $x$ a divisor $d$ of $q$ such that $d$ divides the first factor and $q/d$ divides the second.
@@ -69,6 +80,41 @@ All vertices may lie in $[-4M,4M]$ as long as $M<s-r\le2M$. The permitted circle
 For every $0<\gamma<\min(\varepsilon,\delta/2)$ the same $4X^\delta/\rho^2$ arcs per side, each of length $1/X$, suffice with at most $2X^{-\gamma}\rho M^2$ exceptional edges. Thus one may take $\delta/3$ in place of $\delta/4$ under the published assumptions. The result also applies to a graph with fewer than $\rho M^2$ edges. The density parameter still has to satisfy the two lower bounds of Theorem 1.1.
 
 Round just the side being covered. The new edge error grows by at most $1/N$, so the original error can be as large as $3/N$. Retain cells with at least $3X^{-\delta}\rho^2M$ vertices. If the light cells had more than $X^{-\gamma}\rho M^2$ incident edges, Theorem 1.1 with density parameter $X^{-\gamma}\rho$ and loss exponent $(\delta-2\gamma)/2$ would contradict the upper bound $36X^{-\delta}\rho^2M^2$ for the equal pairs. The reflected graph gives the other cover, without splitting the vertices into blocks.
+
+## Corollary 1.2 · The best exponent and the signed endpoint
+
+In the range $0<\delta<\varepsilon<1/20$, the supremum of the possible exceptional exponents in the original positive box is $\delta/2$. The [upper estimate](../MixedCube/Covers.lean) works for every smaller positive exponent. The [examples](../MixedCube/ArcSharpness.lean) below exclude every larger exponent, even with arbitrary fixed constants. For the larger signed box the endpoint itself fails with the two constants in the upper estimate. The examples do not decide the endpoint for the original box.
+
+### One construction in both boxes
+
+Take positive integers $t,B$, set $H=2t^2B$, $M=2H$, and place left and right intervals of length $H$ with origins $o$ and $o+3H$. In each block $b$ write
+
+$$r=o+bH+i,\qquad s=o+(b+3)H+j,\qquad 0\le i,j<H.$$
+
+All differences satisfy $M<s-r<2M$. Use $n$ full blocks $0\le b<n$. In the last block $b=n$ use the same rule on the first half, and join every left vertex of the second half to every right vertex of the second half with zero labels. This complete square supplies $M^2/16$ edges.
+
+On the other pieces use the edges $i\equiv j\pmod t$ and the labels
+
+$$f(r)=\frac{i}{t^2}+\frac{b}{13t^2},\qquad
+g(s)=\frac{j\bmod t^2}{t^2}+\frac{b}{13t^2}.$$
+
+Both $s-r$ and $j\bmod t^2-i$ are divisible by $t$. Thus the circle error is zero with shift zero. The [encoding](../MixedCube/ArcCodes.lean) uses $a=j\bmod t^2$. The repetitions are given by $i=(a\bmod t)+tu$, $j=a+t^2v$, so there are $4tB^2$ edges of each right label in a full block and $tB^2$ in the half block. The number of sparse edges is $(4n+1)t^3B^2$.
+
+For $n\le12$ the codes $(b,a)$ have different values on the circle. When $13t^2<X$, a closed arc of length $1/X$ [meets at most one code](../MixedCube/ArcSeparated.lean), even across zero. The labels also belong to a [common grid](../MixedCube/ArcLifts.lean) of denominator $13t^2\lceil X/(13t^2)\rceil\in[X,2X]$. Hence $K$ arcs on the right [miss at least](../MixedCube/ArcMissed.lean)
+
+$$(4n+1)t^3B^2-4KtB^2$$
+
+edges. The complete square can only increase the number missed.
+
+### Choice of scales
+
+Fix $\rho=1/16$, $0<u<1/20$ and take $t=\lceil16X^u\rceil$, $B=\lceil X^{1/4}\rceil$, $N=X/M$. Then $X^{1/4}\le M\ll X^{7/20}$, so $M\le N$ for large $X$. For every fixed $\varepsilon<1/20$ the density threshold tends to zero. The [scale estimates](../MixedCube/ArcPeriods.lean) hold for every sufficiently large real $X$.
+
+**Positive box.** Take $o=1$ and $n=1$. The vertices lie in the two intervals in Theorem 1.1. For $0\le\delta<1/10$ and $2\gamma>\delta$, choose $\delta/2<u<\min(\gamma,1/20)$. For any fixed $C>0$ the budget $K\le C X^\delta/\rho^2$ is $o(t^2)$. The missed count is at least $(5-o(1))t^3B^2$, whereas $C X^{-\gamma}\rho M^2=o(t^3B^2)$. Using the larger of two fixed constants covers unequal constants.
+
+**Signed box.** Take $o=-8H$, $n=12$ and $u=\gamma$. The vertices have absolute value at most $4M$. At $\delta=2\gamma$ the budget $4X^\delta/\rho^2$ is at most $4t^2$. At least $33t^3B^2$ edges remain uncovered. Dividing by $X^{-\gamma}\rho M^2$ gives a lower bound $33X^\gamma/t$ tending to $33/16$. This rules out every fixed exceptional constant strictly below $33/16$, in particular two. No optimality claim is made for $33/16$.
+
+The freedom to use a signed box matters for the last argument. The positive example proves sharpness of the exponent, with a different choice of scales. The proofs use only the right cover, so allowing an additional left cover cannot repair the obstruction.
 
 ## Proposition 4.2 · Exchanging the differences in physical space
 

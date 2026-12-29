@@ -97,6 +97,8 @@ public def main : IO Unit := do
     `Collisions.Transfer.local_identity,
     `Collisions.Transfer.power_second,
     `Collisions.Sharp.sharpness,
+    `Collisions.Packing.exponent_sharp,
+    `Collisions.Packing.signed_endpoint,
     `Collisions.Transfer.fixed_prime,
     `Collisions.Transfer.signed_power,
     `Collisions.Transfer.almost_all,
@@ -139,6 +141,7 @@ public def main : IO Unit := do
       `Collisions.Projection.Siegel.projection_cost, `Collisions.Projection.Siegel.siegel_walfisz,
       `Collisions.Bilinear.proposition_6_2, `Collisions.Labels.theorem_1_1,
       `Collisions.Determinant.determinant_saving, `Collisions.Progressions.rectangular_uniform,
+      `Collisions.Packing.Layout.obstruction, `Collisions.Packing.Layout.shared_grid,
       `Collisions.Transfer.local_identity, `Collisions.eight] do
     let uses := callers parents n
     paths := paths.push (n.toString,toJson (targets.filter fun t => uses.contains t.toName))

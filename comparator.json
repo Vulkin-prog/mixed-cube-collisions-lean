@@ -6,6 +6,8 @@
     "CollisionRecord.Labels.covers",
     "CollisionRecord.Labels.corollary_1_2",
     "CollisionRecord.Labels.sharpness",
+    "CollisionRecord.Labels.exponent_sharp",
+    "CollisionRecord.Labels.signed_endpoint",
     "CollisionRecord.Distribution.theorem_1_3",
     "CollisionRecord.Distribution.primes_power",
     "CollisionRecord.Distribution.divisor_eq_card",
