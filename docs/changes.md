@@ -387,3 +387,5 @@ A common price for every full cell works for every prefix simultaneously. The re
 For a prefix bounded by X one may use the prime identity with truncation X^(1/7) itself. The logarithm is expanded before applying the mesh. Its total coefficient mass telescopes to log ⌊X⌋.
 
 The proof of the prime assertion in §14 keeps a fixed power saving at the stage of the real endpoint ψ discrepancy. It uses the checked twist theorem even for imprimitive characters, so no additional hypothesis is needed here.
+
+The removal of prime powers in §14 also works for unrestricted residue classes, including nonunits. The bound for any fixed ε > 0 is $X^{3/4+η+ε}$ for sufficiently large X. For the square of a class sum, charge equal indices once per modulus, and unequal indices to the divisors of their difference. The total weight is bounded by the Chebyshev estimate in Mathlib. This avoids separate root counts for squares and cubes.
