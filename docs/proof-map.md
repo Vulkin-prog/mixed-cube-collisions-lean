@@ -274,3 +274,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [RiMainSquare](../MixedCube/RiMainSquare.lean) estimates the full unprojected contribution on each interval of nonzero frequencies. [RiLostSum](../MixedCube/RiLostSum.lean) includes the coincidence of the two product indices, the large common divisors and the large square factors. [RiSwapTotal](../MixedCube/RiSwapTotal.lean) handles the reciprocity error separately.
 
 [RiCrossed](../MixedCube/RiCrossed.lean), `Rise.Field.crossed`, bounds the mixed product for each pair of original indices before summing over them. [RiFactor](../MixedCube/RiFactor.lean) handles the totient, [RiLow](../MixedCube/RiLow.lean) gives the finite expansion into progression tests and [RiWeilCost](../MixedCube/RiWeilCost.lean) estimates the reciprocal phase.
+
+[RiDamp](../MixedCube/RiDamp.lean) and [RiBB](../MixedCube/RiBB.lean) handle two low factors at a time. [RiOff](../MixedCube/RiOff.lean), `Rise.Field.off`, puts all four contributions together for the actual centered square, uniformly on every subinterval of positive frequencies up to the Fejér length. The negative frequencies follow by conjugation.
