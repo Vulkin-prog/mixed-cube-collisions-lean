@@ -395,3 +395,5 @@ The removal of prime powers in §14 also works for unrestricted residue classes,
 For the unit estimate in Corollary 1.4 the proof uses the identity for a difference of powers in the ring of arithmetic functions. The coefficient on the long factor is bounded by $j$ times a divisor function. The primitive Pólya–Vinogradov bound in PrimeVariance gives a square-root conductor loss before the sum over characters.
 
 The shifted divisor identity in the proof of Corollary 1.4 has a direct elementary proof without prime-by-prime polynomials. Write the first factor of dm as $(d/b)u$ with $b\mid d$, $u\mid m$, $(u,b)=1$. This representation is unique. Inserting a Möbius divisor of b and applying the identity for j−1 gives at most $\tau(d)^{2(j-1)}$ terms of modulus at most one. Each shift divides $d^{j-1}$. These bounds hold before grouping equal shifts.
+
+**Corollary 1.4.** The proof gives a common choice δ = 6κ after shrinking the allowed height. It treats all gcds at once, including d = q, and all X ≥ 1. This ratio records a sufficient choice of parameters. It has no optimality claim.

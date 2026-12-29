@@ -1,13 +1,13 @@
 # Proof map
 
-Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row marked open can have checked intermediate steps. The library uses the namespace `Collisions`.
+Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). All 21 numbered results have checked proofs. The library uses the namespace `Collisions`.
 
 | Result | Target | Status |
 | --- | --- | --- |
 | 1.1 | Distinct vertices with equal labels on the right | [Checked](../MixedCube/GridLabels.lean) · `Labels.theorem_1_1` |
 | 1.2 | Covering both label sets by short arcs outside an exceptional edge set | [Checked](../MixedCube/Covers.lean) · `Labels.corollary_1_2` |
 | 1.3 | Maximal interval estimates for ψ and π, η < 1/19200 | [Checked](../MixedCube/TrPrimes.lean) · `Transfer.theorem_1_3` |
-| 1.4 | Divisor functions, sum over divisors and admissible residues | Open |
+| 1.4 | Divisor functions, sum over divisors and admissible residues | [Checked](../MixedCube/TrDivisors.lean) · `Transfer.corollary_1_4` |
 | 2.1 | A reduced approximation to the quadratic coefficient | [Checked](../MixedCube/QuadraticReturn.lean) · `Recurrence.lemma_2_1` |
 | 2.2 | Quadratic fibres, an arc and a prescribed value | [Checked](../MixedCube/FibreConclusion.lean) · `Fibre.lemma_2_2` |
 | 2.3 | Opening edges and rational approximations | [Checked](../MixedCube/OpeningConclusion.lean) · `Graph.lemma_2_3` |
@@ -17,16 +17,16 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 5.1 | Character mass, fourth norm and low frequency integrals | [Checked](../MixedCube/MomentEstimates.lean) · `Mass.lemma_5_1` |
 | 5.2 | Additive Fourier and U² errors | [Checked](../MixedCube/AdditiveEstimate.lean) · `Arc.lemma_5_2` |
 | 5.3 | Low model, two U³ errors and Fourier mass | [Checked](../MixedCube/ShortBounds.lean) · `Mass.lemma_5_3` |
-| 6.1 | Trilinear estimate for a list of representatives | [Checked · Projection.theorem_6_1](../MixedCube/CentralConclusion.lean) |
+| 6.1 | Trilinear estimate for a list of representatives | [Checked](../MixedCube/CentralConclusion.lean) · `Projection.theorem_6_1` |
 | 6.2 | Bilinear estimate with U³ hypothesis | [Checked](../MixedCube/RawEstimate.lean) · `Bilinear.proposition_6_2` |
 | 7.1 | Two congruences on a modular hyperbola | [Checked](../MixedCube/TranslatedHyperbola.lean) · `Bezout.lemma_7_1` |
-| 7.2 | Count of admissible parameters | [Proved](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
+| 7.2 | Count of admissible parameters | [Checked](../MixedCube/SecondCount.lean) · `Second.lemma_7_2` |
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
-| 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
-| 10.1 | Nonzero modes on primitive lattice points | [Proved](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
+| 9.1 | Sum of active densities | [Checked](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
+| 10.1 | Nonzero modes on primitive lattice points | [Checked](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
 | 14.1 | Rectangular products and removal of small conductors | [Checked](../MixedCube/RectangleTheorem.lean) · `Progressions.proposition_14_1`, `Progressions.rectangular_uniform` |
 
-Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly of the estimates in Section 13 remain open.
+Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly in Section 13 are used in the proof of Proposition 6.2.
 
 ## Starting material
 
@@ -127,7 +127,7 @@ In [PrimitiveMode](../MixedCube/PrimitiveMode.lean) the function $\Psi$ is alrea
 
 In §12, `Zero.four` keeps two U³ norms and two L² norms, all in probability measure. It applies without size restrictions on the four functions over any finite field. `Zero.three` is the analogous bound for three forms with U², U² and L².
 
-The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quadratic modulations on the short support. [TileEstimate](../MixedCube/TileEstimate.lean) includes completion with a linear phase and the clipping to the ambient square. [QuadraticCuts](../MixedCube/QuadraticCuts.lean) controls integral quadratic tests. This part of §12 does not yet include the periodic coefficient or the summation over common divisors.
+The file [SquareTwist](../MixedCube/SquareTwist.lean) treats arbitrary real quadratic modulations on the short support. [TileEstimate](../MixedCube/TileEstimate.lean) includes completion with a linear phase and the clipping to the ambient square. [QuadraticCuts](../MixedCube/QuadraticCuts.lean) controls integral quadratic tests. The periodic coefficient and the summation over common divisors enter in the following steps.
 
 [FourthMask](../MixedCube/FourthMask.lean) treats the three- and four-direction cases of §12 together. The coefficient on the last row is a parameter. The bound includes all the original divisibility and size tests, and all linear phases.
 
@@ -300,3 +300,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [TrPrimitive](../MixedCube/TrPrimitive.lean) reduces an arbitrary nonprincipal character to its primitive character with a Möbius sum over divisors. [TrCofactor](../MixedCube/TrCofactor.lean) separates tuples with all entries short from those with a distinguished long factor. [TrUnit](../MixedCube/TrUnit.lean) combines this with Proposition 14.1 and proves the full unit prefix estimate in the proof of Corollary 1.4.
 
 [TrLocalPairs](../MixedCube/TrLocalPairs.lean) and [TrLocalSum](../MixedCube/TrLocalSum.lean) classify the first factor of an ordered factorization by its gcd with d. [TrLocalCopy](../MixedCube/TrLocalCopy.lean) inserts the resulting Möbius divisor into the shift. [TrLocalIdentity](../MixedCube/TrLocalIdentity.lean) proves the local expansion for every j ≥ 1 and d ≥ 1.
+
+[TrGcdClass](../MixedCube/TrGcdClass.lean) defines the discrepancy with the gcd average. [TrDivide](../MixedCube/TrDivide.lean) handles both failure of invertibility and growth of the rational height. [TrRange](../MixedCube/TrRange.lean) and [TrLargeOffset](../MixedCube/TrLargeOffset.lean) handle small and large shifts. [TrTotal](../MixedCube/TrTotal.lean) puts the real interval supremum inside all three sums. [TrCollect](../MixedCube/TrCollect.lean) sums over gcds. [TrDivisors](../MixedCube/TrDivisors.lean) gives Corollary 1.4 for every real X ≥ 1 and [TrOrdered](../MixedCube/TrOrdered.lean) identifies the coefficient with the cardinality of the set of ordered factorizations.

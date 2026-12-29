@@ -2,7 +2,9 @@
 
 Lean 4.37.1 formalization of [Brice Pouly’s paper, v1](https://doi.org/10.5281/zenodo.25714375) · [Hexagon](https://hexagonmath.org/2612.10261v1) · [Source archive](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/e9598d3fb625b39c2ea6d4024258ad59bbf65a82/publications/sources/collisions-sources.zip)
 
-**In progress.** The [proof map](docs/proof-map.md) distinguishes complete results, supporting calculations and open estimates. The [change log](docs/changes.md) records proof changes, quantitative bounds and limitations. [Theorem 1.3](MixedCube/TrPrimes.lean) is checked for ψ and π with a power saving. Twenty of the 21 numbered results are proved. The remaining result is Corollary 1.4 on divisor functions.
+**All 21 numbered results have Lean proofs.** The [proof map](docs/proof-map.md) links each result to its declaration. The [change log](docs/changes.md) records proof changes, quantitative bounds and limitations. The repository also contains the 18 preliminary checks accompanying the paper.
+
+[Theorem 1.3](MixedCube/TrPrimes.lean) gives the two interval estimates for ψ and π. Its power-saving version uses the external proof of nonvanishing via Windows and PrimeVariance. [Corollary 1.4](MixedCube/TrDivisors.lean) includes the sum over all gcds and classes, with the interval supremum taken separately for each.
 
 Run from the root with elan installed.
 
