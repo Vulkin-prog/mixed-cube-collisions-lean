@@ -24,7 +24,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). A row mar
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Proved](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
 | 10.1 | Nonzero modes on primitive lattice points | [Proved](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
-| 14.1 | Rectangular products and removal of small conductors | Open · [One remaining estimate](../MixedCube/SingleInput.lean) above the square root. [Short factor proved](../MixedCube/ShortFinal.lean). |
+| 14.1 | Rectangular products and removal of small conductors | [Checked](../MixedCube/RectangleTheorem.lean) · `Progressions.proposition_14_1`, `Progressions.rectangular_uniform` |
 
 Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly of the estimates in Section 13 remain open.
 
@@ -280,3 +280,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [RiPlancherel](../MixedCube/RiPlancherel.lean), `Rise.parseval`, gives the exact energy identity on the units. [RiZero](../MixedCube/RiZero.lean) estimates the zero mode after counting all factorizations of a modulus. [RiLit](../MixedCube/RiLit.lean), `Rise.Field.lit_bound`, combines it with the nonzero estimate through the discrete Fejér expansion.
 
 [RiTrace](../MixedCube/RiTrace.lean) and [RiFibre](../MixedCube/RiFibre.lean) give `Rise.fibre_trace`. [RiFibreSize](../MixedCube/RiFibreSize.lean) counts the lifts and [RiGain](../MixedCube/RiGain.lean) returns the saving on the sum of absolute values over the original set of moduli.
+
+[RiTotalDelete](../MixedCube/RiTotalDelete.lean) counts the omissions by reusing the dyadic pointwise estimates from the short-factor proof. [RiRecover](../MixedCube/RiRecover.lean) controls arbitrary independent coefficients in the two short factors. [RiAbove](../MixedCube/RiAbove.lean) proves `Rise.above` and discharges the last input of the uniform estimate. [RectangleTheorem](../MixedCube/RectangleTheorem.lean) gives both the uniform moving-length result and the assertion for product lengths comparable with the reference parameter.
