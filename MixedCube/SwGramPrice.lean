@@ -48,16 +48,16 @@ theorem price
     (hb : b.Coprime r) (hl : l₁.Coprime (r*e₁)) (hm : l₂.Coprime (r*e₂))
     (hf : 0 < d) (hd : j₁.width r w ∣ d)
     (hn : 0 < n) (hu : ((n*j₁.width r w:ℕ):ℝ) ≤ C/2)
-    (hlo : X^(l'-4*ppm) ≤ ((n*j₁.width r w:ℕ):ℝ))
+    (hlo : X^(l'-4*ppm)*r ≤ ((n*j₁.width r w:ℕ):ℝ))
     (hhi : ((n*j₁.width r w:ℕ):ℝ) ≤ X^jHigh s l')
     (he : 0 < E) (he' : E ≤ e₁)
     (o t : ℤ) :
     ‖gram C I b w r d n o a₁ t (e₁,l₁) (e₂,l₂)‖ ≤ (1+(w:ℝ)) *
       ((hits I (e₁,l₁) (e₂,l₂)).card * (10*C^2/n/E/r) +
-        if l₁ ≡ l₂ [MOD r] then X^(2*s-l'+z'/2-385*ppm) else 0) := by
+        if l₁ ≡ l₂ [MOD r] then X^(2*s-l'+z'/2-385*ppm)/r else 0) := by
   have hp := hs.basic.modpos
   have hx := hs.basic.xp
-  have h0 : 0 ≤ (if l₁ ≡ l₂ [MOD r] then X^(2*s-l'+z'/2-385*ppm) else 0) := by
+  have h0 : 0 ≤ (if l₁ ≡ l₂ [MOD r] then X^(2*s-l'+z'/2-385*ppm)/r else 0) := by
     split <;> positivity
   rw [j₁.gram_eq hp hw hr]
   refine (norm_sum_le ..).trans ?_
@@ -65,7 +65,7 @@ theorem price
   rw [← nsmul_eq_mul,← sum_const]
   refine sum_le_sum fun μ hμ => ?_
   rw [ite_eq_left (j₁.diff hb hμ),j₁.split_bill ha]
-  refine (norm_add_le ..).trans (add_le_add ?_ (hs.live hf hd hw hw' hlo hhi μ t (-t)))
+  refine (norm_add_le ..).trans (add_le_add ?_ (hs.live hf hd hw hw' hr hlo hhi μ t (-t)))
   refine (norm_sum_le ..).trans ?_
   rw [← nsmul_eq_mul,← sum_const]
   refine sum_le_sum fun z _ => ?_

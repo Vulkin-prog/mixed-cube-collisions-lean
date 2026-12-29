@@ -262,3 +262,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [SwFold](../MixedCube/SwFold.lean) projects a finite Fejér weight to a smaller period. [SwFourier](../MixedCube/SwFourier.lean) gives exact completion on the lifted progression. [SwBeamPrice](../MixedCube/SwBeamPrice.lean) estimates the noncoincident part after summing all frequencies, including the Ramanujan term at zero.
 
 [SwGramPrice](../MixedCube/SwGramPrice.lean) estimates one entry of the positive quadratic form, including compatible classes and both kinds of frequencies. [SwCoincidence](../MixedCube/SwCoincidence.lean) identifies the zero difference exactly with equality of two integer products.
+
+[SwWeighted](../MixedCube/SwWeighted.lean), `Switch.Deck.weighted`, bounds the sum of the second moments with weight r. [SwMatchLevel](../MixedCube/SwMatchLevel.lean) verifies both ends of the level range after the short variable is divided by a factor of w. [SwCountDiag](../MixedCube/SwCountDiag.lean) and [SwCountLive](../MixedCube/SwCountLive.lean) count equal products and sum the remaining entries, respectively.

@@ -76,13 +76,13 @@ theorem live_eq (hb : 0 < b) (hd : d ∣ b) (n w t : ℕ) (k₁ k₂ : ℤ) :
   exact sum_congr rfl fun _ _ => sum_comm
 
 theorem live (hb : 0 < b) (hd : d ∣ b) (hw : 0 < w) (hw' : (w:ℝ) ≤ X^ppm)
-    (hlen : X^(l'-4*ppm) ≤ ((n*d:ℕ):ℝ)) (hhi : ((n*d:ℕ):ℝ) ≤ X^jHigh s l')
+    (hr : 0 < r₀) (hlen : X^(l'-4*ppm)*r₀ ≤ ((n*d:ℕ):ℝ)) (hhi : ((n*d:ℕ):ℝ) ≤ X^jHigh s l')
     (t : ℕ) (k₁ k₂ : ℤ) :
     ‖∑ z ∈ nonzero I₁ I₂ u v a₁ a₂, duet w k₁ k₂ z *
-      sweep C p r b n d t (chord u v a₁ a₂ z)‖ ≤ X^(2*s-l'+z'/2-385*ppm) := by
+      sweep C p r b n d t (chord u v a₁ a₂ z)‖ ≤ X^(2*s-l'+z'/2-385*ppm)/r₀ := by
   have h := h₁.basic
   have hx := h.xp
-  have hp := (Real.rpow_pos_of_pos hx _).trans_le hlen
+  have hp := lt_of_lt_of_le (by positivity) hlen
   have hh := triangle_norm (n:=n*d) _ (h₁.zero w t k₁ k₂)
     (fun _ hi => h₁.signed (init_row hhi hi) hw hw' t k₁ k₂ false)
     (fun _ hi => h₁.signed (init_row hhi hi) hw hw' t k₁ k₂ true)
@@ -94,7 +94,10 @@ theorem live (hb : 0 < b) (hd : d ∣ b) (hw : 0 < w) (hw' : (w:ℝ) ≤ X^ppm)
     unfold a
     field_simp
     ring
-  exact hu.trans ((((h.fix (c:=3) (by norm_num) (by norm_num)).mul (h.pow a) hx).div hlen hx).weaken
+  refine hu.trans ((div_le_div_of_nonneg_left (by positivity) (by positivity) hlen).trans ?_)
+  rw [← div_div]
+  refine div_le_div_of_nonneg_right ?_ (by positivity)
+  exact ((((h.fix (c:=3) (by norm_num) (by norm_num)).mul (h.pow a) hx).div (le_refl (X^(l'-4*ppm))) hx).weaken
     h.one (by unfold a;linarith [ppm_pos])).le
 
 end Bundle
