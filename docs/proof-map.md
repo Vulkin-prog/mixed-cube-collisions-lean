@@ -286,3 +286,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 ### Transfer from boxes to maximal prefixes
 
 [TrTiling](../MixedCube/TrTiling.lean) gives an exact decomposition of a finite Dirichlet convolution. [TrMajor](../MixedCube/TrMajor.lean) bounds the sum of absolute contributions by the ordered divisor function before cutting the product. [TrBox](../MixedCube/TrBox.lean) applies the moving-scale theorem to every whole cell.
+
+[TrEdges](../MixedCube/TrEdges.lean) localizes missed terms and [TrResponse](../MixedCube/TrResponse.lean) proves the exact split. [TrProduct](../MixedCube/TrProduct.lean), `Transfer.plain_products`, provides a common maximal prefix estimate at level 1/2 + η for products of any fixed number of interval or short, bounded factors, with a conductor cutoff.
