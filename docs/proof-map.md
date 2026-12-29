@@ -199,6 +199,12 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 
 `TriplePrefix` uses the logarithm code from `PrimeVariance.LogCode`. `Projection.separate` in `TripleInterval` separates every product cutoff on three factors. `Frame.each` allows each modulus its own interval and `Frame.sum_over` still retains the actual cardinality of the signed list. `theorem_6_1` includes arbitrary fixed divisor bounds on all three dyads, the stated comparison constants and the endpoint saving.
 
+### The variant following Theorem 6.1
+
+[SWInterval](../MixedCube/SWInterval.lean) restricts the factor satisfying the interval Siegel–Walfisz condition after fixing the other two and permits all three choices by cyclic permutation. [SWLow](../MixedCube/SWLow.lean) sums the small conductors, and [SWMedium](../MixedCube/SWMedium.lean) applies Fourier separation and the two large-sieve bounds to the intermediate band. Both estimates have a common bound for every residue and interval at one modulus.
+
+[SWProjection](../MixedCube/SWProjection.lean) chooses the logarithmic orders and proves the uniform correction on a larger range of sizes. [SWTheorem](../MixedCube/SWTheorem.lean) restores the coprime average. It proves boundedness before using each supremum to dominate a term, and gives the no-cut version by taking the full interval up to the fourth power of Y.
+
 ### Rectangular products and rational classes
 
 `Progressions.Classes` uses reduced representatives in [0,q), with a nonzero signed numerator, positive denominator and the full condition modulo q/e. `Family.all_lifts` and `Balanced.lift_adjust` turn estimates for common fractions into a maximum over all admissible classes. The proof uses the exact factorization of conductors in `JointConductor`. `StripProduct` controls each regrouping by the number of divisors, and `StripDyads` distributes the weight without multiplicity. `Balanced.small_q` and `Balanced.adjust` are the two sieve steps.
@@ -315,4 +321,4 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 
 ### Comparison
 
-The [statement table](statements.md) links each of the 32 self-contained statements to its proof. The [verification guide](verification.md) distinguishes the inputs reached by those proofs from the additional statements checked separately.
+The [statement table](statements.md) links each of the 34 self-contained statements to its proof. The [verification guide](verification.md) distinguishes the inputs reached by those proofs from the additional statements checked separately.

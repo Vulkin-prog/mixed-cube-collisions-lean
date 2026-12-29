@@ -17,6 +17,9 @@ import AffineGRH.New.Main
 #print axioms Collisions.Arc.lemma_5_2
 #print axioms Collisions.Mass.lemma_5_3
 #print axioms Collisions.Projection.theorem_6_1
+#print axioms Collisions.Projection.Siegel.projection_cost
+#print axioms Collisions.Projection.Siegel.siegel_walfisz
+#print axioms Collisions.Projection.Siegel.without_interval
 #print axioms Collisions.Bilinear.proposition_6_2
 #print axioms Collisions.Bezout.lemma_7_1
 #print axioms Collisions.Second.lemma_7_2

@@ -298,7 +298,7 @@ The cyclic function may be any extension agreeing on the positive dyad. Two pref
 
 ### §6. Proposition 6.2
 
-The stated saving β = (1−2ρ)/300000 can be raised to (1−2ρ)/240000. In fact the finite square bound x¹⁴Y⁴/A allows any fixed exponent below (1−2ρ)/230400 if x is chosen with a sufficiently small exponent. `RawScale` and `RawEstimate` check the explicit choice 240000. They even allow a factor x⁶ in the U³ hypothesis. Here x = Y^((1−2ρ)/10¹¹). The prime need only be greater than 10M and at most x¹⁰M for the finite inequality.
+The stated saving β = (1−2ρ)/300000 can be raised to (1−2ρ)/240000. This uses slack already present in the proof of the first edition. In fact the finite square bound x¹⁴Y⁴/A allows any fixed exponent below (1−2ρ)/230400 if x is chosen with a sufficiently small exponent. `RawScale` and `RawEstimate` check the explicit choice 240000. They even allow a factor x⁶ in the U³ hypothesis. Here x = Y^((1−2ρ)/10¹¹). The prime need only be greater than 10M and at most x¹⁰M for the finite inequality.
 
 ### §6. The model in varying classes
 
@@ -307,6 +307,14 @@ A general projection argument replaces the separate analysis of the rational and
 ### A discrete cutoff in Theorem 6.1
 
 On the three dyads every product lies below Y⁴. Clipping both endpoints there and expanding the coded logarithm puts the unrestricted estimate under one common positive majorant. This handles an empty interval or an endpoint on an integer exactly. The total price is at most Z² in `cut_cost`, with Z = Y^((1−2ρ)/10¹³). The stronger estimate for one representative gives |A| Z⁷ Y^(2−(1−2ρ)/240000) for a list A, before the final choice of cardinality.
+
+### §6. Removing the projection without losing the interval
+
+The paragraph after Theorem 6.1 allows a maximum over the list in the sum without a product cutoff. The same maximum can retain an arbitrary product interval at each modulus. The result uses precisely the subinterval condition (6.3) of *Cubic*, including the extra coprimality test at an independent modulus. One sufficiently large logarithmic order suffices. The power saving in the projected estimate becomes an arbitrary logarithmic saving for the ordinary discrepancy.
+
+Here is the distinction between the two bounds. In [projection_cost](../MixedCube/SWProjection.lean) the error for each modulus is uniform over **all** signed representatives and product intervals. It costs at most $MN/(\log Y)^A$ after summing and requires only $U,V,N\geq Y^{1/10}$, $UV=M$, $8MN\leq Y^4$, $1\leq Q\leq Y^4$ and the coefficient hypotheses. There is no height or list condition on this correction. In [siegel_walfisz](../MixedCube/SWTheorem.lean) the list and the original size constraints reappear in the use of Theorem 6.1. The conclusion is a maximum over eligible numerators for each modulus. Summing the unprojected errors over the list could incur its cardinality.
+
+For the proof put $Z=(\log Y)^2$ and take $W$ a sufficiently large fixed power of $Z$. Up to conductor $W$, fix the other two factors and intersect the remaining dyad with the inverse image of the product interval. This is a segment. The local discrepancy bound on that segment gives cancellation for the induced character. In the range from $W$ to $M^{1/2400}$, separate the product interval into three unit twists at total cost at most $Z^2$. The large sieve absorbs this logarithmic cost. The supremum over the signed representatives is harmless in both ranges because the conjugated character at the target has modulus at most one.
 
 ### §14. Losses from changing a cutoff and lifting a fraction
 

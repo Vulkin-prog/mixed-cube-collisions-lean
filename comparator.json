@@ -25,6 +25,8 @@
     "CollisionRecord.Models.lemma_5_3",
     "CollisionRecord.Models.theorem_4_1",
     "CollisionRecord.Bilinear.theorem_6_1",
+    "CollisionRecord.Bilinear.projection_cost",
+    "CollisionRecord.Bilinear.siegel_walfisz",
     "CollisionRecord.Bilinear.proposition_6_2",
     "CollisionRecord.Counts.lemma_7_1",
     "CollisionRecord.Counts.hyperbola",

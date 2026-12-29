@@ -53,7 +53,7 @@ related_formalizations:
     note: The classical dispersion library in the same port.
   - id: https://github.com/Vulkin-prog/kloosterman-complements-lean/tree/0d63503ee187c4c8755a78a681eec8907645113d
     relationship: adapts
-    note: The recurrent estimates, divisor lemmas, spectral estimates and port of the library of dispersion estimates. This repository also adapts the inspection scripts and the proof with two exceptional columns.
+    note: Recurrence, local discrepancy, divisor and spectral estimates and port of the library of dispersion estimates. This repository also adapts the inspection scripts and the proof with two exceptional columns.
   - id: https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af
     relationship: builds-on
     note: Fourier analysis and Gowers norms on the cyclic group.
@@ -92,9 +92,10 @@ review:
     conventions and changes of proof against the first edition.
     No independent human review is claimed.
 scope: >-
-  The 32 statements include all 21 numbered results, the example
+  The 34 statements include all 21 numbered results, the example
   showing the sharp power in the collision bound, the prime estimate
-  in the abstract and additional quantitative results. The supporting
+  in the abstract, the variant after Theorem 6.1 with a variable product
+  interval and additional quantitative results. The supporting
   arguments of Sections 11 to 13 are used in proving the bilinear
   estimate. Only propext, Classical.choice and Quot.sound are permitted.
 known_gaps:

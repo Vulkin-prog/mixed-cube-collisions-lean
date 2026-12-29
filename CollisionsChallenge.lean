@@ -541,6 +541,46 @@ theorem theorem_6_1 (hp : 0 < ρ) (hr : ρ < 1/2) (B : ℝ) (k : ℕ) :
       (S.card:ℝ) ≤ Y^(beta ρ/2) → (∀ a ∈ S, Target B M N a) →
       ∑ q ∈ box Q, ∑ a ∈ S with IsCoprime (q:ℤ) a, maximum q a (low M) U V N u v G ≤
         Y^(2-beta ρ/2) := by sorry
+/-- Reduced class indicator minus the coprime average. -/
+def delta (q c t : ℕ) : ℂ :=
+  (if (t:ZMod q) = c then 1 else 0) - (if t.Coprime q then (q.totient:ℂ)⁻¹ else 0)
+/-- Interval Siegel–Walfisz condition with an additional independent coprimality test. -/
+def Bias (U : ℝ) (b j : ℕ) (C : ℝ) (u : ℕ → ℂ) : Prop :=
+  ∀ I : Finset ℕ, I ⊆ box U → (∀ i ∈ I, ∀ n ∈ I, ∀ k, i ≤ k → k ≤ n → k ∈ I) →
+    ∀ r : ℕ, 0 < r → ∀ d : ℕ, 0 < d → ∀ c : ℕ, c.Coprime d →
+      ‖∑ i ∈ I with i.Coprime r, u i * delta d c i‖ ≤ U*tau r^b*(C/(log U)^j)
+/-- One of the three factors satisfies the condition on its own scale. -/
+def OnOne (U V N : ℝ) (u v G : ℕ → ℂ) (b j : ℕ) (C : ℝ) :=
+  Bias U b j C u ∨ Bias V b j C v ∨ Bias N b j C G
+/-- The discrepancy after restoring the coprime average. -/
+def restored (q : ℕ) (a : ℤ) (U V N : ℝ) (u v G : ℕ → ℂ) (I : ℕ × ℕ) :=
+  ∑ n ∈ box N, G n * ∑ i ∈ box U, ∑ j ∈ box V,
+    (if i*j*n ∈ Ioc I.1 I.2 then (1:ℂ) else 0) *
+      (u i * v j * delta q (target a q) (i*j*n))
+/-- The residue and both endpoints can depend on the modulus. -/
+def joint (q : ℕ) (S : Finset ℤ) (U V N : ℝ) (u v G : ℕ → ℂ) :=
+  ⨆ x : ℤ × ℕ × ℕ, if x.1 ∈ S ∧ IsCoprime (q:ℤ) x.1 then
+    ‖restored q x.1 U V N u v G x.2‖ else 0
+/-- The correction for nonprincipal characters is uniform in all signed representatives.
+A single error per modulus works for all product intervals. -/
+theorem projection_cost (A : ℝ) (k b : ℕ) :
+    ∃ j : ℕ, 0 < j ∧ ∀ B C : ℝ, 1 ≤ B → 1 ≤ C →
+      ∀ᶠ Y : ℝ in atTop, ∀ {U V M N Q : ℝ} {u v G : ℕ → ℂ},
+        U*V = M → Y^(1/10:ℝ) ≤ U → Y^(1/10:ℝ) ≤ V → Y^(1/10:ℝ) ≤ N →
+        8*(M*N) ≤ Y^4 → 1 ≤ Q → Q ≤ Y^4 →
+        Mild B k U u → Mild B k V v → Mild B k N G → OnOne U V N u v G b j C →
+        ∃ r : ℕ → ℝ, (∀ q ∈ box Q, ∀ (a : ℤ) (I : ℕ × ℕ),
+          ‖restricted q a 1 U V N u v G I - restricted q a (low M) U V N u v G I‖ ≤ r q) ∧
+          ∑ q ∈ box Q, r q ≤ M*N/(log Y)^A := by sorry
+/-- The variant following Theorem 6.1, allowing a different product interval for each modulus. -/
+theorem siegel_walfisz (hp : 0 < ρ) (hr : ρ < 1/2) (A : ℝ) (k b : ℕ) :
+    ∃ j : ℕ, 0 < j ∧ ∀ B C : ℝ, 1 ≤ B → 1 ≤ C →
+      ∀ᶠ Y : ℝ in atTop, ∀ {U V M N Q : ℝ} {S : Finset ℤ} {u v G : ℕ → ℂ},
+        Sizes ρ Y B M N Q → U*V = M → M^(2/15:ℝ) ≤ U → M^(2/15:ℝ) ≤ V →
+        Mild B k U u → Mild B k V v → Mild B k N G →
+        (S.card:ℝ) ≤ Y^(beta ρ/2) → (∀ a ∈ S, Target B M N a) →
+        OnOne U V N u v G b j C →
+        ∑ q ∈ box Q, joint q S U V N u v G ≤ Y^2/(log Y)^A := by sorry
 /-- Proposition 6.2. The exponent is increased by one quarter. -/
 theorem proposition_6_2 (hp : 0 < ρ) (hr : ρ < 1/2) (B : ℝ) :
     ∀ᶠ Y : ℝ in atTop, ∀ {M N Q : ℝ} {a : ℤ} {p : ℕ} [Fact p.Prime] {F ξ : ℤ → ℂ}

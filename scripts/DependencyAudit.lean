@@ -80,6 +80,9 @@ public def main : IO Unit := do
     `Collisions.Arc.lemma_5_2,
     `Collisions.Mass.lemma_5_3,
     `Collisions.Projection.theorem_6_1,
+    `Collisions.Projection.Siegel.projection_cost,
+    `Collisions.Projection.Siegel.siegel_walfisz,
+    `Collisions.Projection.Siegel.without_interval,
     `Collisions.Bilinear.proposition_6_2,
     `Collisions.Bezout.lemma_7_1,
     `Collisions.Second.lemma_7_2,
@@ -133,6 +136,7 @@ public def main : IO Unit := do
     unless (env.checked.get.find? n).isSome do throw <| IO.userError s!"Missing lemma {n}"
   let mut paths := #[]
   for n in [`New.grh, `Collisions.Transfer.signals, `Collisions.Projection.theorem_6_1,
+      `Collisions.Projection.Siegel.projection_cost, `Collisions.Projection.Siegel.siegel_walfisz,
       `Collisions.Bilinear.proposition_6_2, `Collisions.Labels.theorem_1_1,
       `Collisions.Determinant.determinant_saving, `Collisions.Progressions.rectangular_uniform,
       `Collisions.Transfer.local_identity, `Collisions.eight] do

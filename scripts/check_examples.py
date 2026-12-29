@@ -1,4 +1,4 @@
-"""Small independent tests of the mathematical conventions of Sections 1 and 14.
+"""Small independent tests of the mathematical conventions of Sections 1, 6 and 14.
 
 All computations use integer or rational arithmetic. These checks complement
 the Lean proofs. Run with Python 3.9 or later and assertions enabled.
@@ -128,10 +128,63 @@ def check_pairs():
     print("Labels, counts and removal of the diagonal checked")
 
 
+def check_product_cuts():
+    # The conductor-3 character at q is induced, including the zeros at nonunits.
+    # Check the factor order, independent gcd restriction and both endpoints.
+    boxes = [range(3, 5), range(4, 7), range(5, 9)]
+    triples = [(i, j, n) for i in boxes[0] for j in boxes[1] for n in boxes[2]]
+    intervals = [(0, 192), (0, 60), (60, 60), (60, 120), (116, 95), (125, 192)]
+    tests = 0
+    exercised = False
+    for q in (1, 3, 6, 9, 12, 15, 18, 30):
+        phi = sum(gcd(i, q) == 1 for i in range(q))
+
+        def chi(x):
+            if q % 3 or gcd(x, q) != 1:
+                return 0
+            return 1 if x % 3 == 1 else -1
+
+        # A finite set of signed representatives may have no eligible member.
+        for targets in ([], [-6, 6], [-5, -2, 1, 2, 6, 23]):
+            choices = [a for a in targets if gcd(q, a) == 1]
+            for lo, hi in intervals:
+                selected = [z for z in triples if lo < prod(z) <= hi]
+                weights = [(-1)**z[0] * z[1] * (z[2] - 6) for z in selected]
+                correction = sum(w * chi(prod(z)) for z, w in zip(selected, weights))
+                original, projected = [0], [0]
+                for a in choices:
+                    plain = sum(w * (phi * ((prod(z)-a) % q == 0) - (gcd(prod(z), q) == 1))
+                                for z, w in zip(selected, weights))
+                    shifted = sum(w * (phi * ((prod(z)-a) % q == 0) - (gcd(prod(z), q) == 1)
+                                       - chi(a) * prod(chi(v) for v in z))
+                                  for z, w in zip(selected, weights))
+                    assert plain - shifted == chi(a) * correction
+                    original.append(abs(plain))
+                    projected.append(abs(shifted))
+                    exercised |= plain != shifted
+                    tests += 1
+                assert max(original) <= sum(projected) + abs(correction)
+                if q == 1 or not choices or hi <= lo:
+                    assert max(original) == 0
+                for pos in range(3):
+                    other = sorted({prod(z) // z[pos] for z in triples})
+                    for d in other:
+                        section = [i for i in boxes[pos] if lo < d*i <= hi]
+                        if section:
+                            assert section == list(range(min(section), max(section)+1))
+                        first = sum(chi(i) for i in section)
+                        second = sum((i % 3 == 1) - (i % 3 == 2) for i in section
+                                     if gcd(i, q) == 1)
+                        assert first == (second if q % 3 == 0 else 0)
+    assert exercised
+    print(tests, "product intervals and signed classes checked, including induced zeros")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     check_pairs()
     check_classes()
     check_discrepancies()
+    check_product_cuts()
     check_shifts()

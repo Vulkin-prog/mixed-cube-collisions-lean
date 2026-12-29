@@ -24,6 +24,8 @@ import CollisionsSolution
 #print axioms CollisionRecord.Models.lemma_5_3
 #print axioms CollisionRecord.Models.theorem_4_1
 #print axioms CollisionRecord.Bilinear.theorem_6_1
+#print axioms CollisionRecord.Bilinear.projection_cost
+#print axioms CollisionRecord.Bilinear.siegel_walfisz
 #print axioms CollisionRecord.Bilinear.proposition_6_2
 #print axioms CollisionRecord.Counts.lemma_7_1
 #print axioms CollisionRecord.Counts.hyperbola
