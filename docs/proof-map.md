@@ -272,3 +272,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [RiMainPair](../MixedCube/RiMainPair.lean), `Rise.Field.retained`, applies the switched estimate to the actual product dyads. The auxiliary scale is X^(4000ξ), the cutoff on w is X^(30ξ) and the original frequency interval has length at most ⌊Q/(20M)⌋.
 
 [RiMainSquare](../MixedCube/RiMainSquare.lean) estimates the full unprojected contribution on each interval of nonzero frequencies. [RiLostSum](../MixedCube/RiLostSum.lean) includes the coincidence of the two product indices, the large common divisors and the large square factors. [RiSwapTotal](../MixedCube/RiSwapTotal.lean) handles the reciprocity error separately.
+
+[RiCrossed](../MixedCube/RiCrossed.lean), `Rise.Field.crossed`, bounds the mixed product for each pair of original indices before summing over them. [RiFactor](../MixedCube/RiFactor.lean) handles the totient, [RiLow](../MixedCube/RiLow.lean) gives the finite expansion into progression tests and [RiWeilCost](../MixedCube/RiWeilCost.lean) estimates the reciprocal phase.

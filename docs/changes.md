@@ -369,3 +369,5 @@ For n and t = gcd(n,kl), choose the least divisor w of n containing t and coprim
 The same auxiliary scale works throughout this range. The inequalities s ≥ 1/2 + 100000ξ and Q ≤ X^(s − 100000ξ) follow from the separation of the two level parameters. They leave room for the lifted moduli at the upper end and for the integral part of Q/(20M) at the lower end.
 
 For fixed n let r be the absolute least remainder of a/n modulo q. The geometric sum over any interval of frequencies is at most q/r and q divides (nr)² − a². Both r and the latter integer are nonzero here. Summing over the divisors of this integer and then harmonically over r gives [RiEdge](../MixedCube/RiEdge.lean). This controls the excluded terms without an auxiliary cutoff on the nonzero difference of the two products.
+
+The contribution of a single mixed product admits a power saving without averaging the common divisor of h and the large variable n. In this range the trivial bound by |ah| in the Weil–Estermann estimate suffices. The exact reciprocal totient formula in PrimeVariance and the progression estimate in FreeNumerator apply to the varying modulus, also when the added prime divides it.
