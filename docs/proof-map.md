@@ -270,3 +270,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [SwGoTransfer](../MixedCube/SwGoTransfer.lean) gives an explicit bijection including both endpoints of the gap condition. [SwGoTerms](../MixedCube/SwGoTerms.lean) transports the phases as well. [SwGoFinish](../MixedCube/SwGoFinish.lean), `Switch.Scales.switched`, sums the resulting estimate over all common parts and residue data.
 
 [RiMainPair](../MixedCube/RiMainPair.lean), `Rise.Field.retained`, applies the switched estimate to the actual product dyads. The auxiliary scale is X^(4000ξ), the cutoff on w is X^(30ξ) and the original frequency interval has length at most ⌊Q/(20M)⌋.
+
+[RiMainSquare](../MixedCube/RiMainSquare.lean) estimates the full unprojected contribution on each interval of nonzero frequencies. [RiLostSum](../MixedCube/RiLostSum.lean) includes the coincidence of the two product indices, the large common divisors and the large square factors. [RiSwapTotal](../MixedCube/RiSwapTotal.lean) handles the reciprocity error separately.
