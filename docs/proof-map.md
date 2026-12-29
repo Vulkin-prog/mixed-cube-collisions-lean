@@ -278,3 +278,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [RiDamp](../MixedCube/RiDamp.lean) and [RiBB](../MixedCube/RiBB.lean) handle two low factors at a time. [RiOff](../MixedCube/RiOff.lean), `Rise.Field.off`, puts all four contributions together for the actual centered square, uniformly on every subinterval of positive frequencies up to the Fejér length. The negative frequencies follow by conjugation.
 
 [RiPlancherel](../MixedCube/RiPlancherel.lean), `Rise.parseval`, gives the exact energy identity on the units. [RiZero](../MixedCube/RiZero.lean) estimates the zero mode after counting all factorizations of a modulus. [RiLit](../MixedCube/RiLit.lean), `Rise.Field.lit_bound`, combines it with the nonzero estimate through the discrete Fejér expansion.
+
+[RiTrace](../MixedCube/RiTrace.lean) and [RiFibre](../MixedCube/RiFibre.lean) give `Rise.fibre_trace`. [RiFibreSize](../MixedCube/RiFibreSize.lean) counts the lifts and [RiGain](../MixedCube/RiGain.lean) returns the saving on the sum of absolute values over the original set of moduli.

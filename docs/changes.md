@@ -375,3 +375,5 @@ The contribution of a single mixed product admits a power saving without averagi
 Complete additive Fourier control is stable under restriction to any progression whose modulus divides the full modulus. Two applications of this contraction to a Kloosterman sum suffice for the product of low parts. This handles imprimitive characters and composite moduli without a separate estimate for their Gauss sums.
 
 The first dispersion square uses a positive finite Fejér kernel centered at the reciprocal residue. Its constant coefficient is exact. The high conductor tail is estimated by a dyadic large sieve on two adjacent product lengths and two adjacent modulus ranges. This step avoids smooth majorants and the error from a continuous Fourier truncation.
+
+The full projection identity for the centered difference holds for every positive auxiliary integer e. Testing the high conductor kernel on a character gives its eigenvalue exactly, and changing its level leaves its conductor unchanged. This bypasses the formula for the size of the unit kernel. At most e representatives suffice in Cauchy. The auxiliary primes will only be needed to control omissions.
