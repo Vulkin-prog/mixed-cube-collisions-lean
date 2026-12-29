@@ -290,3 +290,5 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [TrEdges](../MixedCube/TrEdges.lean) localizes missed terms and [TrResponse](../MixedCube/TrResponse.lean) proves the exact split. [TrProduct](../MixedCube/TrProduct.lean), `Transfer.plain_products`, provides a common maximal prefix estimate at level 1/2 + η for products of any fixed number of interval or short, bounded factors, with a conductor cutoff.
 
 [TrLog](../MixedCube/TrLog.lean) writes the logarithm exactly as a nonnegative sum of interval indicators. [TrMangoldt](../MixedCube/TrMangoldt.lean), `Transfer.mangoldt_high`, applies the seven-convolution identity from `FreeNumerator.HB` at half the reference length.
+
+[TrPsiSaving](../MixedCube/TrPsiSaving.lean) proves `Transfer.psi_saving`. Both the residue class and the endpoint can depend on the modulus. The twist estimate is [the checked sharp bound from Windows](https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/blob/main/Windows/SharpBridge.lean), which itself uses the PrimeVariance proof with the external nonvanishing theorem. The principal character is restored separately, including the floor error.

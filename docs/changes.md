@@ -385,3 +385,5 @@ The mesh is safe at the singleton factor 1. Its dyad has base 1/2, but the norma
 A common price for every full cell works for every prefix simultaneously. The remaining contributions are supported at the two ends of the product interval. Bounding the sum of absolute coefficients before summing over these incomplete cells avoids a factor equal to the number of cells. In the formal argument the exponent 0.15 suffices for arbitrary short coefficients.
 
 For a prefix bounded by X one may use the prime identity with truncation X^(1/7) itself. The logarithm is expanded before applying the mesh. Its total coefficient mass telescopes to log ⌊X⌋.
+
+The proof of the prime assertion in §14 keeps a fixed power saving at the stage of the real endpoint ψ discrepancy. It uses the checked twist theorem even for imprimitive characters, so no additional hypothesis is needed here.
