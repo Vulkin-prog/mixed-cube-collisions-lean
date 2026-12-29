@@ -397,3 +397,7 @@ For the unit estimate in Corollary 1.4 the proof uses the identity for a differe
 The shifted divisor identity in the proof of Corollary 1.4 has a direct elementary proof without prime-by-prime polynomials. Write the first factor of dm as $(d/b)u$ with $b\mid d$, $u\mid m$, $(u,b)=1$. This representation is unique. Inserting a Möbius divisor of b and applying the identity for j−1 gives at most $\tau(d)^{2(j-1)}$ terms of modulus at most one. Each shift divides $d^{j-1}$. These bounds hold before grouping equal shifts.
 
 **Corollary 1.4.** The proof gives a common choice δ = 6κ after shrinking the allowed height. It treats all gcds at once, including d = q, and all X ≥ 1. This ratio records a sufficient choice of parameters. It has no optimality claim.
+
+## Proposition 14.1 · Choice of exponents for given lengths
+
+For a fixed level and a given small conductor exponent, the same height exponent $\omega$ and saving $\sigma_0=\omega/5$ work for every fixed number of factors. Only the threshold depends on the number, comparison constant and divisor bounds. If the exponent in the uniform rectangle bound is $w$, use $\omega=w/2$. Its right hand side is $Y X^{-w/5}$ for $Y=\prod X_i$. The factor in $Y\le BX$ costs at most $X^{w/10}$ eventually. The conversion from actual lengths, without rounding the exponents, is checked in `Lengths.natural_lengths`.

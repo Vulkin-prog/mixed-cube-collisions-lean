@@ -24,7 +24,7 @@ Numbers refer to [version 1](https://doi.org/10.5281/zenodo.25714375). All 21 nu
 | 8.1 | Multiplicities for two fixed row directions | [Checked](../MixedCube/FixedRows.lean) · `Column.lemma_8_1` |
 | 9.1 | Sum of active densities | [Checked](../MixedCube/JointDensity.lean) · `Column.lemma_9_1` |
 | 10.1 | Nonzero modes on primitive lattice points | [Checked](../MixedCube/PrimitiveMode.lean) · `Axes.lemma_10_1` |
-| 14.1 | Rectangular products and removal of small conductors | [Checked](../MixedCube/RectangleTheorem.lean) · `Progressions.proposition_14_1`, `Progressions.rectangular_uniform` |
+| 14.1 | Rectangular products and removal of small conductors | [Checked](../MixedCube/TupleTheorem.lean) · `Lengths.natural_lengths` and [exponent form](../MixedCube/RectangleTheorem.lean) · `Progressions.proposition_14_1`, `Progressions.rectangular_uniform` |
 
 Section 11 supplies the two-axis bound in 10.1. The zero mode in Section 12 and the assembly in Section 13 are used in the proof of Proposition 6.2.
 
@@ -302,3 +302,7 @@ For §6, `Projection.Bounded.dvd` realizes conductor divisibility as an average 
 [TrLocalPairs](../MixedCube/TrLocalPairs.lean) and [TrLocalSum](../MixedCube/TrLocalSum.lean) classify the first factor of an ordered factorization by its gcd with d. [TrLocalCopy](../MixedCube/TrLocalCopy.lean) inserts the resulting Möbius divisor into the shift. [TrLocalIdentity](../MixedCube/TrLocalIdentity.lean) proves the local expansion for every j ≥ 1 and d ≥ 1.
 
 [TrGcdClass](../MixedCube/TrGcdClass.lean) defines the discrepancy with the gcd average. [TrDivide](../MixedCube/TrDivide.lean) handles both failure of invertibility and growth of the rational height. [TrRange](../MixedCube/TrRange.lean) and [TrLargeOffset](../MixedCube/TrLargeOffset.lean) handle small and large shifts. [TrTotal](../MixedCube/TrTotal.lean) puts the real interval supremum inside all three sums. [TrCollect](../MixedCube/TrCollect.lean) sums over gcds. [TrDivisors](../MixedCube/TrDivisors.lean) gives Corollary 1.4 for every real X ≥ 1 and [TrOrdered](../MixedCube/TrOrdered.lean) identifies the coefficient with the cardinality of the set of ordered factorizations.
+
+### Real side lengths in Proposition 14.1
+
+[TupleLengths](../MixedCube/TupleLengths.lean) converts each length to an exponent in base $Y=\prod X_i$. An interval indicator on its entire dyad gives the required restricted test, even when the interval is empty. [TupleTheorem](../MixedCube/TupleTheorem.lean) evaluates the product recursively, with the original sequences on their own dyads. It gives the exponent $\sigma_0=\omega/5$ directly.
