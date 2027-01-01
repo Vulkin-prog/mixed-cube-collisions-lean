@@ -32,7 +32,7 @@ intervals and a maximum over residues. The modules cite the source files.
 https://github.com/Vulkin-prog/kloosterman-complements-lean/tree/0d63503ee187c4c8755a78a681eec8907645113d/KloostermanComplements
 
 CollisionsChallenge.lean and CollisionsSolution.lean include the definitions
-needed to state the 34 targets. The character, interval and product
+needed to state the 36 targets. The character, interval and product
 definitions adapt those of Brice Pouly in the following Apache-2.0 projects.
 The original licenses and the credits for imported results are retained in
 the dependencies. The cube definitions use the work of OpenAI via
