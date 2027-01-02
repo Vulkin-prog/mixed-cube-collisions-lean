@@ -1,0 +1,24 @@
+name: Palomar mechanical preflight
+run-name: Palomar check of 8817e21eb8d9782aebf2335279523255087dd844
+
+# Check the immutable source from main. This branch carries the caller alone.
+on:
+  push:
+    branches:
+      - palomar/preflight-8817e21eb8d9
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    if: github.repository == 'Vulkin-prog/mixed-cube-collisions-lean' && github.event.created
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: '8817e21eb8d9782aebf2335279523255087dd844'
+      pipeline_commit: 'e6254aed82dfc3bace3b4a7109c2c29a1cca56e8'
+      request_id: collis024371
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
