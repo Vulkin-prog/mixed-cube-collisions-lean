@@ -2,14 +2,25 @@ version: v0.4
 project:
   name: Equal frequencies in a mixed cube and primes in arithmetic progressions
   description: >-
-    A graph of density ρ with grid labels has at least ρ² times the
-    square of the scale in ordered coincidences, up to subpower losses
-    in the stated range. Examples attain this power of ρ. A dispersion
-    estimate with a choice of numerator at each modulus yields maximal
-    estimates for primes at every level 1/2 + η with 0 < η < 1/19200.
-    The estimate covers small rational classes and their unit lifts.
-    A companion bound treats every fixed divisor function and sums
-    over gcds as well as over classes.
+    Let X = MN with 1 ≤ M ≤ N. Consider a bipartite graph on two copies
+    of the integers in [−4M,4M], with at least ρM² edges in the stated
+    density range. The right labels g lie on the 1/p grid with p comparable
+    to X. On every edge (x,y), suppose M < y − x ≤ 2M and the phase
+    (y − x)(g(y) − f(x)) is within 4/N of the same b modulo one.
+    For each δ > 0 and sufficiently large X, at least
+    ρ²M²/X^δ ordered pairs of distinct right vertices have equal labels
+    modulo one. Examples show that the power of ρ is sharp.
+    For product convolutions on cyclic groups, the original smooth model
+    and the short model both have Gowers U³ error at most X^ε Z^(−1/8)
+    for all admissible inputs in the stated ranges. At each such scale,
+    some common inputs give both errors at least Z^(−1/8)/512000,
+    matching the upper bounds up to a subpower loss.
+    A related mixed-cube estimate controls a convolution at one vertex.
+    A dispersion estimate with a choice of numerator at each modulus yields
+    maximal interval estimates for primes at every level 1/2 + η with
+    0 < η < 1/19200, for small rational classes and their unit lifts.
+    A companion bound treats every fixed divisor function and sums over
+    gcds as well as over classes.
   authors:
     - name: Brice Pouly
       github: Vulkin-prog
